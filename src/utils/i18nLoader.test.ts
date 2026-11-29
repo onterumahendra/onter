@@ -2,6 +2,40 @@ import { describe, expect, it } from 'vite-plus/test';
 import i18n from '../i18n';
 import { deepMergeTranslations, loadCountryTranslations } from './i18nLoader';
 
+const englishCountryModules = import.meta.glob<Record<string, unknown>>('../i18n/*_en.json', {
+  eager: true,
+  import: 'default',
+});
+const chineseCountryModules = import.meta.glob<Record<string, unknown>>('../i18n/*_zh-CN.json', {
+  eager: true,
+  import: 'default',
+});
+
+function hasSameJsonShape(source: unknown, translated: unknown): boolean {
+  if (Array.isArray(source)) {
+    return Array.isArray(translated)
+      && source.length === translated.length
+      && source.every((value, index) => hasSameJsonShape(value, translated[index]));
+  }
+  if (source !== null && typeof source === 'object') {
+    if (translated === null || typeof translated !== 'object' || Array.isArray(translated)) {
+      return false;
+    }
+
+    const sourceKeys = Object.keys(source).sort();
+    const translatedKeys = Object.keys(translated).sort();
+    return sourceKeys.length === translatedKeys.length
+      && sourceKeys.every((key, index) =>
+        key === translatedKeys[index]
+        && hasSameJsonShape(
+          (source as Record<string, unknown>)[key],
+          (translated as Record<string, unknown>)[key],
+        ),
+      );
+  }
+  return typeof source === typeof translated;
+}
+
 describe('i18nLoader', () => {
   it('deep-merges translations in fallback precedence order', () => {
     expect(
@@ -40,7 +74,7 @@ describe('i18nLoader', () => {
     expect(translations).toMatchObject({
       app: { language: '语言' },
       common: { loading: '正在加载……' },
-      countryName: 'Canada',
+      countryName: '加拿大',
     });
   });
 
@@ -63,6 +97,19 @@ describe('i18nLoader', () => {
       expect(i18n.resolvedLanguage).toBe('zh-CN');
     } finally {
       await loadCountryTranslations('CA', previousLanguage);
+    }
+  });
+
+  it('provides complete Simplified Chinese resources for every non-India country', () => {
+    for (const [path, english] of Object.entries(englishCountryModules)) {
+      const countryCode = path.match(/\/([A-Z]{2})_en\.json$/)?.[1];
+      if (!countryCode || countryCode === 'IN') continue;
+
+      const chinesePath = path.replace('_en.json', '_zh-CN.json');
+      const chinese = chineseCountryModules[chinesePath];
+      expect(chinese, `${countryCode} Simplified Chinese resource`).toBeDefined();
+      expect(hasSameJsonShape(english, chinese), `${countryCode} translation structure`).toBe(true);
+      expect(chinese?.countryName, `${countryCode} translated country name`).not.toBe(english.countryName);
     }
   });
 });

@@ -1,0 +1,875 @@
+{
+  "countryName": "???",
+  "forms": {
+    "personalDetails": {
+      "description": "家庭、医疗保健、财务和政府管理的身份和联系方式。 PPS 和健康卡详细信息是敏感且可选的。",
+      "fields": {
+        "full_name": {
+          "placeholder": "正式记录中显示的名称"
+        },
+        "pps_number": {
+          "label": "Personal Public Service (PPS) 编号",
+          "placeholder": "7 数字后跟 1 或 2 字母；安全储存",
+          "errors": {
+            "pattern": "PPS 数字应为 7 数字，后跟 1 或 2 字母，或留空"
+          }
+        },
+        "medical_card_number": {
+          "label": "医疗卡号码（如果适用）",
+          "placeholder": "仅当您持有 HSE 医疗卡时"
+        },
+        "gp_visit_card_number": {
+          "label": "GP 访问卡号码（如果适用）",
+          "placeholder": "仅当您持有 HSE GP 访问卡时"
+        },
+        "passport_no": {
+          "label": "护照号码（如果适用）",
+          "placeholder": "护照号码"
+        },
+        "drivers_license_no": {
+          "label": "驾驶执照号码（如果适用）",
+          "placeholder": "驾驶执照号码"
+        },
+        "phone": {
+          "placeholder": "+353 或本地号码",
+          "errors": {
+            "required": "主要电话号码为必填项"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.ie",
+          "errors": {
+            "pattern": "输入有效的电子邮件地址或留空"
+          }
+        },
+        "residential_address": {
+          "label": "居住地址",
+          "placeholder": "街道、城镇或城市、县、Eircode"
+        },
+        "city_town": {
+          "label": "城市（如果适用）",
+          "placeholder": "选择一个城市；如果在爱尔兰境外，则留空"
+        },
+        "eircode": {
+          "label": "Eircode（如果适用）",
+          "placeholder": "可选 Eircode；对于旧地址或非住宅地址，格式可能会有所不同"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "值得信赖的人联系。被列入名单本身并不授予做出决策或访问账户的法律权力。",
+      "columns": {
+        "relationship": {
+          "label": "关系",
+          "placeholder": "伴侣、家庭成员、朋友或其他"
+        },
+        "name": {
+          "placeholder": "姓名",
+          "errors": {
+            "required": "姓名为必填项",
+            "minLength": "姓名为必填项"
+          }
+        },
+        "phone": {
+          "label": "电话号码",
+          "placeholder": "+353 或本地号码",
+          "errors": {
+            "required": "电话号码为必填项"
+          }
+        },
+        "contact_details": {
+          "label": "电子邮件/地址"
+        },
+        "role": {
+          "label": "角色/说明",
+          "placeholder": "近亲、遗嘱执行人、律师或其他"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "可选的健康和护理信息。医疗卡和 GP 访问卡具有单独的 HSE 资格规则；两者都不是通用健康标识符。",
+      "fields": {
+        "medical_practice": {
+          "label": "GP / 医疗实践",
+          "placeholder": "执业名称和联系方式"
+        },
+        "medical_conditions": {
+          "placeholder": "相关诊断或护理需求"
+        },
+        "allergies": {
+          "placeholder": "已知的过敏、反应或未知"
+        },
+        "medications": {
+          "placeholder": "药物、剂量以及当前清单的保存位置"
+        },
+        "care_needs": {
+          "label": "护理/无障碍需求",
+          "placeholder": "相关沟通、可达性或护理需求"
+        },
+        "advance_directive_location": {
+          "label": "预先医疗保健指令地点",
+          "placeholder": "当前正式指令的安全位置"
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "私人保险、雇主保险、财产保险和其他保险。 HSE 医疗卡和公共服务不是私人保险单。",
+      "columns": {
+        "insured_name": {
+          "label": "保单持有人",
+          "placeholder": "保单上的姓名",
+          "errors": {
+            "required": "需要保单持有人"
+          }
+        },
+        "insurance_type": {
+          "label": "盖子类型",
+          "errors": {
+            "required": "选择封面类型"
+          }
+        },
+        "provider": {
+          "label": "保险公司/提供商",
+          "placeholder": "保险公司或提供商",
+          "errors": {
+            "required": "提供商为必填项"
+          }
+        },
+        "policy_no": {
+          "label": "政策/会员参考",
+          "placeholder": "政策或会员参考",
+          "errors": {
+            "required": "需要参考"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "银行账户",
+      "description": "Irish 银行、信用合作社和储蓄账户。使用提供的完整 IBAN 和 BIC；帐户详细信息和帐户访问规则是特定于提供商的。",
+      "columns": {
+        "holder_name": {
+          "label": "账户持有人",
+          "placeholder": "账户上的姓名",
+          "errors": {
+            "required": "需要账户持有人"
+          }
+        },
+        "bank_name": {
+          "label": "银行/信用合作社",
+          "placeholder": "机构名称",
+          "errors": {
+            "required": "机构名称为必填项"
+          }
+        },
+        "account_type": {
+          "label": "账户类型"
+        },
+        "iban": {
+          "label": "IBAN",
+          "placeholder": "如您的金融机构所示"
+        },
+        "bic_swift": {
+          "label": "BIC / SWIFT （如果适用）",
+          "placeholder": "如您的金融机构所示"
+        },
+        "ownership_notes": {
+          "placeholder": "联名持有人或授权签字人详细信息"
+        },
+        "provider_contact": {
+          "label": "银行联系方式",
+          "placeholder": "丧亲或客户服务联系方式"
+        },
+        "document_location": {
+          "label": "声明位置"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "储蓄和投资",
+      "description": "储蓄和投资资产。记录截至日期的可选估算，并与提供商或合格顾问确认所有权和税务处理。",
+      "columns": {
+        "asset_type": {
+          "label": "资产类型"
+        },
+        "provider": {
+          "label": "提供者/机构",
+          "placeholder": "银行、经纪人、注册机构或提供商"
+        },
+        "account_reference": {
+          "label": "账户/持有参考",
+          "placeholder": "有用的话参考一下"
+        },
+        "owners": {
+          "placeholder": "独资、联名、信托或公司所有权"
+        },
+        "beneficiary": {
+          "label": "受益人/提名",
+          "placeholder": "当前指定的记录位置"
+        },
+        "value": {
+          "label": "近似值 (EUR)",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "contact_location": {
+          "label": "联系方式/文件位置",
+          "placeholder": "提供者联系方式或安全记录位置"
+        }
+      }
+    },
+    "pensionsAndSocialWelfare": {
+      "title": "养老金和社会福利",
+      "description": "国家养老金（缴费型或非缴费型）、职业计划、PRSA 和社会福利金。资格、遗属福利和税收取决于个人情况。",
+      "columns": {
+        "plan_type": {
+          "label": "计划/福利类型",
+          "errors": {
+            "required": "选择计划或福利类型"
+          }
+        },
+        "provider": {
+          "label": "方案/管理员",
+          "placeholder": "养老金提供者或公共机构",
+          "errors": {
+            "required": "需要管理员"
+          }
+        },
+        "employer": {
+          "label": "雇主（如果适用）",
+          "placeholder": "现任或前任雇主"
+        },
+        "member_reference": {
+          "label": "会员/索赔参考",
+          "placeholder": "参考（如果已知）"
+        },
+        "beneficiary": {
+          "label": "受益人/幸存者备注",
+          "placeholder": "记录当前计划或提名详细信息的地方"
+        },
+        "contact": {
+          "label": "方案联系",
+          "placeholder": "电话、电子邮件或官方网站"
+        },
+        "document_location": {
+          "label": "声明/决定函位置",
+          "placeholder": "安全的存储位置"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "description": "财产、租赁、车辆和登记。所有权、遗嘱认证和转让步骤取决于资产和情况。",
+      "columns": {
+        "address_description": {
+          "placeholder": "完整地址、Eircode 或资产描述"
+        },
+        "owners": {
+          "label": "所有者/所有权"
+        },
+        "title_reference": {
+          "label": "标题/注册参考",
+          "placeholder": "产权、车辆登记或其他参考资料"
+        },
+        "mortgage_lien": {
+          "placeholder": "贷款人和参考人；没有登录详细信息"
+        },
+        "document_location": {
+          "label": "产权/租赁/注册地点"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "贷款和负债",
+      "description": "抵押贷款、信贷、Revenue 和当地财产税参考资料以及其他负债。付款或变更账户前确认法律责任。",
+      "columns": {
+        "creditor": {
+          "placeholder": "机构或组织"
+        },
+        "account_reference": {
+          "placeholder": "有用的话参考一下"
+        },
+        "borrowers": {
+          "label": "借款人/担保人",
+          "placeholder": "姓名和共同责任"
+        },
+        "balance": {
+          "label": "近似余额 (EUR)",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "payment_details": {
+          "label": "付款/审核详情",
+          "placeholder": "可选数量和频率"
+        },
+        "contact_location": {
+          "placeholder": "联系或安全记录位置"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "description": "就业、商业、固定收入、养老金和社会福利支付来源。",
+      "columns": {
+        "organisation": {
+          "placeholder": "雇主或计划"
+        },
+        "survivor_benefit": {
+          "placeholder": "记录计划或计划条款的地方"
+        },
+        "document_location": {
+          "placeholder": "工资单、就​​业详情摘要或奖励信"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "税务和政府记录",
+      "description": "Revenue、社会保障部、HSE 和地方当局的参考详细信息。切勿记录 myGovID、Revenue 在线服务或银行凭证。",
+      "columns": {
+        "authority": {
+          "placeholder": "Revenue、社会保障部、HSE 或地方当局"
+        },
+        "reference": {
+          "placeholder": "可选帐户或参考"
+        },
+        "period_location": {
+          "label": "纳税年度/县"
+        },
+        "adviser": {
+          "label": "税务顾问/联系方式"
+        },
+        "document_location": {
+          "label": "退货/通信地点"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "法律和遗产规划",
+      "description": "索引遗嘱、遗嘱认证文件、持久授权书和预先医疗保健指示。使用决策支持服务和法院服务指南来满足当前要求。",
+      "columns": {
+        "jurisdiction": {
+          "label": "适用法律/注释",
+          "placeholder": "爱尔兰或任何相关跨境法律"
+        },
+        "review_date": {
+          "label": "制作/上次评论"
+        },
+        "appointed_person": {
+          "label": "执行人/律师/代表",
+          "placeholder": "姓名和联系方式（如果适用）"
+        },
+        "professional_contact": {
+          "label": "律师/顾问",
+          "placeholder": "公司和联系方式"
+        },
+        "document_location": {
+          "placeholder": "安全位置和任何 DSS 注册详细信息"
+        },
+        "instructions": {
+          "label": "说明/注释",
+          "placeholder": "指向正式指示；不要复制敏感内容"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "原件和当前副本保存位置的索引，而不是文档本身。",
+      "columns": {
+        "location": {
+          "placeholder": "物理或安全数字位置",
+          "errors": {
+            "required": "位置为必填项"
+          }
+        },
+        "contact": {
+          "placeholder": "值得信赖的人、律师或机构"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "数字帐户和设备",
+      "description": "盘点重要的服务和设备。切勿输入密码、PIN、Revenue 在线服务或 MyGovID 凭据、一次性代码、安全答案或恢复密钥。",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "用户名或电子邮件（如果可以安全记录）"
+        },
+        "recovery_method": {
+          "label": "恢复/多因素方法",
+          "placeholder": "仅方法；没有代码或秘密值"
+        },
+        "legacy_contact": {
+          "placeholder": "人员及联系方式"
+        },
+        "instructions_location": {
+          "label": "安全指令位置",
+          "placeholder": "密码管理器紧急访问或安全位置"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "为值得信赖的家庭成员或代表提供的其他实用说明。不要将帐户机密放在这里。",
+      "fields": {
+        "notes": {
+          "placeholder": "非秘密笔记或指向安全记录的指针"
+        }
+      }
+    }
+  },
+  "options": {
+    "city_town": {
+      "carlow": "卡洛",
+      "cavan": "卡文",
+      "clare": "克莱尔",
+      "cork": "软木",
+      "donegal": "多尼戈尔",
+      "dublin": "都柏林",
+      "galway": "戈尔韦",
+      "kerry": "凯里",
+      "kildare": "基尔代尔",
+      "kilkenny": "基尔肯尼",
+      "laois": "莱伊什",
+      "leitrim": "利特里姆",
+      "limerick": "利默里克",
+      "longford": "朗福德",
+      "louth": "劳斯",
+      "mayo": "梅奥",
+      "meath": "米斯",
+      "monaghan": "莫纳汉",
+      "offaly": "奥法利",
+      "roscommon": "罗斯康门",
+      "sligo": "斯莱戈",
+      "tipperary": "蒂珀雷里",
+      "waterford": "沃特福德",
+      "westmeath": "韦斯特米斯",
+      "wexford": "韦克斯福德",
+      "wicklow": "威克洛"
+    },
+    "insurance_type": {
+      "serious_illness": "重病"
+    },
+    "account_type": {
+      "deposit_savings": "存款/储蓄",
+      "credit_union": "信用合作社",
+      "state_savings": "国家储蓄",
+      "my_gov_id_revenue_online_service": "MyGovID / Revenue 在线服务（仅供参考）"
+    },
+    "asset_type": {
+      "deposit_account": "存款账户",
+      "state_savings": "国家储蓄"
+    },
+    "plan_type": {
+      "state_pension_contributory": "国家养老金（缴费型）",
+      "state_pension_non_contributory": "国家养老金（非缴费型）",
+      "occupational_pension": "职业年金",
+      "personal_retirement_savings": "个人退休储蓄账户 (PRSA)",
+      "retirement_annuity_contract_rac": "退休年金合同（RAC）",
+      "additional_voluntary": "额外自愿捐款 (AVC)",
+      "survivor_widows_widowers_benefit": "遗属/寡妇/鳏夫福利金",
+      "other_social_welfare_payment": "其他社会福利金"
+    },
+    "liability_type": {
+      "revenue_income_tax": "Revenue / 所得税",
+      "local_property_tax": "地方财产税"
+    },
+    "income_type": {
+      "self_employment": "自营职业",
+      "occupational_personal_pension": "职业/个人养老金",
+      "social_welfare_payment": "社会福利金"
+    },
+    "record_type": {
+      "revenue_income_tax": "Revenue / 所得税",
+      "capital_acquisitions_tax_cat": "资本收购税 (CAT)",
+      "vat_business": "VAT / 商业",
+      "local_property_tax": "地方财产税",
+      "prsi_social_welfare": "PRSI / 社会福利",
+      "hse_medical_card_gp_visit_card": "HSE 医疗卡 / GP 就诊卡"
+    },
+    "document_type": {
+      "grant_of_probate": "遗嘱认证书的授予",
+      "grant_of_administration": "行政许可",
+      "enduring_power_of_attorney_dss": "持久授权书 (DSS)",
+      "advance_healthcare_directive": "预先医疗保健指令",
+      "decision_support_arrangement": "决策支持安排",
+      "guardianship_care_plan": "监护/护理计划",
+      "pps_number_record": "PPS 编号记录",
+      "medical_gp_visit_card": "医疗/GP 访问卡",
+      "will_grant_epa_directive": "遗嘱/授予/EPA/指令",
+      "pension_prsa_records": "养老金 / PRSA 记录",
+      "tax_returns_employment_detail": "纳税申报表/就业详情摘要"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_09": "如果在爱尔兰遇到紧急紧急情况，请致电 112 或 999。",
+      "item_19": "如需公共毒物建议，请于上午 8 点至晚上 10 点致电国家毒物信息中心，电话：01 809 2166。紧急情况下拨打 112 或 999。",
+      "item_20": "如需交谈，请拨打 116 123 免费致电 Samaritans，无论白天还是晚上。",
+      "item_58": "查看紧急联系人、健康信息、法律文件位置、保险、银行账户、养老金和基本责任。",
+      "item_32": "如果有人死亡，请确定遗嘱执行人或授权代表，并使用当前的法院服务、Revenue、HSE 和提供者程序。",
+      "item_42": "保持导出加密。切勿将密码、PIN、MyGovID 或 Revenue 在线服务凭证、身份验证代码或恢复密钥放入其中。"
+    },
+    "legalNotes": {
+      "item_42": "爱尔兰是指爱尔兰共和国；北爱尔兰是英国的一部分，遵循不同的制度和法律。",
+      "item_102": "PPS 号码是敏感的个人数据。社会保障部表示，PPS 号码包含 7 数字，后跟一两个字母；仅在需要时与授权机构共享。",
+      "item_49": "医疗卡和 GP 访问卡有其自己的 HSE 资格要求；不要假设每个居民都有权获得一张卡或相同的公共保险。",
+      "item_118": "法院服务处解释说，可能需要遗嘱认证或管理。 Revenue 表格和纳税步骤取决于死亡日期和遗产事实。",
+      "item_41": "爱尔兰对礼物和遗产征收资本购置税 (CAT)；税收起征点、减免、申报和付款取决于事实和现行 Revenue 规则。",
+      "item_05": "持久授权书和预先医疗保健指令是单独的决策支持服务安排。在依赖文档之前确认注册、激活和授权。",
+      "item_93": "官方：PPS 编号：https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/",
+      "item_104": "公共服务指导：死亡后的实际安排：https://www.citizensinformation.ie/en/death/practical-arrangements-after-a-death/",
+      "item_10": "法院服务：遗嘱认证：https://www.courts.ie/hubs/probate",
+      "item_107": "Revenue：礼物和遗产 / CAT：https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx",
+      "item_16": "决策支持服务：持久授权书：https://www.decisionsupportservice.ie/services/enduring-power-attorney-epa",
+      "item_15": "决策支持服务：预先医疗保健指示：https://www.decisionsupportservice.ie/services/advance-healthcare-directives",
+      "item_35": "HSE：医疗卡：https://www2.hse.ie/services/schemes-allowances/medical-cards/",
+      "item_52": "国家毒物信息中心：https://poisons.ie/public/",
+      "item_109": "爱尔兰撒玛利亚人：https://www.samaritans.org/ireland/how-we-can-help/contact-samaritan/"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "政府、健康、财务和法律程序的身份和联系方式。 PPS 数字很敏感，应仅在需要时记录。",
+        "usefulFor": {
+          "item_09": "社会保障部",
+          "item_32": "Revenue",
+          "item_20": "HSE 和医疗保健提供者"
+        },
+        "firstActions": {
+          "item_06": "根据官方记录检查 PPS 编号",
+          "item_18": "对 PPS 和卡详细信息保密，仅在服务需要时共享",
+          "item_32": "情况发生变化时更新地址和联系信息"
+        },
+        "criticalFields": {
+          "item_17": "Personal Public Service (PPS) 编号"
+        }
+      },
+      "emergencyContacts": {
+        "description": "值得信赖的人及其可能的角色；列出某人并不赋予他们法律或财务权力。"
+      },
+      "healthAndCareInformation": {
+        "description": "可选的健康和护理信息以及正式指令的位置。",
+        "usefulFor": {
+          "item_09": "家人和指定的医疗代表"
+        },
+        "firstActions": {
+          "item_03": "紧急情况请致电 112 或 999",
+          "item_17": "找到当前的预先医疗保健指令和代表详细信息"
+        }
+      },
+      "insuranceDetails": {
+        "description": "私人保险、雇主保险、财产保险和其他保险；公共 HSE 卡方案是独立的。",
+        "firstActions": {
+          "item_13": "与保险公司确认受益人和保单条款",
+          "item_03": "询问索赔的证据和时限"
+        }
+      },
+      "bankAccounts": {
+        "description": "Irish 银行、信用合作社和国家储蓄账户，具有提供商提供的付款标识符。",
+        "firstActions": {
+          "item_03": "与提供商确认账户持有人和账户权限",
+          "item_13": "安全地保存声明和 IBAN 详细信息"
+        },
+        "criticalFields": {
+          "item_12": "IBAN",
+          "item_08": "BIC / SWIFT （如果适用）"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "存款、证券、基金、财产权益和其他投资。",
+        "usefulFor": {
+          "item_11": "Revenue 和财务顾问"
+        },
+        "firstActions": {
+          "item_02": "在转让或赠与之前检查CAT、所得税和资本利得影响",
+          "item_15": "记录评估日期并保留报表"
+        },
+        "criticalFields": {
+          "item_06": "近似值 (EUR)"
+        }
+      },
+      "pensionsAndSocialWelfare": {
+        "description": "国家养老金、职业计划、PRSA 和社会福利金；权利和幸存者付款各不相同。",
+        "usefulFor": {
+          "item_01": "社会保障部",
+          "item_02": "养老金管理人和受托人",
+          "item_03": "幸存者和家属"
+        },
+        "firstActions": {
+          "item_02": "联系每个计划和社会保障部以确认相关的索赔步骤",
+          "item_01": "与每个提供者检查 PRSA、职业计划和幸存者福利记录",
+          "item_03": "使用养老金管理局获取一般养老金信息和追踪资源"
+        },
+        "criticalFields": {
+          "item_03": "计划/福利类型",
+          "item_04": "方案/管理员",
+          "item_02": "会员/索赔参考",
+          "item_01": "受益人/幸存者备注"
+        }
+      },
+      "propertyAndVehicles": {
+        "description": "财产、租赁、车辆、产权、贷款和相关保险记录。",
+        "usefulFor": {
+          "item_11": "律师和房地产专业人士"
+        },
+        "firstActions": {
+          "item_07": "与相关专业人士或权威机构确认所有权和转让要求"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "债务和经常性义务，包括联合借款人和担保。",
+        "usefulFor": {
+          "item_03": "银行、Revenue 和债权人"
+        },
+        "firstActions": {
+          "item_01": "询问保险并记录所有安排"
+        },
+        "criticalFields": {
+          "item_04": "近似余额 (EUR)"
+        }
+      },
+      "employmentAndIncome": {
+        "description": "就业、商业、养老金和社会福利收入来源。",
+        "usefulFor": {
+          "item_03": "社会保障部",
+          "item_12": "养老金管理人员"
+        },
+        "firstActions": {
+          "item_06": "与相关机构核实付款是否继续或幸存者索赔",
+          "item_11": "保存就业和福利记录"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "Revenue、社会保障部、HSE 和地方当局的参考资料；切勿记录在线服务凭证。",
+        "usefulFor": {
+          "item_24": "Revenue",
+          "item_06": "社会保障部",
+          "item_09": "HSE",
+          "item_15": "地方当局和税务顾问"
+        },
+        "firstActions": {
+          "item_01": "安全保存税务和社会福利记录",
+          "item_14": "不必要时切勿共享 PPS 详细信息或在线帐户凭据"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "遗嘱、授权委托书、DSS 持久授权书以及预先医疗保健指示。",
+        "usefulFor": {
+          "item_06": "决策支持者和医疗保健代表",
+          "item_19": "律师和法院服务"
+        },
+        "firstActions": {
+          "item_17": "找到签署的遗嘱和任何资助或 DSS 注册详细信息",
+          "item_03": "依赖前检查相关EPA是否已注册并激活",
+          "item_22": "就遗产、跨境资产或纠纷寻求法律建议"
+        }
+      },
+      "importantDocuments": {
+        "description": "身份、财务、健康和法律文件的索引。",
+        "usefulFor": {
+          "item_05": "家庭"
+        }
+      },
+      "digitalAccountsAndDevices": {
+        "description": "在线帐户、设备和恢复指针（而不是密码）的安全清单。",
+        "firstActions": {
+          "item_05": "使用密码管理器的紧急访问功能，而不是将机密放入此导出中"
+        }
+      },
+      "additionalDetails": {
+        "description": "其他不适合其他部分的实用注释。不要在此处放置凭据或访问代码。"
+      }
+    },
+    "generalGuidance": {
+      "securityTips": {
+        "item_13": "切勿将密码、PIN、PPS 门户凭据、身份验证代码或恢复密钥放入导出中。"
+      }
+    },
+    "emergencyServices": {
+      "medical": "112 或 999",
+      "police": "112 或 999 用于紧急情况；非紧急情况请使用 Garda Síochána 的官方联系渠道",
+      "fire": "112 或 999",
+      "poison_control": "国家毒物信息中心公共线路：01 809 2166，上午 8 点至晚上 10 点",
+      "suicide_prevention": "爱尔兰撒玛利亚人：116 123"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "爱尔兰死亡后的一般清单。在行动之前确认代表的权限以及当前的法律、税务和提供商要求。",
+    "meta": {
+      "title": "家庭康复路线图 - 爱尔兰",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "审查政府和公共服务来源；可能需要针对具体情况的法律和税务建议",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "对于您的损失，我们深感抱歉。该清单旨在使最初的实际步骤更加清晰。",
+      "howToUse": "登记死亡，确定遗嘱执行人或管理人，通知相关机构和提供者，并保存每项行动的记录。"
+    },
+    "startHere": {
+      "0": "登记死亡并获取相关组织要求的记录。",
+      "1": "找到遗嘱并确定遗嘱执行人；确认是否需要授予代表权。",
+      "2": "酌情联系Revenue、社会保障部、银行、保险公司、雇主、养老金提供者和公用事业公司。",
+      "3": "列出资产、债务、定期付款和索赔；在更改付款或分配财产之前确认责任。",
+      "4": "保留所提供的联系人、表格和文件的日志。未经授权，请勿使用死者的在线凭据或帐户。"
+    },
+    "legalFramework": {
+      "0": "法院服务遗嘱认证和授予代理程序。",
+      "1": "Revenue 所得税、CAT、遗嘱认证相关表格和遗产义务。",
+      "2": "决策支持服务持久授权书和预先医疗保健指令。",
+      "3": "国家养老金、职业养老金计划规则、保险合同和受益人提名。"
+    },
+    "phases": {
+      "0": {
+        "title": "注册并建立权限",
+        "timeframe": "第一天",
+        "priority": "先做",
+        "focus": "遵循官方注册指南，找到遗嘱，并确定谁可以采取行动。",
+        "keyActions": {
+          "0": {
+            "action": "登记死亡并获取提供者要求的死亡证明或记录。",
+            "priority": "先做",
+            "why": "后期管理需要注册和证书要求。",
+            "legalRef": "https://www.citizensinformation.ie/en/death/practical-arrangements-after-a-death/"
+          },
+          "1": {
+            "action": "找到遗嘱并确认遗嘱执行人；如果没有遗嘱、争议或复杂的资产情况，请联系律师。",
+            "priority": "先做",
+            "why": "执行人或管理人必须建立权力，并且在处理资产之前可能需要拨款。",
+            "legalRef": "https://www.courts.ie/hubs/probate"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "死亡登记和证明详情",
+          "1": "遗嘱及附件",
+          "2": "执行人或管理员详细信息",
+          "3": "PPS 和健康卡记录位置",
+          "4": "银行、养老金、保险、财产和责任参考资料"
+        },
+        "criticalMistakes": {
+          "0": "假设近亲自动拥有权力",
+          "1": "假设从来不需要遗嘱认证",
+          "2": "将密码或验证码放入导出的记录中"
+        }
+      },
+      "1": {
+        "title": "通知并确定索赔",
+        "timeframe": "第一周",
+        "priority": "先做",
+        "focus": "通知公共机构和提供商，并保留准确的资产和负债清单。",
+        "keyActions": {
+          "0": {
+            "action": "使用现行程序通知 Revenue 和社会保障部，并确定谁有权与他们沟通。",
+            "priority": "先做",
+            "why": "税务、养老金和社会福利记录可能需要更新；机构可以提供的信息取决于权威。",
+            "legalRef": "https://www.revenue.ie/en/life-events-and-personal-circumstances/index.aspx"
+          },
+          "1": {
+            "action": "分别联系银行、保险公司、雇主、养老金提供者、贷方和公用事业公司。",
+            "priority": "先做",
+            "why": "没有任何一个政府通知可以完成所有私人账户和福利流程。",
+            "legalRef": "https://www.citizensinformation.ie/en/death/practical-arrangements-after-a-death/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "提供商声明",
+          "1": "养老金和保险记录",
+          "2": "就业和社会福利详情",
+          "3": "定期票据和负债清单"
+        },
+        "criticalMistakes": {
+          "0": "自动停止必要的付款",
+          "1": "假设资产转移到遗产之外",
+          "2": "支付债务但未确认责任"
+        }
+      },
+      "2": {
+        "title": "管理并最终确定",
+        "timeframe": "接下来的几周和几个月",
+        "priority": "道顺",
+        "focus": "在最终分配之前完成所需的法庭、Revenue、财产和提供商步骤。",
+        "keyActions": {
+          "0": {
+            "action": "确认是否需要遗嘱认证或管理，并在需要时遵循法院服务流程。",
+            "priority": "先做",
+            "why": "要求取决于所涉及的遗嘱、遗产、资产和机构。",
+            "legalRef": "https://www.courts.ie/guides/how-to-apply-for-probate"
+          },
+          "1": {
+            "action": "与 Revenue 或合格的税务顾问一起检查死者的纳税义务以及任何 CAT 或与遗产相关的文件。",
+            "priority": "先做",
+            "why": "所需的表格和税务处理取决于死亡日期、受益人、资产和现行法律。",
+            "legalRef": "https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "如果需要，授予代表权",
+          "1": "资产负债清单",
+          "2": "Revenue 通信和返回",
+          "3": "财产和养老金记录"
+        },
+        "criticalMistakes": {
+          "0": "在确认法律权限和纳税义务之前分配资产",
+          "1": "假设没有 CAT 或所得税步骤适用",
+          "2": "使用死者的数字凭证"
+        }
+      },
+      "3": {
+        "title": "审查家庭安排",
+        "timeframe": "当即时任务完成时",
+        "priority": "准备好时",
+        "focus": "审查幸存家庭的遗产、养老金、保险和安全信息安排。",
+        "keyActions": {
+          "0": {
+            "action": "审查遗嘱、DSS 安排、养老金提名、保险以及与适当专业人员的紧急联系。",
+            "priority": "准备好时",
+            "why": "重大的生活变化可能会使当前的任命或提名变得不合适。",
+            "legalRef": "https://www.decisionsupportservice.ie/"
+          },
+          "1": {
+            "action": "保留资产和数字账户索引；仅将凭据存储在合适的密码管理器中。",
+            "priority": "准备好时",
+            "why": "安全索引可帮助授权人员在不泄露秘密的情况下查找记录。",
+            "legalRef": "提供商条款和安全指南"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "更新的遗嘱和决策支持文件",
+          "1": "当前养老金和保险记录",
+          "2": "安全家庭记录索引"
+        },
+        "criticalMistakes": {
+          "0": "留下过时的代表或受益人",
+          "1": "将凭证存储在电子表格或 PDF 中",
+          "2": "未能保留提供商确认信息"
+        }
+      }
+    },
+    "quickReference": {
+      "emergency": {
+        "number": "112 或 999",
+        "poisonLine": "01 809 2166，公共线路上午 8 点至晚上 10 点",
+        "emotionalSupport": "撒玛利亚人 116 123"
+      },
+      "probate": {
+        "note": "可能需要授予代表权；检查法院服务和当前的 Revenue 要求。",
+        "url": "https://www.courts.ie/hubs/probate"
+      },
+      "cat": {
+        "note": "Revenue 提供当前的 CAT 规则、阈值、表格和救济。不要依赖本指南中的静态数量。",
+        "url": "https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "授予代表权",
+        "definition": "法院授予执行人或管理人处理遗产的授权；补助金类型以及是否需要补助金取决于具体情况。"
+      },
+      "1": {
+        "term": "资本收购税 (CAT)",
+        "definition": "Irish 税可能适用于礼物或遗产。责任、门槛、救济和申报义务取决于具体情况和现行 Revenue 规则。"
+      },
+      "2": {
+        "term": "持久授权书",
+        "definition": "一种决策支持服务安排，可以授权受信任的人在捐赠者丧失行为能力的情况下根据登记和法律要求采取某些决定。"
+      }
+    }
+  }
+}

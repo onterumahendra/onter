@@ -1,0 +1,810 @@
+{
+  "countryName": "???",
+  "forms": {
+    "personalDetails": {
+      "description": "家庭、健康、财务和政府管理的身份和联系方式。 IRD 和健康标识符是敏感且可选的。",
+      "fields": {
+        "full_name": {
+          "placeholder": "正式记录中显示的名称"
+        },
+        "ird_number": {
+          "label": "IRD 编号（如果有用）",
+          "placeholder": "如Inland Revenue记录所示；安全储存"
+        },
+        "nhi_number": {
+          "label": "NHI 编号（如果已知）",
+          "placeholder": "如健康记录所示"
+        },
+        "passport_no": {
+          "label": "护照号码（如果适用）",
+          "placeholder": "护照号码"
+        },
+        "drivers_license_no": {
+          "label": "驾驶执照号码（如果适用）",
+          "placeholder": "驾驶执照号码"
+        },
+        "phone": {
+          "placeholder": "+64 或本地号码",
+          "errors": {
+            "required": "主要电话号码为必填项"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.co.nz",
+          "errors": {
+            "pattern": "Enter 有效的电子邮件地址或留空"
+          }
+        },
+        "residential_address": {
+          "label": "居住地址",
+          "placeholder": "街道、郊区、城镇或城市、邮政编码"
+        },
+        "region": {
+          "label": "地区/地方政府",
+          "placeholder": "地区、区或议会（如果相关）"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "Trusted 联系人。成为 listed 本身并不授予做出决定或 access acc 数量的法律权力。",
+      "columns": {
+        "relationship": {
+          "label": "关系",
+          "placeholder": "合伙人、家庭、朋友或其他"
+        },
+        "name": {
+          "placeholder": "姓名",
+          "errors": {
+            "required": "姓名为必填项",
+            "minLength": "姓名为必填项"
+          }
+        },
+        "phone": {
+          "label": "电话号码",
+          "placeholder": "+64 或本地号码",
+          "errors": {
+            "required": "电话号码为必填项"
+          }
+        },
+        "contact_details": {
+          "label": "电子邮件/地址"
+        },
+        "role": {
+          "label": "角色/说明",
+          "placeholder": "近亲、遗嘱执行人、律师或其他"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "可选的健康和护理信息。公共资助服务须符合资格条件；ACC 可能支持符合条件的意外伤害索赔。",
+      "fields": {
+        "medical_practice": {
+          "label": "GP / 医疗中心",
+          "placeholder": "执业名称和联系方式"
+        },
+        "medical_conditions": {
+          "placeholder": "相关诊断或护理需求"
+        },
+        "allergies": {
+          "placeholder": "已知的过敏、反应或未知"
+        },
+        "medications": {
+          "placeholder": "药物、剂量以及当前清单的保存位置"
+        },
+        "care_needs": {
+          "label": "护理/Accessibility 需求",
+          "placeholder": "相关沟通、accessibility 或护理需求"
+        },
+        "care_plan_location": {
+          "label": "预先指示/护理计划地点",
+          "placeholder": "当前正式文件的安全位置"
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "私人、雇主、房产、车辆及其他保险。公共资助医疗有资格规则；ACC 是另一项独立的意外伤害计划。",
+      "columns": {
+        "insured_name": {
+          "label": "保单持有人",
+          "placeholder": "保单上的姓名",
+          "errors": {
+            "required": "需要保单持有人"
+          }
+        },
+        "insurance_type": {
+          "label": "盖子类型",
+          "errors": {
+            "required": "选择封面类型"
+          }
+        },
+        "provider": {
+          "label": "保险公司/提供商",
+          "placeholder": "保险公司或提供商",
+          "errors": {
+            "required": "提供商为必填项"
+          }
+        },
+        "policy_no": {
+          "label": "政策/会员参考",
+          "placeholder": "政策或会员参考",
+          "errors": {
+            "required": "需要参考"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "银行acc数量",
+      "description": "新西兰银行和信用合作社账户。请按机构提供的完整格式记录账户（包括所示后缀）；具体格式因机构而异。",
+      "columns": {
+        "holder_name": {
+          "label": "Acc数量持有人",
+          "placeholder": "账户上的姓名",
+          "errors": {
+            "required": "需要 Acc 数量支架"
+          }
+        },
+        "bank_name": {
+          "label": "银行/信用合作社",
+          "placeholder": "机构名称",
+          "errors": {
+            "required": "机构名称为必填项"
+          }
+        },
+        "account_type": {
+          "label": "Acc数量类型"
+        },
+        "account_no": {
+          "label": "账户号码（包括后缀）",
+          "placeholder": "请使用银行提供的完整格式"
+        },
+        "branch_code": {
+          "label": "分行/银行代码（如果有用）",
+          "placeholder": "正如机构所示"
+        },
+        "ownership_notes": {
+          "placeholder": "联名持有人或授权签字人详细信息"
+        },
+        "provider_contact": {
+          "label": "银行联系方式",
+          "placeholder": "丧亲或客户服务联系方式"
+        },
+        "document_location": {
+          "label": "Statement位置"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "储蓄和投资",
+      "description": "储蓄和投资资产。可记录按截至日期估算的可选价值，并向机构确认所有权、税务处理及受益人信息。",
+      "columns": {
+        "asset_type": {
+          "label": "资产类型"
+        },
+        "provider": {
+          "label": "提供者/机构",
+          "placeholder": "银行、经纪人、注册机构或提供商"
+        },
+        "account_reference": {
+          "label": "账户／持有参考号",
+          "placeholder": "有用的话参考一下"
+        },
+        "owners": {
+          "placeholder": "独资、联名、信托或公司所有权"
+        },
+        "beneficiary": {
+          "label": "受益人/提名",
+          "placeholder": "当前指定的记录位置"
+        },
+        "value": {
+          "label": "近似值te (NZD)",
+          "placeholder": "可选估计te",
+          "errors": {
+            "min": "Enter 非负值"
+          }
+        },
+        "contact_location": {
+          "label": "联系方式/文件位置",
+          "placeholder": "提供者联系方式或安全记录位置"
+        }
+      }
+    },
+    "pensionsAndGovernmentBenefits": {
+      "description": "KiwiSaver、NZ 养老金、工作场所和个人计划以及政府支持。资格、幸存者权利和退出规则取决于每个计划。",
+      "columns": {
+        "provider": {
+          "label": "方案/管理员",
+          "placeholder": "提供商或政府机构"
+        },
+        "member_reference": {
+          "label": "会员/客户参考"
+        },
+        "beneficiary": {
+          "label": "受益人/幸存者编号tes",
+          "placeholder": "记录当前方案详细信息的位置"
+        },
+        "contact": {
+          "label": "方案联系"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "description": "房产、租赁、车辆和登记信息。所有权、遗产、产权及转让流程取决于资产及适用的新西兰法律。",
+      "columns": {
+        "address_description": {
+          "placeholder": "完整地址或资产描述"
+        },
+        "owners": {
+          "label": "所有者/所有权"
+        },
+        "title_reference": {
+          "label": "产权记录/注册参考",
+          "placeholder": "所有权记录、车辆牌te 或其他参考资料"
+        },
+        "mortgage_lien": {
+          "placeholder": "贷款人和参考人；没有登录详细信息"
+        },
+        "document_location": {
+          "label": "标题 / Tenancy / 注册地点"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "贷款和负债",
+      "description": "抵押贷款、信贷、学生贷款、税收和其他负债。在付款或更改 acc 金额之前确认法律责任。",
+      "columns": {
+        "creditor": {
+          "placeholder": "机构或组织"
+        },
+        "account_reference": {
+          "placeholder": "有用的话参考一下"
+        },
+        "borrowers": {
+          "label": "借款人/担保人",
+          "placeholder": "姓名和共同责任"
+        },
+        "balance": {
+          "label": "近似te 余额 (NZD)",
+          "placeholder": "可选估计te",
+          "errors": {
+            "min": "Enter 非负值"
+          }
+        },
+        "payment_details": {
+          "label": "付款/审核详情",
+          "placeholder": "可选数量和频率"
+        },
+        "contact_location": {
+          "placeholder": "联系或安全记录位置"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "description": "就业、商业、固定收入和福利可以支持家庭或estate管理。",
+      "columns": {
+        "organisation": {
+          "placeholder": "雇主或计划"
+        },
+        "survivor_benefit": {
+          "placeholder": "记录程序或计划 terms 的位置"
+        },
+        "document_location": {
+          "placeholder": "工资单、税务摘要或奖励让ters"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "税务和政府记录",
+      "description": "Inland Revenue、地方当局、ACC 和其他机构的参考详细信息。切勿记录 myIR、RealMe、银行凭证或一次性代码。",
+      "columns": {
+        "authority": {
+          "placeholder": "Inland Revenue、理事会、ACC、MSD 或其他"
+        },
+        "reference": {
+          "placeholder": "可选参考号"
+        },
+        "period_region": {
+          "label": "纳税年度/地区",
+          "placeholder": "如果相关"
+        },
+        "adviser": {
+          "label": "税务代理人/顾问"
+        },
+        "document_location": {
+          "label": "退货/通信地点"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "法律和Estate规划",
+      "description": "汇总遗嘱、持久授权书、预先指示及遗产文件。新西兰的财产持久授权书与个人护理和福利持久授权书相互独立。",
+      "columns": {
+        "jurisdiction": {
+          "label": "适用法律／备注",
+          "placeholder": "New Zealand 或任何相关跨境法律"
+        },
+        "review_date": {
+          "label": "制作/上次评论"
+        },
+        "appointed_person": {
+          "label": "执行人/律师/代表",
+          "placeholder": "姓名及联系方式（如适用）"
+        },
+        "professional_contact": {
+          "label": "律师 / Trustee / 顾问",
+          "placeholder": "公司和联系方式"
+        },
+        "document_location": {
+          "placeholder": "安全位置和注册详细信息"
+        },
+        "instructions": {
+          "label": "说明／备注",
+          "placeholder": "指向正式指示；请勿复制te敏感content"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "原件和当前副本保存位置的索引，而不是文档本身。",
+      "columns": {
+        "location": {
+          "placeholder": "物理或安全数字位置",
+          "errors": {
+            "required": "位置为必填项"
+          }
+        },
+        "contact": {
+          "placeholder": "Trusted 个人、律师或机构"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "数字 Acc 数量和设备",
+      "description": "盘点重要的服务和设备。切勿使用ter 密码、PIN、myIR 或 RealMe 凭据、一次性代码、安全答案或恢复密钥。",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "用户名或电子邮件（如果可以安全记录）"
+        },
+        "recovery_method": {
+          "label": "恢复/多因素方法",
+          "placeholder": "仅方法；没有代码或秘密值"
+        },
+        "legacy_contact": {
+          "placeholder": "人员及联系方式"
+        },
+        "instructions_location": {
+          "label": "安全指令位置",
+          "placeholder": "密码管理器紧急 access 或安全位置"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "为可信任的家庭成员或代理人记录其他实用备注。请勿在此存放账户密钥。",
+      "fields": {
+        "notes": {
+          "placeholder": "非机密备注或指向安全记录的提示"
+        }
+      }
+    }
+  },
+  "options": {
+    "insurance_type": {
+      "total_permanent_disability": "完全永久残疾",
+      "house": "房子",
+      "vehicle": "车辆"
+    },
+    "account_type": {
+      "everyday_transaction": "日常/交易",
+      "term_deposit": "Term 存款",
+      "my_ir_real_me_reference_only": "myIR / RealMe（仅供参考）",
+      "banking_kiwi_saver": "银行/KiwiSaver"
+    },
+    "asset_type": {
+      "pie_fund": "PIE 基金"
+    },
+    "plan_type": {
+      "kiwi_saver": "KiwiSaver",
+      "nz_superannuation": "NZ 退休金",
+      "workplace_pension": "职场养老金",
+      "veterans_pension": "Veterans 养老金",
+      "work_and_income_payment": "Work and Income 付款",
+      "acc_support": "ACC 支持",
+      "student_loan": "学生贷款"
+    },
+    "liability_type": {
+      "ird_tax": "IRD / 税"
+    },
+    "income_type": {
+      "self_employment": "自营职业",
+      "kiwi_saver_pension": "KiwiSaver / 养老金",
+      "nz_superannuation": "NZ 退休金",
+      "work_and_income_payment": "Work and Income 付款",
+      "acc_payment": "ACC 付款"
+    },
+    "record_type": {
+      "inland_revenue_individual_tax": "Inland Revenue 个人税",
+      "ird_business_gst": "IRD 商业 / GST",
+      "rates_local_council": "Rates / 地方议会",
+      "acc": "ACC",
+      "work_and_income_msd": "Work and Income / MSD"
+    },
+    "document_type": {
+      "enduring_power_attorney_property": "持久授权书 - 财产",
+      "enduring_power_attorney_personal": "持久授权书 - 个人护理和福利",
+      "advance_directive": "预先指示",
+      "relationship_property_agreement": "关系财产协议",
+      "welfare_guardian_court_order": "福利监护人/法院命令",
+      "ird_correspondence": "IRD 对应",
+      "nhi_health_records": "NHI / 健康记录",
+      "will_epa_advance_directive": "意愿 / EPA / 预先指示",
+      "record_of_title_mortgage": "产权/抵押记录",
+      "kiwi_saver_pension_records": "KiwiSaver / 养老金记录",
+      "tax_returns_income_summaries": "纳税申报表/收入摘要"
+    },
+    "account_preference": {
+      "review_with_whanau": "与 whānau 一起回顾"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_10": "如涉及警方、消防或救护车的紧急情况，请立即致电 111。",
+      "item_23": "如需非紧急健康建议，请拨打健康热线 0800 611 116。",
+      "item_17": "如需毒物建议，请致电国家毒物中心 0800 764 766。",
+      "item_14": "如需短期情感支持，请致电或短信 1737。如有人面临即时危险，请致电 111。",
+      "item_57": "查看紧急联系人、健康信息、法律文件位置、保险、银行账户、KiwiSaver、养老金及主要负债。",
+      "item_67": "使用官方丧亲及机构流程。未经授权不得使用账户或凭据。",
+      "item_40": "请将导出记录加密，切勿存放密码、PIN、myIR/RealMe 凭据、验证码或恢复密钥。"
+    },
+    "legalNotes": {
+      "item_105": "公共资助的健康和残障服务有资格规则。ACC 是另一项独立的意外伤害计划，其受理和支持取决于相关规则。",
+      "item_01": "用于房产的持久授权书（EPA）与用于个人护理和福利的 EPA 不同。授权在死亡时终止；遗嘱执行人权力来自遗嘱及必要的法院授予书。",
+      "item_25": "遗产管理、遗嘱认证、税务、关系财产及信托问题可能因具体事实而异，并可能需要高等法院或专业意见。请向 Govt.nz、Inland Revenue 和合格的新西兰顾问核实。",
+      "item_58": "官方：死亡和丧亲之痛：https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/",
+      "item_100": "官方：遗嘱、遗产认证与遗产：https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/wills-probate-estates/",
+      "item_61": "官方：持久授权书：https://www.govt.nz/browse/family-and-whanau/power-of-attorney-enduring-and-ordinary/",
+      "item_60": "官方：已故者遗产与税务：https://www.ird.govt.nz/roles/deceased-estates",
+      "item_95": "官方：公共资助的医疗保健资格：https://www.healthnz.govt.nz/hospitals-services/eligibility-subsidies/publicly-funded-healthcare",
+      "item_30": "健康支持：https://www.govt.nz/browse/health/health-services/",
+      "item_12": "危机支持：1737：https://1737.org.nz/",
+      "item_101": "毒物建议：国家毒物中心：https://poisons.co.nz/"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "用于官方、健康、财务和政府流程的身份及联系方式。IRD 和 NHI 标识符属于敏感且可选信息。",
+        "usefulFor": {
+          "item_23": "Inland Revenue",
+          "item_04": "银行和 KiwiSaver 提供商",
+          "item_16": "医疗服务提供者"
+        },
+        "firstActions": {
+          "item_24": "妥善保护 IRD 信息，仅在必要时共享",
+          "item_14": "保持最新的地址和联系方式"
+        },
+        "criticalFields": {
+          "item_09": "IRD 编号（如果有用）",
+          "item_13": "NHI 编号（如果已知）"
+        }
+      },
+      "emergencyContacts": {
+        "description": "可信任人员及其可能的角色；列名本身不授予作出决定或访问账户的法律权限。",
+        "usefulFor": {
+          "item_08": "医疗服务提供者"
+        },
+        "firstActions": {
+          "item_11": "查找另行签署的正式任命文件，以便在需要授权时使用"
+        }
+      },
+      "healthAndCareInformation": {
+        "description": "可选的健康和护理信息及正式指示的存放位置。公共资助护理须符合资格条件；ACC 可能涵盖符合条件的意外相关伤害。",
+        "firstActions": {
+          "item_02": "紧急情况请致电 111",
+          "item_12": "查找任何预先指示，并确认其为当前签署文件"
+        },
+        "criticalFields": {
+          "item_04": "GP / 医疗中心"
+        }
+      },
+      "insuranceDetails": {
+        "description": "私人、雇主、房屋、车辆及其他保险。公共医疗资格与私人保险及 ACC 分开适用。",
+        "firstActions": {
+          "item_07": "与提供商核实保险范围和受益人详细信息"
+        }
+      },
+      "bankAccounts": {
+        "description": "新西兰银行和信用合作社账户，请使用机构采用的格式记录。",
+        "firstActions": {
+          "item_11": "将当前对账单保存在安全位置"
+        },
+        "criticalFields": {
+          "item_02": "账户号码（包括后缀）"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "存款、PIE 基金、证券、单位信托及其他投资。",
+        "firstActions": {
+          "item_13": "记录估值并保存最新对账单"
+        },
+        "criticalFields": {
+          "item_10": "近似值te (NZD)"
+        }
+      },
+      "pensionsAndGovernmentBenefits": {
+        "description": "KiwiSaver、NZ Super、工作场所计划和公共支持；资格和幸存者权利因计划而异。",
+        "usefulFor": {
+          "item_04": "KiwiSaver 提供商",
+          "item_07": "Work and Income",
+          "item_01": "ACC"
+        },
+        "firstActions": {
+          "item_05": "联系每个计划或机构了解通知和索赔 steps",
+          "item_01": "与提供商检查当前的受益人和提款记录",
+          "item_03": "使用当前的官方指南确认资格和税收待遇"
+        },
+        "criticalFields": {
+          "item_07": "方案/管理员",
+          "item_05": "会员/客户参考",
+          "item_02": "受益人/幸存者编号tes"
+        }
+      },
+      "propertyAndVehicles": {
+        "description": "房产、租赁、车辆、所有权、贷款及相关保险。",
+        "usefulFor": {
+          "item_06": "土地信息 New Zealand 和车辆管理局"
+        },
+        "criticalFields": {
+          "item_06": "产权记录/注册参考"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "债务及定期义务，包括联名借款人和担保人。",
+        "criticalFields": {
+          "item_08": "近似te 余额 (NZD)"
+        }
+      },
+      "employmentAndIncome": {
+        "description": "就业、商业、KiwiSaver、ACC 和政府付款来源。",
+        "usefulFor": {
+          "item_20": "Work and Income",
+          "item_01": "ACC"
+        },
+        "firstActions": {
+          "item_16": "保留税务摘要和奖励让ters"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "Inland Revenue 和其他机构的参考资料；从不存储门户凭据。",
+        "usefulFor": {
+          "item_10": "Inland Revenue",
+          "item_01": "ACC 和 MSD",
+          "item_30": "税务代理"
+        },
+        "firstActions": {
+          "item_11": "切勿分享 myIR、RealMe 或银行身份验证机密"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "遗产及丧失行为能力文件。财产 EPA 与个人护理和福利 EPA 是不同的新西兰安排。",
+        "usefulFor": {
+          "item_05": "律师和福利决策者",
+          "item_14": "律师和高等法院"
+        },
+        "firstActions": {
+          "item_14": "查找当前签署的文件并确认被任命人员",
+          "item_05": "按需确认相关 EPA 是否已生效",
+          "item_24": "使用 Govt.nz 和合格法律意见处理遗嘱认证、遗产及跨境问题"
+        },
+        "criticalFields": {
+          "item_07": "适用法律／备注"
+        }
+      },
+      "importantDocuments": {
+        "description": "身份、财务、健康和法律文件的索引。",
+        "usefulFor": {
+          "item_13": "瓦诺和家人"
+        }
+      },
+      "digitalAccountsAndDevices": {
+        "description": "安全盘点重要的在线账户、设备和恢复方式（而非密码）。"
+      },
+      "additionalDetails": {
+        "description": "其他不属于其他分类的实用备注；此处不要存放凭据或验证码。",
+        "usefulFor": {
+          "item_12": "可信任的家人和亲属"
+        }
+      }
+    },
+    "generalGuidance": {
+      "securityTips": {
+        "item_12": "切勿将密码、PIN、IRD 门户凭据、身份验证代码或恢复密钥放入导出中。"
+      }
+    },
+    "emergencyServices": {
+      "police": "111 用于紧急情况； 105 用于非紧急警察联系",
+      "poison_control": "国家毒物中心：0800 764 766",
+      "urgent_health_advice": "健康热线： 0800 611 116",
+      "suicide_prevention": "1737：致电或 text 寻求短暂的情感支持"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "新西兰丧亲事项的一般清单。采取行动前，请确认代表权限及现行法律、税务和机构要求。",
+    "meta": {
+      "title": "家庭恢复路线图——新西兰",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "审查政府消息来源；可能需要个人法律和税务建议",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "谨向您致以诚挚慰问。此清单旨在帮助您理清当前的首要事项。",
+      "howToUse": "遵循官方登记指南，确认遗嘱执行人或遗产管理人，通知相关机构，并保存每项行动的记录。"
+    },
+    "startHere": {
+      "0": "遵循官方死亡登记及证明流程。",
+      "1": "查找遗嘱并确定遗嘱执行人；检查是否需要高等法院授予遗产管理权或其他授权。",
+      "2": "视情况通知 Inland Revenue、Work and Income、ACC、银行、保险公司、雇主以及 KiwiSaver 或养老金机构。",
+      "3": "列出资产、债务、定期账单和索赔；更改付款或分配财产前先确认责任。",
+      "4": "保存相关联系人和文件记录；切勿使用他人的 myIR、RealMe、银行或设备凭据。"
+    },
+    "legalFramework": {
+      "0": "Govt.nz 的死亡、遗嘱、遗产认证及遗产流程。",
+      "1": "Inland Revenue 的最终个人及遗产税务责任。",
+      "2": "财产及个人护理和福利持久授权书是不同安排；持久授权书不指定遗嘱执行人，并在死亡时失效。",
+      "3": "KiwiSaver、NZ Super、ACC、保险、关系财产及信托规则取决于计划和个人情况。"
+    },
+    "phases": {
+      "0": {
+        "title": "登记并建立权限",
+        "timeframe": "最初几天",
+        "priority": "先做",
+        "focus": "遵循登记程序，查找遗嘱，并确定谁可采取行动。",
+        "keyActions": {
+          "0": {
+            "action": "按照官方登记流程取得死亡证明或机构要求的记录。",
+            "priority": "先做",
+            "why": "登记处和各机构对证据有各自要求。",
+            "legalRef": "https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/"
+          },
+          "1": {
+            "action": "查找遗嘱并确认遗嘱执行人；若无遗嘱、涉及海外资产或存在争议，应寻求专业意见。",
+            "priority": "先做",
+            "why": "遗嘱执行人或法院指定的遗产管理人负有责任，处理资产前可能需要相关授予书。",
+            "legalRef": "https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/wills-probate-estates/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "死亡登记及证明te详情",
+          "1": "遗嘱及附件",
+          "2": "执行人或管理员详细信息",
+          "3": "IRD 和 NHI 记录位置",
+          "4": "银行、KiwiSaver、保险、财产和债务参考资料"
+        },
+        "criticalMistakes": {
+          "0": "假设近亲自动拥有决策权",
+          "1": "认为持久授权书在死亡后仍有效",
+          "2": "将密码或恢复码保存在导出的记录中"
+        }
+      },
+      "1": {
+        "title": "通知并核实索赔",
+        "timeframe": "第一周",
+        "priority": "先做",
+        "focus": "通知政府机构和服务机构，并保存准确的遗产清单。",
+        "keyActions": {
+          "0": {
+            "action": "使用当前的丧亲流程联系 Inland Revenue 和其他相关政府机构。",
+            "priority": "先做",
+            "why": "税收、付款和权利可能需要更新ted；要求视情况而定。",
+            "legalRef": "https://www.ird.govt.nz/roles/deceased-estates"
+          },
+          "1": {
+            "action": "分别联系银行、保险公司、雇主、贷款机构、KiwiSaver 提供商及公用事业机构。",
+            "priority": "先做",
+            "why": "政府通知不等于完成私人机构的索赔或账户管理。",
+            "legalRef": "https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/what-to-do-someone-dies/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "提供者 statements",
+          "1": "KiwiSaver 和保险详细信息",
+          "2": "雇主和福利记录",
+          "3": "经常性票据和负债清单"
+        },
+        "criticalMistakes": {
+          "0": "自动停止必要的付款",
+          "1": "假设资产不属于遗产范围",
+          "2": "未确认责任就支付债务"
+        }
+      },
+      "2": {
+        "title": "管理并完成事项",
+        "timeframe": "随后几周和几个月",
+        "priority": "尽快办理",
+        "focus": "完成该遗产所需的法院、税务、房产及机构手续。",
+        "keyActions": {
+          "0": {
+            "action": "确认是否需要遗产认证或遗产管理书，并在需要时遵循高等法院程序。",
+            "priority": "先做",
+            "why": "具体程序取决于遗产及持有资产的机构。",
+            "legalRef": "https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/wills-probate-estates/"
+          },
+          "1": {
+            "action": "分配前，与 Inland Revenue 或合格税务顾问确认最终税务及遗产收入责任。",
+            "priority": "先做",
+            "why": "遗产可能持续产生收入并承担申报责任。",
+            "legalRef": "https://www.ird.govt.nz/roles/deceased-estates"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "如果需要的话，拨款或管理文件",
+          "1": "资产负债清单",
+          "2": "Inland Revenue对应",
+          "3": "属性和 KiwiSaver 记录"
+        },
+        "criticalMistakes": {
+          "0": "在确认法庭和纳税义务之前分配资产",
+          "1": "假设不适用遗产税或申报义务",
+          "2": "使用已故者的账户凭据"
+        }
+      },
+      "3": {
+        "title": "审查家庭安排",
+        "timeframe": "首要事项完成后",
+        "priority": "条件成熟时办理",
+        "focus": "审查幸存家庭的遗产、KiwiSaver、保险及安全信息安排。",
+        "keyActions": {
+          "0": {
+            "action": "与合适的专业人士审查遗嘱、持久授权、受益人、保险和紧急联系人。",
+            "priority": "准备好时",
+            "why": "重大的生活变化可能会使当前的任命或提名变得不合适。",
+            "legalRef": "https://www.govt.nz/browse/family-and-whanau/power-of-attorney-enduring-and-ordinary/"
+          },
+          "1": {
+            "action": "保留资产和数字账户索引；仅在合适的密码管理器中保存凭据。",
+            "priority": "准备好时",
+            "why": "安全索引可帮助获授权人员查找记录，同时不泄露机密。",
+            "legalRef": "提供商 terms 和安全指南"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "更新ted将和EPA信息",
+          "1": "当前 KiwiSaver 和保险记录",
+          "2": "安全家庭记录索引"
+        },
+        "criticalMistakes": {
+          "0": "保留过时的任命或受益人指定",
+          "1": "将凭据存储在电子表格或 PDF 中",
+          "2": "未能保留提供商确认信息"
+        }
+      }
+    },
+    "quickReference": {
+      "emergency": {
+        "number": "111",
+        "nonEmergencyPolice": "105",
+        "healthline": "0800 611 116",
+        "poisons": "0800 764 766",
+        "emotionalSupport": "1737 电话或短信"
+      },
+      "estate": {
+        "note": "检查遗嘱、遗嘱执行人，以及是否需要遗产认证或遗产管理书。",
+        "url": "https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/wills-probate-estates/"
+      },
+      "healthEligibility": {
+        "note": "获得公共资助医疗服务的资格取决于居留状态和计划规则；ACC 是另一项独立的意外伤害计划。",
+        "url": "https://www.healthnz.govt.nz/hospitals-services/eligibility-subsidies/publicly-funded-healthcare"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "执行者",
+        "definition": "遗嘱中指定的人员，负责依适用法律及必要授予管理遗产。"
+      },
+      "1": {
+        "term": "持久授权书",
+        "definition": "对财产或个人护理和福利作出决定的正式授权；它独立于遗嘱，并在死亡时失效。"
+      },
+      "2": {
+        "term": "概率te",
+        "definition": "高等法院授予遗嘱执行人在必要时管理遗产的权限。"
+      }
+    }
+  }
+}

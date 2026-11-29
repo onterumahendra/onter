@@ -1,0 +1,799 @@
+{
+  "countryName": "日本",
+  "forms": {
+    "personalDetails": {
+      "description": "家庭、医疗保健、财务和政府管理的身份和联系方式。我的号码高度敏感；仅在需要时记录并妥善保管。",
+      "fields": {
+        "full_name": {
+          "placeholder": "正式记录中显示的名称"
+        },
+        "name_japanese": {
+          "label": "日语名称（如果适用）",
+          "placeholder": "官方记录的汉字/假名"
+        },
+        "my_number": {
+          "label": "个人编号（我的编号，如果需要）",
+          "placeholder": "12 数字；请勿输入卡PIN",
+          "errors": {
+            "pattern": "我的号码应包含 12 数字或留空"
+          }
+        },
+        "residence_card_reference": {
+          "label": "居留卡/身份参考（如果适用）",
+          "placeholder": "仅供参考；不记录密码"
+        },
+        "passport_no": {
+          "label": "护照号码（如果适用）",
+          "placeholder": "护照号码"
+        },
+        "drivers_license_no": {
+          "label": "驾驶执照号码（如果适用）",
+          "placeholder": "驾驶执照号码"
+        },
+        "phone": {
+          "placeholder": "+81 或本地号码",
+          "errors": {
+            "required": "主要电话号码为必填项"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.jp",
+          "errors": {
+            "pattern": "输入有效的电子邮件地址或留空"
+          }
+        },
+        "residential_address": {
+          "label": "居住地址",
+          "placeholder": "都道府县、市町村、区、町、街区、建筑物、房间"
+        },
+        "prefecture": {
+          "label": "县（如果适用）",
+          "placeholder": "选择都道府县；如果在日本境外，则留空"
+        },
+        "postal_code": {
+          "label": "邮政编码（如果适用）",
+          "placeholder": "123-4567",
+          "errors": {
+            "pattern": "日本邮政编码应包含 7 位数字或留空"
+          }
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "值得信赖的人联系。被列入名单本身并不授予做出决策或访问账户的法律权力。",
+      "columns": {
+        "relationship": {
+          "label": "关系",
+          "placeholder": "伴侣、家庭成员、朋友或其他"
+        },
+        "name": {
+          "placeholder": "姓名",
+          "errors": {
+            "required": "姓名为必填项",
+            "minLength": "姓名为必填项"
+          }
+        },
+        "phone": {
+          "label": "电话号码",
+          "placeholder": "+81 或国际号码",
+          "errors": {
+            "required": "电话号码为必填项"
+          }
+        },
+        "contact_details": {
+          "label": "电子邮件/地址"
+        },
+        "role": {
+          "label": "角色/说明",
+          "placeholder": "紧急联系人、遗嘱执行人、监护人或其他"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "可选的健康和护理信息。个人编号卡作为保险证明使用时需要进行登记；资格确认文件可通过保险公司获得。",
+      "fields": {
+        "medical_practice": {
+          "label": "普通诊所/医疗保健提供者",
+          "placeholder": "诊所名称和联系方式"
+        },
+        "health_insurer": {
+          "placeholder": "雇主计划、市町村国民健康保险或其他保险公司"
+        },
+        "health_insurance_reference": {
+          "label": "健康保险参考（如果适用）",
+          "placeholder": "保险公司签发的文件的参考信息"
+        },
+        "medical_conditions": {
+          "placeholder": "相关诊断或护理需求"
+        },
+        "allergies": {
+          "placeholder": "已知的过敏、反应或未知"
+        },
+        "medications": {
+          "placeholder": "药物、剂量以及当前清单的保存位置"
+        },
+        "care_needs": {
+          "label": "护理/无障碍需求",
+          "placeholder": "相关沟通、可达性或护理需求"
+        },
+        "care_plan_location": {
+          "label": "预先护理/治疗偏好文件位置",
+          "placeholder": "当前正式记录的安全位置"
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "私人保险、雇主保险和其他保险。公共健康保险、长期护理保险和私人保单是不同的安排。",
+      "columns": {
+        "insured_name": {
+          "label": "保单持有人",
+          "placeholder": "保单上的姓名",
+          "errors": {
+            "required": "需要保单持有人"
+          }
+        },
+        "insurance_type": {
+          "label": "盖子类型",
+          "errors": {
+            "required": "选择封面类型"
+          }
+        },
+        "provider": {
+          "label": "保险公司/提供商",
+          "placeholder": "保险公司或提供商",
+          "errors": {
+            "required": "提供商为必填项"
+          }
+        },
+        "policy_no": {
+          "label": "政策/会员参考",
+          "placeholder": "政策或会员参考",
+          "errors": {
+            "required": "需要参考"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "银行账户",
+      "description": "日本银行和信用社账户。记录金融机构提供的分行和账户标识符；格式因银行而异。",
+      "columns": {
+        "holder_name": {
+          "label": "账户持有人",
+          "placeholder": "在银行登记的姓名",
+          "errors": {
+            "required": "需要账户持有人"
+          }
+        },
+        "bank_name": {
+          "label": "银行/金融机构",
+          "placeholder": "机构名称",
+          "errors": {
+            "required": "机构名称为必填项"
+          }
+        },
+        "account_type": {
+          "label": "账户类型"
+        },
+        "branch_code": {
+          "label": "分行名称/代码",
+          "placeholder": "由您的银行提供"
+        },
+        "account_no": {
+          "label": "帐号",
+          "placeholder": "如您的银行所示"
+        },
+        "ownership_notes": {
+          "placeholder": "联名持有人或授权代表详细信息"
+        },
+        "provider_contact": {
+          "label": "银行联系方式",
+          "placeholder": "丧亲或客户服务联系方式"
+        },
+        "document_location": {
+          "label": "声明位置"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "储蓄和投资",
+      "description": "储蓄和投资资产，包括NISA和iDeCo相关账户。记录截至日期的可选估算，并与提供商或合格顾问确认税务处理。",
+      "columns": {
+        "asset_type": {
+          "label": "资产类型"
+        },
+        "provider": {
+          "label": "提供者/机构",
+          "placeholder": "银行、经纪人、注册机构或提供商"
+        },
+        "account_reference": {
+          "label": "账户/持有参考",
+          "placeholder": "有用的话参考一下"
+        },
+        "owners": {
+          "placeholder": "独资、联名、信托或公司所有权"
+        },
+        "beneficiary": {
+          "label": "受益人/提名",
+          "placeholder": "当前指定的记录位置"
+        },
+        "value": {
+          "label": "近似值（JPY）",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "contact_location": {
+          "label": "联系方式/文件位置",
+          "placeholder": "提供者联系方式或安全记录位置"
+        }
+      }
+    },
+    "pensionsAndPublicBenefits": {
+      "description": "国民年金、厚生年金保险、遗属抚恤金、企业年金、iDeCo。资格和福利金额取决于缴款历史和计划规则。",
+      "columns": {
+        "provider": {
+          "label": "方案/管理员",
+          "placeholder": "日本养老金机构、雇主、基金或机构"
+        },
+        "member_reference": {
+          "label": "基本养老金/会员参考",
+          "placeholder": "记录位置或参考信息；安全储存"
+        },
+        "beneficiary": {
+          "label": "幸存者/受益人票据",
+          "placeholder": "记录当前计划和索赔详细信息的地方"
+        },
+        "contact": {
+          "label": "方案联系",
+          "placeholder": "官方网站或联系方式"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "description": "财产、租赁、车辆、产权和贷款。记录直辖市和县；所有权和转让流程取决于资产和情况。",
+      "columns": {
+        "address_description": {
+          "placeholder": "都道府县、直辖市、详细地址和邮政编码"
+        },
+        "owners": {
+          "label": "所有者/所有权"
+        },
+        "title_reference": {
+          "label": "标题/注册参考",
+          "placeholder": "产权、车辆登记或其他参考资料"
+        },
+        "mortgage_lien": {
+          "placeholder": "贷款人和参考人；没有登录详细信息"
+        },
+        "document_location": {
+          "label": "产权/租赁/注册地点"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "贷款和负债",
+      "description": "抵押贷款、信贷、税收和其他负债。付款或变更账户前确认法律责任。",
+      "columns": {
+        "creditor": {
+          "placeholder": "机构或组织"
+        },
+        "account_reference": {
+          "placeholder": "有用的话参考一下"
+        },
+        "borrowers": {
+          "label": "借款人/担保人",
+          "placeholder": "姓名和共同责任"
+        },
+        "balance": {
+          "label": "近似余额（JPY）",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "payment_details": {
+          "label": "付款/审核详情",
+          "placeholder": "可选数量和频率"
+        },
+        "contact_location": {
+          "placeholder": "联系或安全记录位置"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "description": "就业、商业、养老金和政府支付来源。",
+      "columns": {
+        "organisation": {
+          "placeholder": "雇主或计划"
+        },
+        "survivor_benefit": {
+          "placeholder": "记录计划或计划条款的地方"
+        },
+        "document_location": {
+          "placeholder": "工资单、预扣税单或奖励信"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "税务和政府记录",
+      "description": "国税厅、市町村政府、养老金机构等机构的参考详细信息。切勿记录个人编号卡 PIN 码或电子税务凭证。",
+      "columns": {
+        "authority": {
+          "placeholder": "国税厅、市町村、日本年金公团、保险公司"
+        },
+        "reference": {
+          "placeholder": "可选帐户或参考"
+        },
+        "period_location": {
+          "label": "纳税年度/市政府"
+        },
+        "adviser": {
+          "label": "税务顾问/联系方式"
+        },
+        "document_location": {
+          "label": "退货/通信地点"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "法律和遗产规划",
+      "description": "索引遗嘱、公证文件、成人监护权和护理偏好。 A 私人授权书、遗嘱、家庭法院监护安排具有不同的法律效力。",
+      "columns": {
+        "jurisdiction": {
+          "label": "适用法律/注释",
+          "placeholder": "日本或相关跨境法律"
+        },
+        "review_date": {
+          "label": "制作/上次评论"
+        },
+        "appointed_person": {
+          "label": "遗嘱执行人/监护人/代表",
+          "placeholder": "姓名和联系方式（如果适用）"
+        },
+        "professional_contact": {
+          "label": "公证人/律师/顾问",
+          "placeholder": "办公室和联系方式"
+        },
+        "document_location": {
+          "placeholder": "安全位置和登记/法庭详细信息"
+        },
+        "instructions": {
+          "label": "说明/注释",
+          "placeholder": "指向正式指示；不要复制敏感内容"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "原件和当前副本保存位置的索引，而不是文档本身。",
+      "columns": {
+        "location": {
+          "placeholder": "物理或安全数字位置",
+          "errors": {
+            "required": "位置为必填项"
+          }
+        },
+        "contact": {
+          "placeholder": "值得信赖的人、律师或机构"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "数字帐户和设备",
+      "description": "盘点重要的服务和设备。切勿输入密码、个人编号卡 PIN、电子税务凭证、一次性代码、安全答案或恢复密钥。",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "用户名或电子邮件（如果可以安全记录）"
+        },
+        "recovery_method": {
+          "label": "恢复/多因素方法",
+          "placeholder": "仅方法；没有代码或秘密值"
+        },
+        "legacy_contact": {
+          "placeholder": "人员及联系方式"
+        },
+        "instructions_location": {
+          "label": "安全指令位置",
+          "placeholder": "密码管理器紧急访问或安全位置"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "为值得信赖的家庭成员或代表提供的其他实用说明。不要将帐户机密放在这里。",
+      "fields": {
+        "notes": {
+          "placeholder": "非秘密笔记或指向安全记录的指针"
+        }
+      }
+    }
+  },
+  "options": {
+    "prefecture": {
+      "hokkaido": "北海道",
+      "aomori": "青森",
+      "iwate": "岩手县",
+      "miyagi": "宫城",
+      "akita": "秋田",
+      "yamagata": "山形",
+      "fukushima": "福岛",
+      "ibaraki": "茨城",
+      "tochigi": "栃木",
+      "gunma": "群马",
+      "saitama": "埼玉",
+      "chiba": "千叶",
+      "tokyo": "东京",
+      "kanagawa": "神奈川",
+      "niigata": "新泻",
+      "toyama": "富山",
+      "ishikawa": "石川",
+      "fukui": "福井",
+      "yamanashi": "山梨县",
+      "nagano": "长野",
+      "gifu": "岐阜",
+      "shizuoka": "静冈",
+      "aichi": "爱知县",
+      "mie": "三重",
+      "shiga": "滋贺县",
+      "kyoto": "京都",
+      "osaka": "大阪",
+      "hyogo": "兵库县",
+      "nara": "奈良",
+      "wakayama": "和歌山",
+      "tottori": "鸟取",
+      "shimane": "岛根",
+      "okayama": "冈山",
+      "hiroshima": "广岛",
+      "yamaguchi": "山口",
+      "tokushima": "德岛",
+      "kagawa": "香川",
+      "ehime": "爱媛",
+      "kochi": "高知",
+      "fukuoka": "福冈",
+      "saga": "佐贺",
+      "nagasaki": "长崎",
+      "kumamoto": "熊本",
+      "oita": "大分",
+      "miyazaki": "宫崎",
+      "kagoshima": "鹿儿岛",
+      "okinawa": "冲绳"
+    },
+    "myna_health_registration": {
+      "not_registered_use_eligibility": "未注册/使用资格证书"
+    },
+    "account_type": {
+      "ordinary_deposit": "普通存款",
+      "savings_deposit": "储蓄存款"
+    },
+    "asset_type": {
+      "nisa_account": "NISA账户",
+      "i_de_co_account": "iDeCo账户",
+      "investment_trust": "投资信托"
+    },
+    "plan_type": {
+      "survivors_basic_pension": "遗属基本养老金",
+      "survivors_employees_pension": "遗属雇员养老金",
+      "corporate_pension": "企业年金",
+      "i_de_co": "爱迪科",
+      "public_assistance_other_benefit": "公共援助/其他福利"
+    },
+    "liability_type": {
+      "housing_loan": "住房贷款"
+    },
+    "income_type": {
+      "self_employment": "自营职业",
+      "corporate_pension_i_de_co": "企业养老金 / iDeCo",
+      "public_benefit": "公益"
+    },
+    "record_type": {
+      "consumption_tax_business": "消费税/营业",
+      "national_pension_employees": "国民年金/厚生年金"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_06": "如果日本发生警察紧急情况，请致电 110；如需火警或救护车，请致电 119。",
+      "item_16": "如需医疗护理，请携带已登记的个人编号卡健康保险证明书或保险公司签发的资格确认文件（视情况而定）。",
+      "item_59": "查看紧急联系人、健康信息、法律文件位置、保险、银行、投资、养老金和基本责任。",
+      "item_29": "如果有人死亡，请联系市政府、日本年金机构、相关金融机构、保险公司和税务局；要求视情况而定。",
+      "item_41": "保持导出加密。切勿将个人号码卡 PIN、电子税务凭证、密码、验证码或恢复密钥放入其中。"
+    },
+    "legalNotes": {
+      "item_51": "我的号码是分配给在日本拥有居住记录的人的 12 数字标识符。个人编号卡是单独的卡；我的号码本身就是敏感的个人信息。",
+      "item_111": "自12月2024起，不再发放新的健康保险凭证。现有证书在到期前仍然有效，截至 12 月 1 日，2025；根据目前的安排，使用已注册的个人编号卡或保险公司颁发的资格证书。与保险公司确认。",
+      "item_43": "日本的国民年金和厚生年金保险有不同的加入和给付规则。遗属福利取决于缴款记录和资格。",
+      "item_39": "遗产税可能根据遗产、居住地、公民身份和其他情况而适用。国家税务局公布当前的门槛和申报规则；不要依赖此管理器中的静态金额。",
+      "item_03": "成人监护、自愿监护、遗嘱和私人授权书是不同的法律机制。与家庭法院、公证人或合格的日本律师确认正式要求。",
+      "item_84": "官方：日本公共养老金福利：https://www.nenkin.go.jp/international/english/japanese-system/index.html",
+      "item_21": "紧急电话号码：日本国家旅游局：https://www.japan.travel/en/plan/emergencies/"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "市政、卫生、财务和法律程序的身份和联系方式。我的号码是敏感的 12 数字标识符；个人编号卡是单独的卡。",
+        "usefulFor": {
+          "item_15": "健康保险公司和医疗保健提供者"
+        },
+        "firstActions": {
+          "item_17": "对“我的号码”详细信息保密，仅在授权或需要时才共享",
+          "item_31": "安全地存储居住地和护照详细信息"
+        },
+        "criticalFields": {
+          "item_08": "个人编号（我的编号，如果需要）",
+          "item_18": "州"
+        }
+      },
+      "emergencyContacts": {
+        "description": "值得信赖的人及其可能的角色；列出某人并不授予法律或财务权力。",
+        "firstActions": {
+          "item_15": "在需要授权的地方找到单独的遗嘱或法院任命文件"
+        }
+      },
+      "healthAndCareInformation": {
+        "description": "可选的健康和护理信息。个人编号卡作为健康保险证明使用时需要进行登记；如果适用，可以使用资格证书。",
+        "usefulFor": {
+          "item_12": "健康保险公司"
+        },
+        "firstActions": {
+          "item_05": "如需救护车紧急情况，请致电 119",
+          "item_10": "与保险公司核实健康保险状况并保留当前的资格文件"
+        }
+      },
+      "insuranceDetails": {
+        "description": "私人、雇主和其他政策；公共健康保险和长期护理保险有单独的法定安排。",
+        "firstActions": {
+          "item_20": "查找保单时间表和理赔联系人",
+          "item_12": "检查保单是私人的、雇主提供的还是法定的承保范围"
+        }
+      },
+      "bankAccounts": {
+        "description": "日本银行和信用合作社账户，附有银行、分行和账户参考信息。",
+        "firstActions": {
+          "item_09": "确保帐户详细信息和报表的安全"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "存款、NISA、iDeCo、证券、房地产等投资。",
+        "criticalFields": {
+          "item_08": "近似值（JPY）"
+        }
+      },
+      "pensionsAndPublicBenefits": {
+        "description": "国民年金、雇员年金保险、遗属福利和雇主计划；权利取决于贡献和资格规则。",
+        "usefulFor": {
+          "item_02": "日本年金服务"
+        },
+        "firstActions": {
+          "item_05": "有关通知和索赔事宜，请联系日本年金机构或计划管理员",
+          "item_02": "检查缴款记录和遗属福利",
+          "item_08": "确保基本养老金号码记录安全"
+        },
+        "criticalFields": {
+          "item_02": "基本养老金/会员参考"
+        }
+      },
+      "propertyAndVehicles": {
+        "description": "财产、租赁、车辆、产权、住房、贷款和相关保险。",
+        "firstActions": {
+          "item_11": "查找产权、住房、贷款和登记记录",
+          "item_06": "与相关市政府或专业人士确认所有权和转让要求"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "债务和经常性义务，包括联合借款人和担保。",
+        "criticalFields": {
+          "item_06": "近似余额（JPY）"
+        }
+      },
+      "employmentAndIncome": {
+        "description": "就业、商业、养老金和政府支付来源。",
+        "usefulFor": {
+          "item_07": "日本年金服务",
+          "item_10": "市级和国家级机构"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "国家税务局、市政府、养老金或保险服务部门的参考信息；切勿存储在线凭据。",
+        "usefulFor": {
+          "item_20": "国税厅",
+          "item_13": "日本年金服务"
+        },
+        "firstActions": {
+          "item_12": "切勿共享个人编号卡 PIN 码或电子税务凭证"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "遗嘱、成人监护权和护理偏好。家庭法庭监护、自愿监护、遗嘱和私人授权书具有不同的效力。"
+      },
+      "importantDocuments": {
+        "description": "身份、财务、健康、财产和法律文件的索引。"
+      },
+      "digitalAccountsAndDevices": {
+        "description": "A 在线帐户、设备和恢复指针（而不是密码）的安全清单。"
+      },
+      "additionalDetails": {
+        "description": "其他不适合其他部分的实用注释。不要在此处放置凭据或访问代码。"
+      }
+    },
+    "emergencyServices": {
+      "medical": "119 救护车",
+      "disaster_information": "遵循地方当局和官方防灾服务机构的警报和指示"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "A 日本死亡后的一般清单。行动前确认代表的权限以及当前的市政、养老金、法院和税务要求。",
+    "meta": {
+      "title": "家庭康复路线图 - 日本",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "审查政府消息来源；可能需要针对具体情况的法律和税务建议",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "对于您的损失，我们深感抱歉。该清单旨在使最初的实际步骤更加清晰。",
+      "howToUse": "遵循市政死亡登记说明，确定遗嘱执行人或代表，通知相关保险公司和提供者，并保存每项行动的记录。"
+    },
+    "startHere": {
+      "0": "遵循适用于具体情况的市死亡登记和居留卡程序。",
+      "1": "找到遗嘱并确定遗嘱执行人；如果没有遗嘱或遗产很复杂，请寻求法律建议。",
+      "2": "酌情联系健康保险公司、日本年金服务机构、银行、雇主、保险公司和税务局。",
+      "3": "列出资产、债务、定期付款和索赔；在更改付款或分配财产之前确认权力和义务。",
+      "4": "保留所提供的联系人、表格和文件的日志。切勿使用死者的个人号码卡 PIN 或在线凭据。"
+    },
+    "legalFramework": {
+      "0": "市政死亡和居民记录程序。",
+      "1": "日本国民年金和雇员年金保险遗属给付规则。",
+      "2": "国家税务局遗产税和最终所得税规则。",
+      "3": "家事法庭成人监护程序及相关公证文书。",
+      "4": "银行、保险公司、财产和投资提供商流程。"
+    },
+    "phases": {
+      "0": {
+        "title": "注册并建立权限",
+        "timeframe": "第一天",
+        "priority": "先做",
+        "focus": "遵循官方市政指示，找到遗嘱，并确定谁可以采取行动。",
+        "keyActions": {
+          "0": {
+            "action": "联系市政府办公室并遵循最新的死亡登记、居民记录和保险说明。",
+            "priority": "先做",
+            "why": "所需的步骤和文件取决于个人的居住地、身份和情况。",
+            "legalRef": "https://www.digital.go.jp/en/policies/mynumber/"
+          },
+          "1": {
+            "action": "找到遗嘱并确认遗嘱执行人；如果没有遗嘱、纠纷或跨境财产，请联系日本律师或公证人。",
+            "priority": "先做",
+            "why": "代表在管理资产之前可能需要正式授权。",
+            "legalRef": "https://www.courts.go.jp/english/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "死亡登记和证明详情",
+          "1": "遗嘱及附件",
+          "2": "执行人或代表详细信息",
+          "3": "我的号码和健康保险记录位置",
+          "4": "银行、养老金、保险、财产和责任参考资料"
+        },
+        "criticalMistakes": {
+          "0": "假设近亲自动拥有权力",
+          "1": "将个人编号和个人编号卡视为同一文件",
+          "2": "将卡 PIN 码或密码放入导出的记录中"
+        }
+      },
+      "1": {
+        "title": "通知保险公司和提供商",
+        "timeframe": "第一周",
+        "priority": "先做",
+        "focus": "通知医疗保险公司、养老金管理机构、金融机构、雇主和税务机构。",
+        "keyActions": {
+          "0": {
+            "action": "请联系健康保险公司和日本养老金服务机构，了解所需的通知、未偿福利和遗属索赔。",
+            "priority": "先做",
+            "why": "保险和养老金安排取决于入学和缴款记录。",
+            "legalRef": "https://www.nenkin.go.jp/international/english/"
+          },
+          "1": {
+            "action": "分别联系银行、雇主、保险公司、经纪人和服务提供商；确认其权限和文件要求。",
+            "priority": "先做",
+            "why": "没有一个通知可以解决所有私人账户和索赔问题。",
+            "legalRef": "提供者的官方丧亲流程"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "保险和健康保险记录",
+          "1": "养老金报表和福利文件",
+          "2": "银行和投资报表",
+          "3": "雇主和税务记录"
+        },
+        "criticalMistakes": {
+          "0": "自动停止必要的付款",
+          "1": "个人编号卡作为未登记的健康保险证明",
+          "2": "支付债务但未确认责任"
+        }
+      },
+      "2": {
+        "title": "管理并最终确定",
+        "timeframe": "接下来的几周和几个月",
+        "priority": "道顺",
+        "focus": "在最终分配之前完成所需的法院、税务、财产和提供商程序。",
+        "keyActions": {
+          "0": {
+            "action": "与相关家庭法院、公证人或日本律师确认所需的遗产程序和代表权。",
+            "priority": "先做",
+            "why": "适当的程序取决于遗嘱、遗产、资产和情况。",
+            "legalRef": "https://www.courts.go.jp/english/"
+          },
+          "1": {
+            "action": "与国家税务局或合格的税务顾问核实遗产税和最终所得税要求。",
+            "priority": "先做",
+            "why": "纳税范围和申报义务取决于居住地、继承人、遗产价值和现行规则。",
+            "legalRef": "https://www.nta.go.jp/english/taxes/others/02/15001.htm"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "法院或公证文件（如果需要）",
+          "1": "资产负债清单",
+          "2": "纳税申报表和 NTA 对应",
+          "3": "养老金和财产记录"
+        },
+        "criticalMistakes": {
+          "0": "依赖旧的税收起征点或截止日期",
+          "1": "在检查权力和纳税义务之前分配财产",
+          "2": "使用死者的电子凭证"
+        }
+      },
+      "3": {
+        "title": "审查家庭安排",
+        "timeframe": "当即时任务完成时",
+        "priority": "准备好时",
+        "focus": "审查幸存家庭的遗嘱、监护权、养老金、健康保险和安全记录安排。",
+        "keyActions": {
+          "0": {
+            "action": "与适当的专业人员一起审查遗嘱、自愿监护合同、家庭法庭安排、护理偏好、保险和养老金记录。",
+            "priority": "准备好时",
+            "why": "在发生重大家庭变化后，法律任命和福利提名可能会变得过时。",
+            "legalRef": "https://www.courts.go.jp/english/"
+          },
+          "1": {
+            "action": "保留资产和数字账户索引；仅将凭据存储在合适的密码管理器中。",
+            "priority": "准备好时",
+            "why": "A 安全索引可帮助授权人员在不泄露秘密的情况下查找记录。",
+            "legalRef": "提供商条款和安全指南"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "更新的遗嘱和监护信息",
+          "1": "当前养老金和保险记录",
+          "2": "安全家庭记录索引"
+        },
+        "criticalMistakes": {
+          "0": "留下过时的代表或提名",
+          "1": "将凭据存储在电子表格或 PDF 中",
+          "2": "未能保留提供商确认信息"
+        }
+      }
+    },
+    "quickReference": {
+      "emergency": {
+        "police": "110",
+        "ambulanceAndFire": "119",
+        "touristInformation": "JNTO访客热线信息：https://www.japan.travel/en/plan/hotline/"
+      },
+      "healthInsurance": {
+        "note": "请确认个人编号卡是否已登记为健康保险证明书或保险人是否发行了资格证明书。"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "我的号码",
+        "definition": "分配给在日本有住民记录的人的 12 位数的个人编号；它与可选的个人编号卡不同。"
+      },
+      "1": {
+        "term": "个人编号卡",
+        "definition": "根据目前的安排，可用于在线办理手续并在注册后作为健康保险凭证的身份证。"
+      },
+      "2": {
+        "term": "遗属抚恤金",
+        "definition": "国民年金或厚生年金保险制度下的符合资格的遗属可以享受的年金福利。"
+      }
+    }
+  }
+}

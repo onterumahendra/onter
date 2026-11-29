@@ -1,0 +1,855 @@
+{
+  "countryName": "香港",
+  "forms": {
+    "personalDetails": {
+      "description": "家庭、医疗保健、财务和政府管理的身份和联系方式。 HKID 详细信息非常敏感，应仅在需要时记录。",
+      "fields": {
+        "full_name": {
+          "placeholder": "正式记录中显示的名称"
+        },
+        "hkid_number": {
+          "label": "香港身份证号码（如适用）",
+          "placeholder": "如您的 HKID 上所示；安全储存"
+        },
+        "identity_status": {
+          "label": "身份/移民身份"
+        },
+        "passport_no": {
+          "label": "护照/旅行证件号码",
+          "placeholder": "如果适用"
+        },
+        "drivers_license_no": {
+          "label": "驾驶执照号码（如果适用）",
+          "placeholder": "驾驶执照号码"
+        },
+        "phone": {
+          "placeholder": "+852 或国际号码",
+          "errors": {
+            "required": "主要电话号码为必填项"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.hk",
+          "errors": {
+            "pattern": "输入有效的电子邮件地址或留空"
+          }
+        },
+        "residential_address": {
+          "label": "居住地址",
+          "placeholder": "香港建筑物、楼层、单位、街道、地区"
+        },
+        "district": {
+          "label": "区"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "值得信赖的人联系。被列入名单本身并不授予做出决策或访问账户的法律权力。",
+      "columns": {
+        "relationship": {
+          "label": "关系",
+          "placeholder": "伴侣、家庭成员、朋友或其他"
+        },
+        "name": {
+          "placeholder": "姓名",
+          "errors": {
+            "required": "姓名为必填项",
+            "minLength": "姓名为必填项"
+          }
+        },
+        "phone": {
+          "label": "电话号码",
+          "placeholder": "+852 或国际号码",
+          "errors": {
+            "required": "电话号码为必填项"
+          }
+        },
+        "contact_details": {
+          "label": "电子邮件/地址"
+        },
+        "role": {
+          "label": "角色/说明",
+          "placeholder": "紧急联系人、遗嘱执行人、律师或其他"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "可选的健康和护理信息。公共医疗费用和资格取决于状态和适用的规则；公共服务和私人服务是不同的。",
+      "fields": {
+        "medical_practice": {
+          "label": "普通医生/诊所",
+          "placeholder": "医生、诊所和联系方式"
+        },
+        "health_record_reference": {
+          "label": "医院管理局/健康记录参考号（如已知）",
+          "placeholder": "由您的医疗保健提供者提供"
+        },
+        "medical_conditions": {
+          "placeholder": "相关诊断或护理需求"
+        },
+        "allergies": {
+          "placeholder": "已知的过敏、反应或未知"
+        },
+        "medications": {
+          "placeholder": "药物、剂量以及当前清单的保存位置"
+        },
+        "care_needs": {
+          "label": "护理/无障碍需求",
+          "placeholder": "相关沟通、可达性或护理需求"
+        },
+        "care_plan_location": {
+          "label": "预先指示/护理计划地点",
+          "placeholder": "当前正式文件的安全位置"
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "私人、雇主、财产和其他政策。公立医院管理局的服务有单独的资格和收费安排。",
+      "columns": {
+        "insured_name": {
+          "label": "保单持有人",
+          "placeholder": "保单上的姓名",
+          "errors": {
+            "required": "需要保单持有人"
+          }
+        },
+        "insurance_type": {
+          "label": "盖子类型",
+          "errors": {
+            "required": "选择封面类型"
+          }
+        },
+        "provider": {
+          "label": "保险公司/提供商",
+          "placeholder": "保险公司或提供商",
+          "errors": {
+            "required": "提供商为必填项"
+          }
+        },
+        "policy_no": {
+          "label": "政策/会员参考",
+          "placeholder": "政策或会员参考",
+          "errors": {
+            "required": "需要参考"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "银行账户",
+      "description": "香港银行及储值账户。记录各机构提供的账户格式和付款标识符；切勿包含密码或安全代码。",
+      "columns": {
+        "holder_name": {
+          "label": "账户持有人",
+          "placeholder": "账户上的姓名",
+          "errors": {
+            "required": "需要账户持有人"
+          }
+        },
+        "bank_name": {
+          "label": "银行/机构",
+          "placeholder": "机构名称",
+          "errors": {
+            "required": "机构名称为必填项"
+          }
+        },
+        "account_type": {
+          "label": "账户类型"
+        },
+        "account_no": {
+          "label": "帐号",
+          "placeholder": "如您所在机构所示"
+        },
+        "bank_branch_code": {
+          "placeholder": "由您的机构提供"
+        },
+        "fps_identifier": {
+          "label": "FPS 标识符（如果适用）",
+          "placeholder": "手机、电子邮件、FPS ID 或其他链接标识符"
+        },
+        "ownership_notes": {
+          "placeholder": "联名持有人或授权签字人详细信息"
+        },
+        "provider_contact": {
+          "label": "银行联系方式",
+          "placeholder": "丧亲或客户服务联系方式"
+        },
+        "document_location": {
+          "label": "声明位置"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "储蓄和投资",
+      "description": "储蓄和投资资产。记录可选的估计值以及截止日期；与提供商确认所有权、税务处理和受益人详细信息。",
+      "columns": {
+        "asset_type": {
+          "label": "资产类型"
+        },
+        "provider": {
+          "label": "提供者/机构",
+          "placeholder": "银行、经纪人、注册机构或提供商"
+        },
+        "account_reference": {
+          "label": "账户/持有参考",
+          "placeholder": "有用的话参考一下"
+        },
+        "owners": {
+          "placeholder": "独资、联名、信托或公司所有权"
+        },
+        "beneficiary": {
+          "label": "受益人/提名",
+          "placeholder": "当前指定的记录位置"
+        },
+        "value": {
+          "label": "近似值（HKD）",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "contact_location": {
+          "label": "联系方式/文件位置",
+          "placeholder": "提供者联系方式或安全记录位置"
+        }
+      }
+    },
+    "mpfPensionsAndBenefits": {
+      "title": "MPF，养老金和福利",
+      "description": "强制性公积金（MPF）、职业退休计划条例（ORSO）计划、公共服务养老金和福利。死亡索赔和资格取决于计划和法律规则。",
+      "columns": {
+        "plan_type": {
+          "label": "计划/福利类型",
+          "errors": {
+            "required": "选择计划或福利类型"
+          }
+        },
+        "provider": {
+          "label": "方案/管理员",
+          "placeholder": "MPF 受托人、雇主或机构",
+          "errors": {
+            "required": "需要管理员"
+          }
+        },
+        "employer": {
+          "label": "雇主（如果适用）",
+          "placeholder": "现任或前任雇主"
+        },
+        "member_reference": {
+          "label": "会员/索赔参考",
+          "placeholder": "有用的话参考一下"
+        },
+        "beneficiary": {
+          "label": "受益人/遗产代表备注",
+          "placeholder": "记录提名、遗嘱或索赔文件的地方"
+        },
+        "contact": {
+          "label": "方案联系",
+          "placeholder": "官方网站或联系方式"
+        },
+        "document_location": {
+          "label": "声明/决定函位置",
+          "placeholder": "安全的存储位置"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "description": "财产、租赁、车辆、产权、贷款和相关保险。记录地区和详细地址；香港不使用邮政编码系统。",
+      "columns": {
+        "address_description": {
+          "placeholder": "建筑物、楼层、公寓、街道、区域和资产描述"
+        },
+        "owners": {
+          "label": "所有者/所有权"
+        },
+        "title_reference": {
+          "label": "标题/注册参考",
+          "placeholder": "土地登记处、车辆登记处或其他参考资料"
+        },
+        "mortgage_lien": {
+          "placeholder": "贷款人和参考人；没有登录详细信息"
+        },
+        "document_location": {
+          "label": "产权/租赁/注册地点"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "贷款和负债",
+      "description": "抵押贷款、信贷、税收和其他负债。付款或变更账户前确认法律责任。",
+      "columns": {
+        "creditor": {
+          "placeholder": "机构或组织"
+        },
+        "account_reference": {
+          "placeholder": "有用的话参考一下"
+        },
+        "borrowers": {
+          "label": "借款人/担保人",
+          "placeholder": "姓名和共同责任"
+        },
+        "balance": {
+          "label": "近似余额（HKD）",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "payment_details": {
+          "label": "付款/审核详情",
+          "placeholder": "可选数量和频率"
+        },
+        "contact_location": {
+          "placeholder": "联系或安全记录位置"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "description": "就业、商业、MPF、养老金和政府支付来源。",
+      "columns": {
+        "organisation": {
+          "placeholder": "雇主或计划"
+        },
+        "survivor_benefit": {
+          "placeholder": "记录计划或计划条款的地方"
+        },
+        "document_location": {
+          "placeholder": "工资单、纳税申报表或奖励信"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "税务和政府记录",
+      "description": "税务局 (IRD)、MPFA 和政府服务的参考详细信息。切勿记录 iAM Smart、eTAX 或银行凭证。",
+      "columns": {
+        "authority": {
+          "placeholder": "IRD、MPFA、住房部门或其他机构"
+        },
+        "reference": {
+          "placeholder": "可选帐户或参考"
+        },
+        "period_location": {
+          "label": "课税年份/区"
+        },
+        "adviser": {
+          "label": "税务顾问/联系方式"
+        },
+        "document_location": {
+          "label": "退货/通信地点"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "法律和遗产规划",
+      "description": "索引遗嘱、遗嘱认证登记处拨款、持久授权书和医疗保健指令。香港的法律文书和遗产程序因司法管辖区而异。",
+      "columns": {
+        "jurisdiction": {
+          "label": "适用法律/注释",
+          "placeholder": "香港或相关跨境法律"
+        },
+        "review_date": {
+          "label": "制作/上次评论"
+        },
+        "appointed_person": {
+          "label": "执行人/律师/代表",
+          "placeholder": "姓名和联系方式（如果适用）"
+        },
+        "professional_contact": {
+          "label": "律师/顾问",
+          "placeholder": "公司和联系方式"
+        },
+        "document_location": {
+          "placeholder": "安全位置和注册详细信息"
+        },
+        "instructions": {
+          "label": "说明/注释",
+          "placeholder": "指向正式指示；不要复制敏感内容"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "原件和当前副本保存位置的索引，而不是文档本身。",
+      "columns": {
+        "location": {
+          "placeholder": "物理或安全数字位置",
+          "errors": {
+            "required": "位置为必填项"
+          }
+        },
+        "contact": {
+          "placeholder": "值得信赖的人、律师或机构"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "数字帐户和设备",
+      "description": "盘点重要的服务和设备。切勿输入密码、PIN、iAM Smart 或 eTAX 凭证、一次性代码、安全答案或恢复密钥。",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "用户名或电子邮件（如果可以安全记录）"
+        },
+        "recovery_method": {
+          "label": "恢复/多因素方法",
+          "placeholder": "仅方法；没有代码或秘密值"
+        },
+        "legacy_contact": {
+          "placeholder": "人员及联系方式"
+        },
+        "instructions_location": {
+          "label": "安全指令位置",
+          "placeholder": "密码管理器紧急访问或安全位置"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "为值得信赖的家庭成员或代表提供的其他实用说明。不要将帐户机密放在这里。",
+      "fields": {
+        "notes": {
+          "placeholder": "非秘密笔记或指向安全记录的指针"
+        }
+      }
+    }
+  },
+  "options": {
+    "identity_status": {
+      "hong_kong_permanent_resident": "香港永久性居民",
+      "hong_kong_resident": "香港居民",
+      "non_permanent_resident": "非永久居民",
+      "visitor": "游客",
+      "other_not_applicable": "其他/不适用"
+    },
+    "district": {
+      "central_and_western": "中西区",
+      "eastern": "东",
+      "islands": "岛屿",
+      "kowloon_city": "九龙城",
+      "kwai_tsing": "葵青区",
+      "kwun_tong": "观塘",
+      "north": "北",
+      "sai_kung": "西贡",
+      "sha_tin": "沙田",
+      "sham_shui_po": "深水埗",
+      "southern": "南方",
+      "tai_po": "大埔",
+      "tsuen_wan": "荃湾",
+      "tuen_mun": "屯门",
+      "wan_chai": "湾仔",
+      "wong_tai_sin": "黄大仙",
+      "yau_tsim_mong": "油尖旺",
+      "yuen_long": "元朗",
+      "outside_hong_kong": "香港以外地区"
+    },
+    "insurance_type": {
+      "medical_hospital": "医疗/医院",
+      "home_property": "主页 / 物业"
+    },
+    "account_type": {
+      "stored_value_facility": "储值工具",
+      "i_am_smart_e_tax_reference_only": "iAM Smart / 税务易（仅供参考）",
+      "banking_mpf": "银行 / MPF"
+    },
+    "asset_type": {
+      "residential_property": "住宅物业",
+      "tenancy": "租赁"
+    },
+    "plan_type": {
+      "mandatory_provident_fund_mpf": "强制性公积金 (MPF)",
+      "orso_scheme": "ORSO方案",
+      "annuity_retirement_product": "年金/退休产品",
+      "old_age_living_allowance": "老年生活津贴",
+      "comprehensive_social_security": "综合社会保障援助"
+    },
+    "liability_type": {
+      "salaries_tax_profits_tax": "薪俸税/利得税",
+      "rates_government_rent": "差饷 / 地租"
+    },
+    "income_type": {
+      "self_employment": "自营职业",
+      "mpf_retirement_income": "MPF / 退休收入",
+      "public_service_pension": "公共服务养老金",
+      "social_welfare_benefit": "社会福利金"
+    },
+    "record_type": {
+      "ird_salaries_tax": "IRD 薪俸税",
+      "profits_tax_business": "利得税/商业",
+      "mpf": "MPF",
+      "government_rent_rates": "地租/差饷",
+      "social_welfare_department": "社会福利署"
+    },
+    "document_type": {
+      "probate_grant": "遗嘱认证补助金",
+      "letters_of_administration": "管理书",
+      "advance_medical_directive": "预先医疗指示/预先指示",
+      "guardianship_court_order": "监护权/法院命令",
+      "birth_marriage_certificate": "出生/结婚证明",
+      "hong_kong_identity_card": "香港身份证",
+      "passport_travel_document": "护照/旅行证件",
+      "medical_hospital_records": "医疗/医院记录",
+      "will_probate_grant_epa": "遗嘱/遗嘱认证授予/EPA",
+      "mpf_orso_records": "MPF / ORSO 记录",
+      "ird_tax_returns_notices": "IRD 纳税申报表/通知"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_08": "如果在香港遇到紧急紧急情况，请致电 999。",
+      "item_54": "查看紧急联系人、健康详细信息、法律文件位置、保险、银行账户、MPF、养老金和基本负债。",
+      "item_33": "如果有人死亡，请确定遗嘱执行人或授权代表，并使用香港司法机构遗嘱认证登记处和提供商指示。",
+      "item_26": "香港遗嘱认证补助金涵盖香港遗产资产；海外财产可能需要在相关司法管辖区进行单独管理。",
+      "item_66": "使用官方银行、MPF、IRD 和服务提供商丧亲流程。未经授权，请勿访问帐户或使用凭据。",
+      "item_44": "保持导出加密。切勿在其中存储密码、iAM Smart 或 eTAX 凭证、验证码或恢复密钥。"
+    },
+    "legalNotes": {
+      "item_32": "香港有自己的身份、医疗、MPF、税务、遗嘱认证和财产制度；不对香港资产适用其他国家的规则。",
+      "item_31": "HKID 详细信息是敏感的个人数据。仅记录必要的内容，并仅与需要的组织共享。",
+      "item_33": "香港的公立医疗和私营医疗有区别；资格和费用取决于状态和服务规则。",
+      "item_120": "香港遗嘱认证注册处解释说，可能需要遗嘱认证、遗产管理书或附有遗嘱的遗产管理书。香港赠款涵盖香港房地产资产；海外资产可能需要单独管理。",
+      "item_50": "MPF 死亡抚恤金索赔是在 MPF 系统下管理的。与受托人及 MPFA 确认谁可以索赔以及需要哪些文件。",
+      "item_34": "香港薪俸税、利得税、物业税和遗产税问题取决于具体情况和相关日期。确认当前的 IRD 指导，而不是依赖此组织者中的固定阈值。",
+      "item_78": "官方：香港身份证：https://www.immd.gov.hk/eng/services/hkid/general_info.html",
+      "item_77": "官方：香港卫生系统概览：https://www.gov.hk/en/residents/health/hosp/overview.htm",
+      "item_79": "官方：香港司法机构遗嘱认证登记处：https://www.judiciary.hk/en/court_services_facilities/probate.html",
+      "item_88": "官方：MPF 权威机构：https://www.mpfa.org.hk/en/",
+      "item_62": "官方：香港政府一站通薪俸税资料：https://www.gov.hk/en/residents/taxes/taxfiling/taxrates/salariesrates.htm",
+      "item_18": "紧急情况：香港警方：https://www.police.gov.hk/",
+      "item_36": "身份和注册：移民局：https://www.immd.gov.hk/eng/services/birth-death-marriage-registration.html"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "香港政府、医疗保健、财务和法律程序的身份和联系方式。 HKID 详细信息非常敏感，仅应在需要时提供。",
+        "usefulFor": {
+          "item_22": "入境事务处",
+          "item_05": "银行和 MPF 受托人",
+          "item_19": "医院管理局及医护人员"
+        },
+        "firstActions": {
+          "item_34": "根据官方记录验证身份详细信息",
+          "item_23": "保护 HKID 详细信息并仅在需要时共享",
+          "item_20": "保持最新的居住地址和联系方式"
+        },
+        "criticalFields": {
+          "item_07": "香港身份证号码（如适用）",
+          "item_04": "区"
+        }
+      },
+      "emergencyContacts": {
+        "description": "值得信赖的人及其可能的角色；列出某人并不授予法律或财务权力。"
+      },
+      "healthAndCareInformation": {
+        "description": "可选的健康和护理信息。公共和私人服务有所不同，访问或费用取决于资格和服务规则。",
+        "usefulFor": {
+          "item_15": "医院管理局及诊所人员",
+          "item_06": "家庭和指定代表"
+        },
+        "firstActions": {
+          "item_09": "紧急情况请致电 999",
+          "item_15": "查找当前的护理偏好和相关医疗记录"
+        },
+        "criticalFields": {
+          "item_11": "普通医生/诊所",
+          "item_08": "医院管理局/健康记录参考号（如已知）"
+        }
+      },
+      "insuranceDetails": {
+        "description": "私人保险、雇主保险、财产保险和其他保险。公立医院管理局的服务与私人保险是分开的。",
+        "firstActions": {
+          "item_06": "与提供商核实保险范围和受益人详细信息"
+        }
+      },
+      "bankAccounts": {
+        "description": "香港银行和储值账户，具有机构提供的账户详细信息和可选的快速支付系统标识符。",
+        "firstActions": {
+          "item_07": "确保帐户和 FPS 详细信息的安全"
+        },
+        "criticalFields": {
+          "item_07": "银行/机构",
+          "item_11": "FPS 标识符（如果适用）"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "存款、证券、基金、财产权益和其他投资。",
+        "usefulFor": {
+          "item_10": "IRD和财务顾问"
+        },
+        "criticalFields": {
+          "item_07": "近似值（HKD）"
+        }
+      },
+      "mpfPensionsAndBenefits": {
+        "description": "MPF、ORSO、公共服务养老金和政府福利。死亡索赔和资格取决于计划和现行法律要求。",
+        "usefulFor": {
+          "item_03": "MPF 受托人",
+          "item_01": "雇主和 ORSO 管理员",
+          "item_04": "社会福利署",
+          "item_02": "遗嘱执行人和家属"
+        },
+        "firstActions": {
+          "item_03": "联系每个 MPF 受托人和雇主计划管理员",
+          "item_01": "询问需要哪些代表性文件和索赔表",
+          "item_02": "直接与提供商确认福利和提款详细信息"
+        },
+        "criticalFields": {
+          "item_03": "计划/福利类型",
+          "item_04": "方案/管理员",
+          "item_02": "会员/索赔参考",
+          "item_01": "受益人/遗产代表备注"
+        }
+      },
+      "propertyAndVehicles": {
+        "description": "财产、租赁、车辆、产权、贷款和相关保险。",
+        "usefulFor": {
+          "item_01": "银行和贷方",
+          "item_07": "土地注册处和保险公司"
+        },
+        "firstActions": {
+          "item_14": "查找产权、租赁和贷款记录",
+          "item_08": "与相关机构或律师确认所有权和转让步骤"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "债务和经常性义务，包括联合借款人和担保。",
+        "usefulFor": {
+          "item_02": "银行、IRD 和债权人"
+        },
+        "firstActions": {
+          "item_06": "询问保险或其他保险是否会影响余额"
+        },
+        "criticalFields": {
+          "item_05": "近似余额（HKD）"
+        }
+      },
+      "employmentAndIncome": {
+        "description": "就业、商业、MPF、退休和政府支付来源。",
+        "usefulFor": {
+          "item_09": "MPF 受托人",
+          "item_16": "社会福利署"
+        },
+        "firstActions": {
+          "item_07": "与相关机构核实付款是否继续",
+          "item_14": "保留税务和就业记录"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "IRD、MPFA和政府服务的参考；切勿记录在线帐户凭据。",
+        "usefulFor": {
+          "item_11": "税务局",
+          "item_17": "MPFA",
+          "item_08": "房屋署"
+        },
+        "firstActions": {
+          "item_08": "切勿分享 eTAX、iAM Smart 或银行身份验证机密"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "遗嘱、遗嘱认证书、管理书以及无行为能力或医疗保健文件。",
+        "usefulFor": {
+          "item_02": "律师及代表",
+          "item_20": "律师和遗嘱认证登记处"
+        },
+        "firstActions": {
+          "item_19": "找到遗嘱和任何原始或授予的法庭文件",
+          "item_02": "在处理资产之前检查是否需要遗嘱认证登记处拨款",
+          "item_20": "就跨境资产、住所问题或纠纷寻求香港法律意见"
+        }
+      },
+      "importantDocuments": {
+        "description": "身份、财务、健康、财产和法律文件的索引。"
+      },
+      "digitalAccountsAndDevices": {
+        "description": "A 在线帐户、设备和恢复指针（而不是密码）的安全清单。"
+      },
+      "additionalDetails": {
+        "description": "其他不适合其他部分的实用注释。不要在此处放置凭据或访问代码。"
+      }
+    },
+    "generalGuidance": {
+      "securityTips": {
+        "item_11": "切勿将密码、PIN、iAM Smart 或 eTAX 凭据、身份验证代码或恢复密钥放入导出中。"
+      }
+    },
+    "emergencyServices": {
+      "urgent_health_advice": "使用当前的官方服务目录联系医院管理局或卫生署"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "A 在香港死亡后的一般清单。行动前确认权限、住所、遗产位置以及当前法院和提供者的要求。",
+    "meta": {
+      "title": "家庭康复路线图 - 香港",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "审查政府消息来源；可能需要针对具体情况的法律和税务建议",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "对于您的损失，我们深感抱歉。该清单旨在使最初的实际步骤更加清晰。",
+      "howToUse": "登记死亡，确定遗嘱执行人或管理人，通知相关机构和提供者，并保存每项行动的记录。"
+    },
+    "startHere": {
+      "0": "遵循官方死亡登记流程并获取提供者要求的记录。",
+      "1": "找到遗嘱并确定遗嘱执行人；确认是否需要香港资助。",
+      "2": "通过官方丧亲流程通知银行、MPF 受托人、保险公司、雇主、IRD 和其他提供商。",
+      "3": "分别列出香港及海外资产；在更改账户或分配财产之前确认管辖权、所有权和权限。",
+      "4": "保留所提供的联系人、表格和文件的日志。切勿使用他人的 iAM Smart、eTAX 或银行凭证。"
+    },
+    "legalFramework": {
+      "0": "香港司法机构遗嘱认证登记处补助金和遗产管理。",
+      "1": "香港遗嘱认证处的管辖范围仅限于香港的遗产资产；海外资产遵循适用的当地流程。",
+      "2": "MPF 计划和成员死亡的受托人索赔规则。",
+      "3": "IRD 工资、利润、财产和任何相关的遗产税规则。",
+      "4": "香港身份、医疗保健和法律文件规则；就跨境住所或遗产问题寻求建议。"
+    },
+    "phases": {
+      "0": {
+        "title": "注册并建立权限",
+        "timeframe": "第一天",
+        "priority": "先做",
+        "focus": "按照注册说明进行操作，找到遗嘱，并确定谁可以采取行动。",
+        "keyActions": {
+          "0": {
+            "action": "遵循移民局的死亡登记说明并获取每个机构所需的文件。",
+            "priority": "先做",
+            "why": "注册和证据要求取决于具体情况和接收组织。",
+            "legalRef": "https://www.immd.gov.hk/eng/services/birth-death-marriage-registration.html"
+          },
+          "1": {
+            "action": "找到遗嘱并确认遗嘱执行人；获取有关无遗嘱、纠纷或海外财产的法律建议。",
+            "priority": "先做",
+            "why": "在遗产代表可以管理资产之前，可能需要 A 赠款。",
+            "legalRef": "https://www.judiciary.hk/en/court_services_facilities/probate.html"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "死亡登记和证明详情",
+          "1": "遗嘱及附件",
+          "2": "执行人或管理员详细信息",
+          "3": "HKID 记录位置",
+          "4": "银行、MPF、保险、财产和责任参考资料"
+        },
+        "criticalMistakes": {
+          "0": "假设亲属可以无权操作账户",
+          "1": "假设香港遗嘱认证涵盖海外资产",
+          "2": "将密码或身份验证代码放入导出中"
+        }
+      },
+      "1": {
+        "title": "通知并确定索赔",
+        "timeframe": "第一周",
+        "priority": "先做",
+        "focus": "通知政府机构和提供商并保存资产和负债清单。",
+        "keyActions": {
+          "0": {
+            "action": "联系每个 MPF 受托人并询问需要哪些遗产代表文件和索赔表。",
+            "priority": "先做",
+            "why": "MPF 死亡索赔遵循 MPF 规则和受托人要求。",
+            "legalRef": "https://www.mpfa.org.hk/en/"
+          },
+          "1": {
+            "action": "分别联系银行、保险公司、雇主、IRD、贷方、物业经理和公用事业公司。",
+            "priority": "先做",
+            "why": "没有任何一个政府通知可以完成所有私人账户和福利流程。",
+            "legalRef": "https://www.gov.hk/en/residents/taxes/taxfiling/taxrates/salariesrates.htm"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "提供商声明",
+          "1": "MPF 和保险记录",
+          "2": "就业和税务文件",
+          "3": "定期付款和负债清单"
+        },
+        "criticalMistakes": {
+          "0": "自动停止必要的付款",
+          "1": "假设 MPF 利益或资产遵循遗嘱而无需检查",
+          "2": "未经授权就支付债务"
+        }
+      },
+      "2": {
+        "title": "管理并最终确定",
+        "timeframe": "接下来的几周和几个月",
+        "priority": "道顺",
+        "focus": "在最终分配之前完成法院、税务、财产和提供商步骤。",
+        "keyActions": {
+          "0": {
+            "action": "确认香港遗产是否需要遗嘱认证、管理书或其他补助金。",
+            "priority": "先做",
+            "why": "所需补助金取决于遗嘱、申请人、住所和遗产资产。",
+            "legalRef": "https://www.judiciary.hk/en/court_services_facilities/probate.html"
+          },
+          "1": {
+            "action": "检查 IRD 备案或税务要求，并寻求有关跨境资产或历史遗产税问题的建议。",
+            "priority": "先做",
+            "why": "税收和遗产税取决于日期、资产和个人情况。",
+            "legalRef": "https://www.ird.gov.hk/eng/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "如果需要的话授予",
+          "1": "香港资产负债清单",
+          "2": "IRD对应",
+          "3": "MPF，所有权和财产记录"
+        },
+        "criticalMistakes": {
+          "0": "在确认权限之前分配资产",
+          "1": "将海外财产纳入错误司法管辖区的备案",
+          "2": "假设不适用任何税收或报告步骤"
+        }
+      },
+      "3": {
+        "title": "审查家庭安排",
+        "timeframe": "当即时任务完成时",
+        "priority": "准备好时",
+        "focus": "审查幸存家庭的遗嘱、无行为能力文件、MPF、保险和安全记录保存。",
+        "keyActions": {
+          "0": {
+            "action": "与适当的专业人员审查遗嘱、持久权力、预先指示、MPF 信息、保险和紧急联系人。",
+            "priority": "准备好时",
+            "why": "重大的生活变化可能会使任命和提名变得过时。",
+            "legalRef": "香港法律和现行MPF计划要求"
+          },
+          "1": {
+            "action": "保留资产和数字账户索引；仅将凭据存储在合适的密码管理器中。",
+            "priority": "准备好时",
+            "why": "A 安全索引可帮助授权人员在不泄露秘密的情况下查找记录。",
+            "legalRef": "提供商条款和安全指南"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "更新的遗嘱和丧失行为能力计划信息",
+          "1": "当前MPF和保险记录",
+          "2": "安全家庭记录索引"
+        },
+        "criticalMistakes": {
+          "0": "留下过时的代表或受益人",
+          "1": "将凭证存储在电子表格或 PDF 中",
+          "2": "未能保留提供商确认信息"
+        }
+      }
+    },
+    "quickReference": {
+      "emergency": {
+        "number": "999",
+        "note": "警察、消防和救护车紧急情况"
+      },
+      "probate": {
+        "note": "香港遗嘱认证补助金涵盖香港遗产资产；海外财产可能需要单独管理。",
+        "url": "https://www.judiciary.hk/en/court_services_facilities/probate.html"
+      },
+      "health": {
+        "note": "公共和私人医疗服务有不同的资格和收费规则。",
+        "url": "https://www.gov.hk/en/residents/health/hosp/overview.htm"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "遗嘱认证",
+        "definition": "A 法院授予，授权遗嘱中指定的执行人在需要授予时管理死者的香港遗产。"
+      },
+      "1": {
+        "term": "管理书",
+        "definition": "A 法院授权管理人处理遗产，包括没有遗嘱或没有代理执行人的情况。"
+      },
+      "2": {
+        "term": "MPF 死亡抚恤金",
+        "definition": "根据 MPF 规则和受托人程序主张的 MPF 计划利益；与受托人确认索赔人的权力和证明文件。"
+      }
+    }
+  }
+}

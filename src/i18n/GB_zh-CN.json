@@ -1,0 +1,1170 @@
+{
+  "countryName": "英国",
+  "forms": {
+    "personalDetails": {
+      "description": "紧急情况、家庭、法律和财务管理的身份和联系方式。",
+      "fields": {
+        "full_name": {
+          "placeholder": "官方记录上显示的姓名"
+        },
+        "national_insurance_number": {
+          "label": "国民保险号码",
+          "placeholder": "例如，ZZZPROTECT0ZZZ 12 34 56 C",
+          "errors": {
+            "pattern": "以通常格式输入国家保险号码，或留空"
+          }
+        },
+        "nhs_number": {
+          "label": "ZZZPROTECT1ZZZ 号码（如已知）",
+          "placeholder": "10 数字，例如 485 777 3456",
+          "errors": {
+            "pattern": "ZZZPROTECT1ZZZ 号码应包含 10 位数字"
+          }
+        },
+        "passport_no": {
+          "label": "护照号码（如适用）",
+          "placeholder": "护照号码",
+          "errors": {
+            "pattern": "检查护照号码格式"
+          }
+        },
+        "drivers_license_no": {
+          "label": "驾驶证号码（如适用）",
+          "placeholder": "驾驶执照号码"
+        },
+        "phone": {
+          "placeholder": "+44 7xxx xxx xxx 或 01xxx xxxxxx"
+        },
+        "email": {
+          "placeholder": "name@example.co.uk",
+          "errors": {
+            "pattern": "请输入有效的电子邮件地址"
+          }
+        },
+        "residential_address": {
+          "label": "家庭住址和邮政编码",
+          "placeholder": "门牌号、街道、城镇或城市、邮政编码"
+        },
+        "gb_nation": {
+          "label": "大ZZZPROTECT1ZZZ内的国家"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "紧急情况下联系的人。包括一个知道此记录存放位置的可信人。",
+      "columns": {
+        "relationship": {
+          "label": "关系",
+          "placeholder": "例如，伴侣、亲戚、朋友"
+        },
+        "name": {
+          "placeholder": "全名",
+          "errors": {
+            "required": "姓名是必填项",
+            "minLength": "姓名是必填项",
+            "maxLength": "姓名是必填项"
+          }
+        },
+        "phone": {
+          "label": "电话号码",
+          "placeholder": "+44 或 ZZZPROTECT1ZZZ 数字",
+          "errors": {
+            "required": "需要电话号码"
+          }
+        },
+        "contact_details": {
+          "label": "电子邮件或地址"
+        },
+        "role": {
+          "label": "角色或说明",
+          "placeholder": "近亲、遗嘱执行人、代理律师或其他"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "可以帮助家庭和医疗专业人员的信息。只有在可靠的医疗记录确认后，才记录血型。",
+      "fields": {
+        "gp_practice": {
+          "label": "ZZZPROTECT0ZZZ 练习",
+          "placeholder": "诊所名称和联系电话"
+        },
+        "medical_conditions": {
+          "placeholder": "包括相关的诊断和护理需求"
+        },
+        "allergies": {
+          "placeholder": "列出过敏反应或未知"
+        },
+        "medications": {
+          "placeholder": "药品名称、剂量，以及当前列表存放的位置"
+        },
+        "care_needs": {
+          "label": "相关护理或沟通需求",
+          "placeholder": "无障碍服务、口译员或其他重要需求"
+        },
+        "advance_care_location": {
+          "label": "预先决策/护理计划地点",
+          "placeholder": "文件存储的位置；不要依赖此注释作为替代"
+        }
+      }
+    },
+    "insurancePolicies": {
+      "title": "保险单",
+      "description": "私人和雇主提供的保险。ZZZPROTECT1ZZZ 访问权限不是私人健康保险政策。",
+      "columns": {
+        "insured_name": {
+          "label": "保单持有人",
+          "placeholder": "保单上的姓名",
+          "errors": {
+            "required": "需要保单持有人"
+          }
+        },
+        "insurance_type": {
+          "label": "封面类型",
+          "errors": {
+            "required": "选择封面类型"
+          }
+        },
+        "provider": {
+          "label": "保险公司 / 提供者",
+          "placeholder": "保险提供者",
+          "errors": {
+            "required": "需要提供者"
+          }
+        },
+        "policy_no": {
+          "label": "保单号码",
+          "placeholder": "保单号码",
+          "errors": {
+            "required": "需要保单号"
+          }
+        },
+        "beneficiary": {
+          "label": "受保人 / 受益人",
+          "placeholder": "如在保险公司列出"
+        },
+        "claims_contact": {
+          "label": "理赔联系人",
+          "placeholder": "电话、电子邮件或索赔 ZZZPROTECT0ZZZ"
+        },
+        "premium_amount": {
+          "label": "保费与频率",
+          "placeholder": "金额及每月/每年频率"
+        },
+        "renewal_date": {
+          "label": "续订 / 审查日期"
+        },
+        "document_location": {
+          "label": "政策文件位置",
+          "placeholder": "安全存储位置"
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "银行账户",
+      "description": "活期、储蓄和现金账户。ZZZPROTECT1ZZZ 分行代码通常为六位数，账户号码通常为八位数；请向提供方确认接受的详细信息。",
+      "columns": {
+        "holder_name": {
+          "label": "账户持有人",
+          "placeholder": "账户上的姓名",
+          "errors": {
+            "required": "需要账户持有人"
+          }
+        },
+        "bank_name": {
+          "label": "银行 / 建筑协会",
+          "placeholder": "提供者名称",
+          "errors": {
+            "required": "提供者名称为必填项"
+          }
+        },
+        "account_type": {
+          "label": "账户类型"
+        },
+        "account_no": {
+          "label": "账号",
+          "placeholder": "账号"
+        },
+        "sort_code": {
+          "label": "分行代码",
+          "placeholder": "12-34-56"
+        },
+        "iban_bic": {
+          "label": "ZZZPROTECT0ZZZ / ZZZPROTECT1ZZZ（如相关）",
+          "placeholder": "用于国际支付"
+        },
+        "joint_details": {
+          "label": "联合持有人 / 授权说明",
+          "placeholder": "姓名及相关账户安排"
+        },
+        "provider_contact": {
+          "label": "提供者联系",
+          "placeholder": "丧亲或客户服务详情"
+        },
+        "document_location": {
+          "label": "声明 / 文件位置"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "储蓄与投资",
+      "description": "投资、储蓄产品和其他金融资产。数值为可选项，如果记录，应包括截至日期。",
+      "columns": {
+        "asset_type": {
+          "label": "资产类型"
+        },
+        "provider": {
+          "label": "提供者 / 机构",
+          "placeholder": "提供者或机构"
+        },
+        "account_reference": {
+          "label": "账户或参考",
+          "placeholder": "账户或保单参考"
+        },
+        "owner": {
+          "label": "所有者",
+          "placeholder": "单独、共同或其他所有权"
+        },
+        "beneficiary": {
+          "label": "受益人 / 提名",
+          "placeholder": "如在提供者处记录"
+        },
+        "value": {
+          "label": "近似值",
+          "placeholder": "ZZZPROTECT0ZZZ 中的可选估算",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "contact_location": {
+          "label": "提供者联系 / 文档",
+          "placeholder": "联系信息或安全记录位置"
+        }
+      }
+    },
+    "pensions": {
+      "title": "养老金",
+      "description": "国家养老金、职场养老金、个人养老金和固定收益养老金。记录计划联系人和受益人提名；提供者规则决定权益。",
+      "columns": {
+        "pension_type": {
+          "label": "养老金类型",
+          "errors": {
+            "required": "选择一种养老金类型"
+          }
+        },
+        "provider": {
+          "label": "计划 / 提供者",
+          "placeholder": "养老金计划或提供者",
+          "errors": {
+            "required": "需要方案或提供者"
+          }
+        },
+        "employer": {
+          "label": "雇主（如果是工作场所养老金）",
+          "placeholder": "当前或以前的雇主"
+        },
+        "member_reference": {
+          "label": "成员 / 政策参考",
+          "placeholder": "参考编号"
+        },
+        "contact": {
+          "label": "计划联系人",
+          "placeholder": "电话、电子邮件或网站"
+        },
+        "beneficiary": {
+          "label": "受益人 / 意向表达",
+          "placeholder": "记录提名详情的地方"
+        },
+        "value": {
+          "label": "近似值 / 益处",
+          "placeholder": "可选的估算和评估日期"
+        },
+        "document_location": {
+          "label": "声明位置",
+          "placeholder": "安全存储位置"
+        }
+      }
+    },
+    "property": {
+      "title": "财产",
+      "description": "住宅、租赁及其他房产。所有权和产权规则各不相同；请保留官方产权和抵押记录以备查。",
+      "columns": {
+        "address": {
+          "label": "物业地址和邮政编码",
+          "placeholder": "完整地址",
+          "errors": {
+            "required": "需要填写房产地址"
+          }
+        },
+        "ownership_type": {
+          "label": "所有权 / 使用权"
+        },
+        "owners": {
+          "label": "所有者和所有权说明",
+          "placeholder": "姓名和已记录的股份（如已知）"
+        },
+        "title_number": {
+          "label": "土地注册处产权编号",
+          "placeholder": "如果已知"
+        },
+        "mortgage_details": {
+          "label": "抵押贷款机构 / 参考",
+          "placeholder": "贷款人和账户参考；请勿包含密码"
+        },
+        "insurer": {
+          "label": "建筑物/财产保险公司",
+          "placeholder": "提供者和政策参考"
+        },
+        "value": {
+          "label": "近似值和日期",
+          "placeholder": "可选的估算和日期"
+        },
+        "document_location": {
+          "label": "标题 / 抵押文件位置",
+          "placeholder": "安全存储位置"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "贷款和负债",
+      "description": "抵押贷款、信用、学生贷款、税务负债及其他债务。记录共同借款人或担保人，并在采取行动前联系贷方。",
+      "columns": {
+        "creditor": {
+          "placeholder": "组织"
+        },
+        "account_reference": {
+          "placeholder": "参考编号"
+        },
+        "borrowers": {
+          "label": "借款人 / 担保人",
+          "placeholder": "姓名及共同责任（如适用）"
+        },
+        "balance": {
+          "label": "大致余额",
+          "placeholder": "ZZZPROTECT0ZZZ 中的可选余额",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "payment_details": {
+          "label": "付款 / 续订详情",
+          "placeholder": "金额、频率或下次审核日期"
+        },
+        "contact_location": {
+          "placeholder": "联系信息或安全记录位置"
+        }
+      }
+    },
+    "employmentIncomeAndBenefits": {
+      "title": "就业、收入和福利",
+      "description": "可能对家庭或遗产重要的就业、业务、固定收入和福利联系。",
+      "columns": {
+        "income_type": {
+          "label": "收入 / 福利类型",
+          "errors": {
+            "required": "选择收入或福利类型"
+          }
+        },
+        "organisation": {
+          "label": "雇主 / 付款机构",
+          "placeholder": "组织或部门"
+        },
+        "contact_reference": {
+          "label": "联系 / 工资参考",
+          "placeholder": "ZZZPROTECT0ZZZ，工资单，顾问，或索赔参考"
+        },
+        "amount_frequency": {
+          "label": "大约数量和频率",
+          "placeholder": "可选，例如每月净收入"
+        },
+        "survivor_details": {
+          "label": "相关受抚养人/幸存者福利",
+          "placeholder": "方案或福利条款的记录地点"
+        },
+        "document_location": {
+          "label": "文档位置",
+          "placeholder": "工资单、ZZZPROTECT0ZZZ、奖励信或合同所在地"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "税务和政府记录",
+      "description": "仅供参考详情。切勿在此存储政府网关密码、认证码或银行卡安全数据。",
+      "columns": {
+        "authority": {
+          "placeholder": "ZZZPROTECT1ZZZ、地方议会、学生贷款公司或其他"
+        },
+        "reference": {
+          "placeholder": "账户或参考；可选"
+        },
+        "authority_period": {
+          "label": "地方当局 / 税务年份",
+          "placeholder": "如适用"
+        },
+        "adviser": {
+          "label": "会计 / 顾问"
+        },
+        "document_location": {
+          "label": "最新退货/通信位置"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "法律与遗产规划",
+      "description": "记录法律文件的存在、管辖权、关键人员、审查日期和安全存放位置。联系人列表不能替代有效的文件。",
+      "columns": {
+        "jurisdiction": {
+          "label": "司法管辖权"
+        },
+        "review_date": {
+          "label": "制作日期 / 最近审查"
+        },
+        "appointed_person": {
+          "label": "执行人 / 代理人 / 受托人",
+          "placeholder": "姓名和联系方式（如适用）"
+        },
+        "professional_contact": {
+          "label": "律师 / 专业联系人",
+          "placeholder": "公司、顾问和联系方式"
+        },
+        "document_location": {
+          "placeholder": "安全位置；注意是否已在ZZZPROTECT0ZZZ注册"
+        },
+        "instructions": {
+          "label": "重要说明",
+          "placeholder": "在哪里可以找到正式说明；避免复制敏感内容"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "列出原件和副本的存放位置，而不是文件本身。",
+      "columns": {
+        "location": {
+          "placeholder": "实体或安全的数字位置",
+          "errors": {
+            "required": "需要文档位置"
+          }
+        },
+        "contact": {
+          "placeholder": "可信赖的人、律师或机构"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "数字账户和设备",
+      "description": "清点重要的账户、设备和恢复安排。不要输入密码、PIN 码、安全答案、一次性代码或恢复密钥。在可用的情况下，使用密码管理器的紧急访问功能。",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "用户名或账户邮箱，如可安全记录"
+        },
+        "recovery_method": {
+          "label": "恢复 / 双因素方法",
+          "placeholder": "描述方法，而不是代码或秘密值"
+        },
+        "legacy_contact": {
+          "placeholder": "联系人及联系方式"
+        },
+        "instructions_location": {
+          "label": "说明 / 安全位置",
+          "placeholder": "密码管理器紧急访问或安全说明位置"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "其他供可信赖的家庭成员或代表使用的实用信息。",
+      "fields": {
+        "notes": {
+          "placeholder": "添加非机密信息或指出其安全位置"
+        }
+      }
+    }
+  },
+  "options": {
+    "gb_nation": {
+      "england": "England",
+      "scotland": "Scotland",
+      "wales": "Wales"
+    },
+    "insurance_type": {
+      "private_medical": "私人医疗",
+      "pet": "宠物"
+    },
+    "account_type": {
+      "cash_isa": "现金 ZZZPROTECT0ZZZ",
+      "mobile_phone_provider": "移动/电话服务提供商"
+    },
+    "asset_type": {
+      "stocks_and_shares_isa": "股票和股份 ZZZPROTECT0ZZZ",
+      "premium_bonds_ns_i": "优质债券 / ZZZPROTECT0ZZZ",
+      "funds": "资金",
+      "cash_savings": "现金储蓄"
+    },
+    "pension_type": {
+      "state_pension": "国家养老金",
+      "workplace_defined_contribution": "职场固定缴款",
+      "workplace_defined_benefit": "工作场所固定福利",
+      "personal_pension": "个人养老金",
+      "sipp": "SIPP",
+      "annuity": "年金",
+      "public_service_pension": "公共服务养老金",
+      "other": "其他"
+    },
+    "ownership_type": {
+      "sole_owner": "唯一所有者",
+      "joint_tenants": "共同承租人",
+      "tenants_in_common": "共同租户",
+      "leaseholder": "租赁者",
+      "rented": "已租",
+      "other": "其他"
+    },
+    "liability_type": {
+      "business_loan": "商业贷款"
+    },
+    "income_type": {
+      "self_employment": "自雇",
+      "company_directorship": "公司董事职务",
+      "workplace_pension": "职场养老金",
+      "universal_credit": "普遍信贷",
+      "other_dwp_benefit": "其他ZZZPROTECT1ZZZ福利",
+      "social_security_scotland_benefit": "社会保障 ZZZPROTECT1ZZZ 福利"
+    },
+    "record_type": {
+      "hmrc_self_assessment": "ZZZPROTECT1ZZZ 自我评估",
+      "unique_taxpayer_reference_utr": "唯一纳税人参考号 (ZZZPROTECT0ZZZ)",
+      "vat": "VAT",
+      "corporation_tax": "公司税",
+      "council_tax": "市政税",
+      "dvla_vehicle": "ZZZPROTECT1ZZZ / 车辆"
+    },
+    "document_type": {
+      "executor_appointment": "执行人任命",
+      "lasting_power_attorney_property": "持久授权书 - 财产与金融事务",
+      "lasting_power_attorney_health": "持久授权书 - 健康与福祉",
+      "continuing_power_attorney": "持续授权书 - ZZZPROTECT1ZZZ",
+      "welfare_power_attorney_scotland": "福利授权书 - ZZZPROTECT1ZZZ",
+      "advance_decision_advance": "预先决定 / 预立指示",
+      "guardianship_childcare_plan": "监护/儿童照护计划",
+      "birth_adoption_certificate": "出生/收养证明",
+      "driving_licence": "驾驶执照",
+      "national_insurance_record": "国家保险记录",
+      "nhs_gp_records": "ZZZPROTECT1ZZZ / ZZZPROTECT2ZZZ 记录",
+      "marriage_civil_partnership": "结婚 / 民事伴侣关系证书",
+      "will_power_of_attorney": "遗嘱 / 授权书",
+      "pension_records": "养老金记录",
+      "tax_returns_p60": "报税表 / ZZZPROTECT0ZZZ",
+      "vehicle_v5_c": "车辆 ZZZPROTECT0ZZZ",
+      "education_professional_records": "教育 / 职业记录"
+    },
+    "jurisdiction": {
+      "england": "England",
+      "wales": "Wales",
+      "scotland": "Scotland"
+    },
+    "account_preference": {
+      "transfer_memorialise": "转移 / 纪念"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_27": "如果有人处于即时危险中或有危及生命的紧急情况，请拨打999或112。向接线员提供准确的位置和邮政编码。",
+      "item_25": "对于非危及生命的紧急医疗咨询，请使用ZZZPROTECT3ZZZ 111或相关的ZZZPROTECT4ZZZ国家服务；服务路线在大ZZZPROTECT5ZZZ各地有所不同。",
+      "item_47": "找到导出的 ZZZPROTECT0ZZZ 并将其提取到一个私人、安全的文件夹中。保留一份未修改的原始导出副本。",
+      "item_64": "从紧急联系人、健康信息、法律文件存放地点、保险、银行账户、养老金和必要账单开始。",
+      "item_03": "未经适当授权，不得使用他人的银行卡、网上银行、密码或设备。请联系相关提供方并遵循其丧亲处理程序。",
+      "item_63": "仅与需要的人分享该包，并且确保他们是可信的人。将密码、PIN码、一次性代码和恢复密钥排除在导出的文件之外。"
+    },
+    "legalNotes": {
+      "item_123": "本指南提供的是一般信息，而非法律、税务、保险或财务建议。规则取决于具体事实以及相关的ZZZPROTECT1ZZZ司法管辖区。",
+      "item_28": "Great ZZZPROTECT5ZZZ 意味着 ZZZPROTECT6ZZZ、ZZZPROTECT7ZZZ 和 ZZZPROTECT8ZZZ；ZZZPROTECT9ZZZ 不包括在此 ZZZPROTECT10ZZZ 配置中，并有单独的流程。",
+      "item_103": "在ZZZPROTECT4ZZZ和ZZZPROTECT5ZZZ中的遗嘱认证与在ZZZPROTECT6ZZZ中的确认不是可互换的。ZZZPROTECT7ZZZ有不同的继承、财产及授权规则；请针对相关法域获得建议。",
+      "item_37": "在ZZZPROTECT5ZZZ、ZZZPROTECT6ZZZ和ZZZPROTECT7ZZZ中，ZZZPROTECT8ZZZ表示，“一次告知”可能在注册或符合条件的验尸官认证后提供。ZZZPROTECT9ZZZ和永久居住在海外的人不包括在内；请检查当前的资格，并在其规定的有效期内使用任何参考资料。",
+      "item_115": "一次性通知不会通知每个私人组织。银行、抵押贷款提供者、保险公司、雇主以及许多个人或工作场所的养老金计划仍可能需要直接联系。",
+      "item_17": "未经确认权利、所有权及适用法律，不要分配遗产、假定某个账户会自动转移，或偿还他人的债务。",
+      "item_76": "官方指南：当有人去世时该做什么：ZZZPROTECT1ZZZ",
+      "item_74": "官方指南：一次告知：ZZZPROTECT1ZZZ",
+      "item_64": "官方指南：在ZZZPROTECT3ZZZ和ZZZPROTECT4ZZZ申请遗嘱认证：ZZZPROTECT5ZZZ",
+      "item_72": "官方指南：苏格兰已故遗产：ZZZPROTECT1ZZZ",
+      "item_69": "官方指导：国家保险号码：ZZZPROTECT1ZZZ",
+      "item_70": "官方指导：ZZZPROTECT2ZZZ 编号：ZZZPROTECT3ZZZ",
+      "item_71": "官方指导：养老金追踪服务：ZZZPROTECT1ZZZ",
+      "item_67": "官方指南：立遗嘱：ZZZPROTECT1ZZZ",
+      "item_68": "官方指南：管理持久授权书：ZZZPROTECT1ZZZ"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "用于匹配记录并支持家庭、医疗、财务和官方流程的身份和联系信息。",
+        "usefulFor": {
+          "item_11": "紧急联系人",
+          "item_31": "ZZZPROTECT1ZZZ 和 ZZZPROTECT2ZZZ 服务",
+          "item_18": "ZZZPROTECT1ZZZ 及其他公共机构"
+        },
+        "firstActions": {
+          "item_08": "根据官方记录确认拼写和出生日期",
+          "item_22": "将国家保险号码和ZZZPROTECT1ZZZ号码保存在安全的地方",
+          "item_05": "检查地址、电子邮件和电话号码是否最新"
+        },
+        "criticalFields": {
+          "item_12": "国民保险号码",
+          "item_14": "ZZZPROTECT1ZZZ 号码"
+        }
+      },
+      "emergencyContacts": {
+        "description": "可以联系的可信人员及他们可能担任的角色。列在此处并不意味着本身具有法律权力。",
+        "usefulFor": {
+          "item_14": "医疗专业人员"
+        },
+        "firstActions": {
+          "item_05": "联系已确定的相关情况负责人",
+          "item_01": "检查联系方式是否最新",
+          "item_03": "确认指定的律师或执行人持有正式文件的副本"
+        },
+        "criticalFields": {
+          "item_09": "角色或说明"
+        }
+      },
+      "healthAndCareInformation": {
+        "description": "健康信息、ZZZPROTECT0ZZZ 详情、过敏、药物以及医疗文件的位置。",
+        "usefulFor": {
+          "item_07": "家庭和指定的福利决策者"
+        },
+        "firstActions": {
+          "item_08": "在危及生命的紧急情况下，请拨打 999",
+          "item_19": "向医生告知已知过敏史和当前用药情况",
+          "item_13": "查找任何正式的预先决定、预先护理计划或授权书"
+        },
+        "criticalFields": {
+          "item_06": "ZZZPROTECT0ZZZ 练习"
+        }
+      },
+      "insurancePolicies": {
+        "description": "私人、雇主、家庭、汽车及其他保险保障以及查找保单条款所需的信息。",
+        "usefulFor": {
+          "item_03": "保单持有人和受益人",
+          "item_01": "家庭代表",
+          "item_02": "保险公司和理赔团队"
+        },
+        "firstActions": {
+          "item_03": "查找当前的保单时间表和理赔联系方式",
+          "item_01": "向保险公司查询保单状态、受益人、除外责任及理赔要求",
+          "item_02": "不要以为ZZZPROTECT1ZZZ的保障与私人保险相同"
+        },
+        "criticalFields": {
+          "item_02": "封面类型",
+          "item_03": "保险公司 / 提供者",
+          "item_04": "保单号码",
+          "item_01": "理赔联系人"
+        }
+      },
+      "bankAccounts": {
+        "description": "用于帮助识别提供者和所有权安排的活期和储蓄账户参考。",
+        "usefulFor": {
+          "item_01": "账户持有人",
+          "item_06": "执行人或管理人",
+          "item_03": "银行与建筑互助会"
+        },
+        "firstActions": {
+          "item_06": "向银行确认账户所有权及任何共同持有人安排",
+          "item_01": "在尝试更改之前，先向银行询问其丧葬处理流程",
+          "item_12": "保持最近的声明和账户参考可用"
+        },
+        "criticalFields": {
+          "item_04": "银行 / 建筑协会",
+          "item_15": "分行代码",
+          "item_13": "联合持有人 / 授权说明"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "ISA、ZZZPROTECT0ZZZ 产品、投资以及与金融机构持有的其他资产。",
+        "usefulFor": {
+          "item_04": "执行人或管理人",
+          "item_06": "财务顾问",
+          "item_09": "投资提供者"
+        },
+        "firstActions": {
+          "item_03": "检查所有权和受益人或指定记录",
+          "item_17": "向供应商请求当前估值",
+          "item_10": "在授权代表检查相关规则之前，不得出售或转让资产"
+        },
+        "criticalFields": {
+          "item_03": "账户或参考",
+          "item_13": "受益人 / 提名"
+        }
+      },
+      "pensions": {
+        "description": "州政府、工作场所、个人和公共服务养老金记录及提供者联系方式。",
+        "usefulFor": {
+          "item_03": "养老金计划管理员",
+          "item_02": "执行人或管理人",
+          "item_01": "受抚养人和受益人"
+        },
+        "firstActions": {
+          "item_02": "联系每个计划以确认福利、选项和索赔步骤",
+          "item_01": "检查计划中的任何意愿表达或受益人指定",
+          "item_03": "如果供应商未知，请使用ZZZPROTECT1ZZZ's养老金追踪服务；它可以找到联系方式，而不是养老金金额"
+        },
+        "criticalFields": {
+          "item_03": "养老金类型",
+          "item_04": "计划 / 提供者",
+          "item_02": "成员 / 政策参考",
+          "item_01": "受益人 / 意向表达"
+        }
+      },
+      "property": {
+        "description": "物业地址、所有权、抵押、产权和保险记录。",
+        "usefulFor": {
+          "item_02": "执行人或管理人",
+          "item_03": "抵押贷款机构",
+          "item_01": "过户律师和房地产专业人士"
+        },
+        "firstActions": {
+          "item_03": "查找产权和抵押文件",
+          "item_01": "向相关机构确认注册所有权及任何抵押情况",
+          "item_02": "在转让或出售财产之前，请获取特定司法管辖区的建议"
+        },
+        "criticalFields": {
+          "item_04": "物业地址和邮政编码",
+          "item_03": "所有权 / 使用权",
+          "item_01": "土地注册处产权编号",
+          "item_02": "抵押贷款机构 / 参考"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "债务和经常性负债，包括任何共同借款人或担保人的责任。",
+        "usefulFor": {
+          "item_06": "执行人或管理人",
+          "item_07": "家庭预算规划"
+        },
+        "firstActions": {
+          "item_12": "通过他们的丧亲或账户支持流程联系债权人",
+          "item_07": "在付款前检查谁在合同上负有责任",
+          "item_13": "保存余额、通信和决策的记录"
+        },
+        "criticalFields": {
+          "item_01": "大致余额"
+        }
+      },
+      "employmentIncomeAndBenefits": {
+        "description": "可能有助于识别持续家庭支持或幸存者福利的雇主、收入和福利详细信息。",
+        "usefulFor": {
+          "item_02": "雇主 ZZZPROTECT0ZZZ 和工资单",
+          "item_01": "ZZZPROTECT2ZZZ 或 社会保障 ZZZPROTECT3ZZZ",
+          "item_04": "养老金管理者",
+          "item_03": "家庭代表"
+        },
+        "firstActions": {
+          "item_02": "联系雇主或福利管理员以确认权利和下一步措施",
+          "item_01": "检查是否需要单独通知任何福利或养老金",
+          "item_03": "保留最近的工资单、P60s 和奖状"
+        },
+        "criticalFields": {
+          "item_03": "收入 / 福利类型",
+          "item_02": "雇主 / 付款机构",
+          "item_01": "联系 / 工资参考"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "ZZZPROTECT1ZZZ、理事会、学生贷款和政府账户引用；身份验证密钥绝不能存储在这里。",
+        "usefulFor": {
+          "item_07": "HMRC",
+          "item_27": "学生贷款公司",
+          "item_28": "税务顾问"
+        },
+        "firstActions": {
+          "item_18": "使用官方 ZZZPROTECT1ZZZ 服务并核实当前要求",
+          "item_02": "为授权代表保留税务记录和往来信函",
+          "item_09": "切勿分享政府网关密码或一次性代码"
+        },
+        "criticalFields": {
+          "item_02": "最新退货/通信位置"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "遗嘱、授权书、预先决策和指定代表。在大ZZZPROTECT1ZZZ中，规则和文件名称有所不同。",
+        "usefulFor": {
+          "item_07": "执行人和管理人",
+          "item_04": "律师和受托人",
+          "item_18": "律师与法院"
+        },
+        "firstActions": {
+          "item_08": "查找原始或注册文件并确认其管辖权",
+          "item_09": "对于ZZZPROTECT2ZZZ和ZZZPROTECT3ZZZ，在律师采取行动之前，检查ZZZPROTECT4ZZZ是否已经注册",
+          "item_10": "对于ZZZPROTECT1ZZZ，请遵循苏格兰的授权书和遗产程序；获取当地法律建议"
+        },
+        "criticalFields": {
+          "item_08": "司法管辖权",
+          "item_04": "执行人 / 代理人 / 受托人"
+        }
+      },
+      "importantDocuments": {
+        "description": "官方记录和原始文件存储位置的索引。",
+        "usefulFor": {
+          "item_07": "家庭成员",
+          "item_04": "执行人或管理人",
+          "item_12": "律师和金融机构"
+        },
+        "firstActions": {
+          "item_07": "保管原件，并告知相关代表它们的位置",
+          "item_01": "检查每份文件的当前版本是否已记录",
+          "item_03": "不要将原始身份证明或财务文件放在不安全的共享位置"
+        }
+      },
+      "digitalAccountsAndDevices": {
+        "description": "数字服务和设备的清单及恢复计划。本部分故意不包括密码和身份验证秘密。",
+        "usefulFor": {
+          "item_06": "可信赖的数字遗产联系人",
+          "item_03": "执行人或管理人"
+        },
+        "firstActions": {
+          "item_10": "使用提供商的官方旧有或丧亲处理流程",
+          "item_09": "使用密码管理器的紧急访问功能，而不是将凭据放在此导出中",
+          "item_03": "保护设备和恢复方法；不得绕过访问控制"
+        },
+        "criticalFields": {
+          "item_05": "恢复 / 双因素方法"
+        }
+      },
+      "additionalDetails": {
+        "description": "其他不适合归入其他部分的实用备注。请勿在此处放置密码或访问代码。",
+        "usefulFor": {
+          "item_11": "值得信赖的家庭成员",
+          "item_05": "执行人或管理人"
+        },
+        "firstActions": {
+          "item_01": "检查备注是否指向正式文件或专业联系人",
+          "item_05": "保持信息的最新状态，并将访问权限限制在可信人士"
+        }
+      }
+    },
+    "generalGuidance": {
+      "fileStructure": {
+        "item_10": "导出内容打包为一个 ZZZPROTECT0ZZZ，其中包含可用的电子表格、ZZZPROTECT1ZZZ 以及本访问指南。",
+        "item_14": "将这些文件视为高度敏感：它们可能包含身份、账户、健康和法律记录的引用。",
+        "item_06": "保持一份未被修改的备份，并记录信息最后一次审查的时间。"
+      },
+      "dataAccess": {
+        "item_22": "Windows：右键点击 ZZZPROTECT0ZZZ 文件，然后选择全部解压。在 macOS 上，双击 ZZZPROTECT1ZZZ 文件。",
+        "item_16": "将提取的文件存储在加密的、受访问控制的位置，并且仅与可信代表共享。",
+        "item_17": "使用已建立的密码管理器的紧急访问或遗留功能来管理凭证；不要将密码或恢复代码添加到此导出中。",
+        "item_05": "如果某人去世，请联系每个金融和服务提供商并遵循其丧亲处理流程。仅凭家庭关系并不能获得账户访问权限。"
+      },
+      "securityTips": {
+        "item_18": "切勿将密码、PIN码、卡片安全码、一次性代码或账户恢复密钥存储在此文件或其导出文件中。",
+        "item_29": "在共享敏感文档时使用加密存储和独立的安全通道。",
+        "item_05": "启用多因素认证并保持恢复方法的最新状态。",
+        "item_09": "确保一个值得信赖的人知道加密记录的存放位置以及如何使用其授权访问方法。",
+        "item_21": "在重大生活事件后以及至少每年一次审查记录；安全地删除过期的副本。"
+      }
+    },
+    "emergencyServices": {
+      "medical": "999 或 112 用于危及生命的紧急情况",
+      "police": "在紧急情况下拨打 999 或 112；在 ZZZPROTECT3ZZZ、ZZZPROTECT4ZZZ 和 ZZZPROTECT5ZZZ 拨打 101 联系非紧急警察",
+      "fire": "999 或 112",
+      "urgent_health_advice": "111；为您的国家使用适当的 ZZZPROTECT2ZZZ 111 / ZZZPROTECT3ZZZ 24 服务"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "家庭代表在死亡后的一般清单。正确的法律和税务程序取决于相关司法管辖区是ZZZPROTECT3ZZZ、ZZZPROTECT4ZZZ还是ZZZPROTECT5ZZZ。",
+    "meta": {
+      "title": "家庭恢复路线图 - 伟大的ZZZPROTECT1ZZZ",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "官方指导已审核；不得替代法律或税务建议",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "我们对您的损失表示歉意。此清单旨在帮助您整理最初的实用步骤。",
+      "howToUse": "首先确认管辖权及你的权限。然后保存记录，通知相关机构，并在需要时获取专业建议。"
+    },
+    "startHere": {
+      "0": "如果有即时的安全或医疗紧急情况，请拨打 999 或 112。",
+      "1": "登记死亡并遵循登记官或验尸官的指示；ZZZPROTECT3ZZZ 与 ZZZPROTECT4ZZZ 或 ZZZPROTECT5ZZZ 之间的时间和流程有所不同。",
+      "2": "询问登记员 Tell Us Once 是否可用，并在适用时获取其参考编号。它不会通知所有私人服务提供者。",
+      "3": "找到遗嘱，确认执行人或适当的代表，并在采取行动前确认正确的管辖权。",
+      "4": "保护身份、财产、银行、保险、养老金、债务和税务记录。记录每一个联系过的组织。",
+      "5": "在确认权限和供应商要求之前，请勿访问账户、分配资产或偿还债务。"
+    },
+    "legalFramework": {
+      "0": "ZZZPROTECT3ZZZ 和 ZZZPROTECT4ZZZ：遗嘱认证和遗产管理流程；参见 ZZZPROTECT5ZZZ 的遗嘱认证申请。",
+      "1": "ZZZPROTECT1ZZZ：确认和苏格兰地产管理流程；请参阅苏格兰法院和审裁处服务。",
+      "2": "遗嘱、继承、授权书、税收、福利和财产规则可能因司法管辖区和个人情况而异。",
+      "3": "当符合资格要求时，‘一次告知’可以通知ZZZPROTECT3ZZZ、ZZZPROTECT4ZZZ和ZZZPROTECT5ZZZ的指定政府部门；私人组织可能需要单独通知。",
+      "4": "官方指导可能会发生变化。请向相关机构或合格顾问确认所有表格、资格、费用和截止日期。"
+    },
+    "phases": {
+      "0": {
+        "title": "即时护理和记录",
+        "timeframe": "最初的日子",
+        "priority": "先做",
+        "focus": "遵循官方注册指南，确定负责人，并保护重要记录。",
+        "keyActions": {
+          "0": {
+            "action": "遵循登记员、体检官或验尸官关于注册和证书的指示。",
+            "priority": "先做",
+            "why": "注册和证书流程因管辖区而异，并且是后续管理所必需的。",
+            "legalRef": "https://www.gov.uk/after-a-death"
+          },
+          "1": {
+            "action": "找到遗嘱，并确定被指定为执行人或有权处理遗产的其他人。",
+            "priority": "先做",
+            "why": "只有授权人员才能作为代表做出遗产决定或联系服务提供者。",
+            "legalRef": "https://www.gov.uk/applying-for-probate"
+          },
+          "2": {
+            "action": "确保家庭、安全文件、遗嘱、财务记录、设备以及任何需要紧急关注的药物或护理信息的安全。",
+            "priority": "先做",
+            "why": "这可以保护财产，并帮助代表找到后续步骤所需的信息。",
+            "legalRef": "一般记录保存；就紧急法律问题寻求建议"
+          },
+          "3": {
+            "action": "向注册员咨询“只需一次告知”的资格，并保留提供的参考编号和任何截止日期。",
+            "priority": "尽快做",
+            "why": "该服务可以通知指定的公共机构，但它不能替代与所有私人机构的联系。",
+            "legalRef": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "死亡登记和证书信息",
+          "1": "遗嘱及附录（如有）",
+          "2": "执行人或代表的详细信息",
+          "3": "国家保险和ZZZPROTECT1ZZZ号码记录",
+          "4": "当前的银行、保险、养老金和抵押贷款联系人"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "注册官 / 当地政府",
+            "name": "相关登记处",
+            "use": "注册流程和一次告知参考",
+            "url": "https://www.gov.uk/register-offices"
+          },
+          "1": {
+            "entity": "律师",
+            "name": "现有的或适用司法管辖区的律师",
+            "use": "遗嘱、权力、财产和紧急法律问题"
+          }
+        },
+        "criticalMistakes": {
+          "0": "假设亲属可以在没有授权的情况下操作账户",
+          "1": "假设ZZZPROTECT5ZZZ适用ZZZPROTECT3ZZZ和ZZZPROTECT4ZZZ的遗嘱认证程序",
+          "2": "共享密码或使用他人的网上银行",
+          "3": "假设“一次告知”联系每个组织"
+        }
+      },
+      "1": {
+        "title": "通知服务提供商并保护财务",
+        "timeframe": "最初几周",
+        "priority": "先做",
+        "focus": "通知公共机构和私人供应商，了解即时账单，并保留遗产记录。",
+        "keyActions": {
+          "0": {
+            "action": "如果符合条件，请使用一次性告知；否则请按照相关官方流程通知政府部门。",
+            "priority": "先做",
+            "why": "福利、税务、车辆及其他公共记录可能需要更新，并且该服务已定义资格条件。",
+            "legalRef": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+          },
+          "1": {
+            "action": "通过其官方丧亲渠道联系银行、房贷提供者、保险公司、雇主、公用事业公司和私人养老金计划。",
+            "priority": "先做",
+            "why": "一次告知不会通知所有私人机构或个人养老金计划。",
+            "legalRef": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+          },
+          "2": {
+            "action": "记录资产、债务、定期付款、所有权和供应商回应；在停止付款或转移资金之前先询问。",
+            "priority": "尽快做",
+            "why": "共有产权、合同和遗产税有所不同；假设可能导致财务或法律问题。",
+            "legalRef": "提供者条款和特定司法管辖区的遗产规则"
+          },
+          "3": {
+            "action": "如果不知道养老金计划的联系方式，请联系养老金提供者或使用养老金追踪服务。",
+            "priority": "尽快做",
+            "why": "追踪服务提供联系信息，而不是确认养老金的存在或其价值。",
+            "legalRef": "https://www.gov.uk/find-pension-contact-details"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "供应商账户参考和对账单",
+          "1": "保险日程和索赔联系人",
+          "2": "养老金计划详情",
+          "3": "抵押和房产记录",
+          "4": "收入、福利、定期付款和债务清单"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "银行或建筑协会",
+            "name": "每个相关的提供者",
+            "use": "丧亲通知和账户处理"
+          },
+          "1": {
+            "entity": "养老金计划",
+            "name": "工作场所和个人供应商",
+            "use": "福利、提名和索赔要求",
+            "url": "https://www.gov.uk/find-pension-contact-details"
+          },
+          "2": {
+            "entity": "保险人",
+            "name": "每个相关的提供者",
+            "use": "保单状态和理赔流程"
+          }
+        },
+        "criticalMistakes": {
+          "0": "假设联合账户或资产在每种情况下的转移方式相同",
+          "1": "用个人资金偿还债务而不核实责任",
+          "2": "忽略私人养老金或雇主福利",
+          "3": "将提供者参考视为运营账户的权限"
+        }
+      },
+      "2": {
+        "title": "遗产、税务和财产管理",
+        "timeframe": "接下来的几周和几个月",
+        "priority": "尽快做",
+        "focus": "确认所需的权限、评估财产价值，并完成相应的税务和财产流程。",
+        "keyActions": {
+          "0": {
+            "action": "咨询相关机构是否需要补助，并就ZZZPROTECT3ZZZ或ZZZPROTECT4ZZZ的遗嘱认证获得特定司法管辖区的建议，或在ZZZPROTECT5ZZZ获得确认。",
+            "priority": "先做",
+            "why": "所需的流程取决于司法管辖区、资产、所有权和提供者要求。",
+            "legalRef": "https://www.gov.uk/applying-for-probate"
+          },
+          "1": {
+            "action": "识别并评估遗产资产和负债；查阅 ZZZPROTECT1ZZZ 指南了解遗产税及任何报告要求。",
+            "priority": "先做",
+            "why": "税务申报和缴纳要求取决于遗产情况和现行规定。",
+            "legalRef": "https://www.gov.uk/inheritance-tax"
+          },
+          "2": {
+            "action": "保留决策、估值、支出、供应商通信和分配的完整记录。",
+            "priority": "尽快做",
+            "why": "代表可能需要向受益人、债权人、ZZZPROTECT1ZZZ或法院说明情况。",
+            "legalRef": "一般地产记录管理"
+          },
+          "3": {
+            "action": "在出售、转让或变更房产之前，检查产权、抵押、保险和占用安排。",
+            "priority": "尽快做",
+            "why": "所有权、共有、贷款人和司法管辖区的规则会影响可以做什么以及什么时候可以做。",
+            "legalRef": "https://www.gov.uk/update-property-records-someone-dies"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "资产和负债清单及估值日期",
+          "1": "遗嘱认证或苏格兰确认（如有需要）",
+          "2": "ZZZPROTECT1ZZZ 和税务信函",
+          "3": "房产所有权、抵押贷款和保险记录",
+          "4": "受益人和分配记录"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "HMRC",
+            "name": "ZZZPROTECT1ZZZ 遗产税和丧葬指导",
+            "use": "税务申报和遗产义务",
+            "url": "https://www.gov.uk/when-someone-dies"
+          },
+          "1": {
+            "entity": "法院 / 遗嘱认证机关",
+            "name": "相关管辖权的权限",
+            "use": "授予或确认过程",
+            "url": "https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/"
+          },
+          "2": {
+            "entity": "律师或税务顾问",
+            "name": "合格的专业人员",
+            "use": "复杂的遗产、税务、财产或跨境咨询"
+          }
+        },
+        "criticalMistakes": {
+          "0": "使用错误国家的程序",
+          "1": "在检查权限、税务和债权人要求之前分配资产",
+          "2": "假设总是需要或从不需要赠款",
+          "3": "依赖旧的税收门槛或截止日期"
+        }
+      },
+      "3": {
+        "title": "结束并审查家庭计划",
+        "timeframe": "立即给药后",
+        "priority": "准备好时",
+        "focus": "完成提供者事项并审查幸存家庭的记录和安排。",
+        "keyActions": {
+          "0": {
+            "action": "与每个机构确认索赔、最终账单、账户关闭、养老金决定和财产记录。",
+            "priority": "尽快做",
+            "why": "每个提供者可能有单独的文档、时间表和确认要求。",
+            "legalRef": "提供者条款和官方指南"
+          },
+          "1": {
+            "action": "在适当的情况下，与合格的顾问一起审查幸存家庭成员的遗嘱、授权书、受益人、保险和紧急联系人。",
+            "priority": "准备好时",
+            "why": "家庭情况和指定角色可能已经改变。",
+            "legalRef": "https://www.gov.uk/make-will"
+          },
+          "2": {
+            "action": "更新家庭资产和数字账户清单，将凭证保存在合适的密码管理器中，而不是这个导出文件里。",
+            "priority": "准备好时",
+            "why": "一个最新的、安全存储的索引可以在未来的紧急情况下减少混乱。",
+            "legalRef": "提供者数字遗产指导"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "供应商关闭和索赔确认",
+          "1": "当前的遗嘱和授权委托书详情",
+          "2": "更新的保险和养老金提名",
+          "3": "更新的家庭文件和数字账户索引"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "财务顾问",
+            "name": "合格顾问",
+            "use": "审查家庭财务和保障需求"
+          },
+          "1": {
+            "entity": "律师",
+            "name": "相关司法管辖区的合格顾问",
+            "use": "审查遗嘱、授权书和遗产规划"
+          }
+        },
+        "criticalMistakes": {
+          "0": "保留过时的受益人或代表",
+          "1": "将凭证保存在未受保护的电子表格或ZZZPROTECT0ZZZ中",
+          "2": "未能保留最终提供者信件的副本"
+        }
+      }
+    },
+    "quickReference": {
+      "deathRegistration": {
+        "action": "遵循登记员或验尸官的指示。ZZZPROTECT3ZZZ 与 ZZZPROTECT4ZZZ 或 ZZZPROTECT5ZZZ 之间公布的登记时间可能有所不同，并可能受到具体情况的影响。",
+        "officialGuide": "https://www.gov.uk/after-a-death"
+      },
+      "tellUsOnce": {
+        "scope": "可用于居住在ZZZPROTECT4ZZZ、ZZZPROTECT5ZZZ或ZZZPROTECT6ZZZ的人士的符合条件的死亡；不适用于居住在ZZZPROTECT7ZZZ或长期居住在国外的人士。",
+        "importantNote": "它会通知指定的公共机构，而不是每个私人组织。",
+        "officialGuide": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+      },
+      "estateAuthority": {
+        "englandAndWales": "检查是否需要遗嘱认证书或管理人授权书。",
+        "scotland": "查看苏格兰的确认和遗产管理流程。",
+        "officialGuide": "https://www.gov.uk/applying-for-probate"
+      },
+      "pensionTracing": {
+        "service": "养老金追踪服务可以找到养老金计划的联系方式；它不能确认养老金是否存在或其价值。",
+        "officialGuide": "https://www.gov.uk/find-pension-contact-details"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "执行人",
+        "definition": "遗嘱中指定的人，可以根据适用的司法管辖区和法律程序申请处理遗产。"
+      },
+      "1": {
+        "term": "遗嘱认证",
+        "definition": "ZZZPROTECT2ZZZ 和 ZZZPROTECT3ZZZ 法律文件，可以授权执行人处理遗产；是否需要取决于相关情况和涉及的机构。"
+      },
+      "2": {
+        "term": "确认",
+        "definition": "苏格兰法院授权，由遗嘱执行人在必要时用于管理已故人的遗产。"
+      },
+      "3": {
+        "term": "持久授权书",
+        "definition": "一个ZZZPROTECT3ZZZ和ZZZPROTECT4ZZZ的法律安排。ZZZPROTECT5ZZZ有独立的持续性和福利授权安排。"
+      },
+      "4": {
+        "term": "一次告诉我们",
+        "definition": "为居住在 ZZZPROTECT3ZZZ、ZZZPROTECT4ZZZ 或 ZZZPROTECT5ZZZ 的符合条件的人提供的一项服务，用于向指定政府机构报告死亡。"
+      }
+    }
+  }
+}

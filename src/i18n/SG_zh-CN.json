@@ -1,0 +1,858 @@
+{
+  "countryName": "???",
+  "forms": {
+    "personalDetails": {
+      "description": "家庭、医疗保健、financial 和政府管理部门的身份和联系方式。 NRIC/FIN 很敏感，应仅在需要时才记录。",
+      "fields": {
+        "full_name": {
+          "placeholder": "正式记录中显示的名称"
+        },
+        "nric_fin": {
+          "label": "NRIC / FIN （如果应用icable）",
+          "placeholder": "安全存放；格式取决于文档类型"
+        },
+        "identity_type": {
+          "label": "身份/通行证类型"
+        },
+        "passport_no": {
+          "label": "护照号码（如果适用icable）",
+          "placeholder": "护照号码"
+        },
+        "drivers_license_no": {
+          "label": "驾驶执照号码（如果适用icable）",
+          "placeholder": "驾驶执照号码"
+        },
+        "phone": {
+          "placeholder": "+65 或国际号码",
+          "errors": {
+            "required": "主要电话号码为必填项"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.com",
+          "errors": {
+            "pattern": "输入有效的电子邮件地址或留空"
+          }
+        },
+        "residential_address": {
+          "label": "居住地址",
+          "placeholder": "街区/房屋、街道、单元、Singapore 邮政编码"
+        },
+        "postal_code": {
+          "label": "邮政编码",
+          "placeholder": "6-数字 Singapore 邮政编码",
+          "errors": {
+            "pattern": "邮政编码应包含 6 数字或留空"
+          }
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "值得信赖的人联系。被列入名单本身并不授予做出决策或访问账户的法律权力。",
+      "columns": {
+        "relationship": {
+          "label": "关系",
+          "placeholder": "伴侣、家庭成员、朋友或其他"
+        },
+        "name": {
+          "placeholder": "姓名",
+          "errors": {
+            "required": "姓名为必填项",
+            "minLength": "姓名为必填项"
+          }
+        },
+        "phone": {
+          "label": "电话号码",
+          "placeholder": "+65 或国际号码",
+          "errors": {
+            "required": "电话号码为必填项"
+          }
+        },
+        "contact_details": {
+          "label": "电子邮件/地址"
+        },
+        "role": {
+          "label": "角色/说明",
+          "placeholder": "紧急联系人、受托人、被提名人或其他"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "可选的健康和护理信息。公共计划和医疗补贴有资格和使用规则； MediSave 是一项 medical 储蓄计划，而不是私人保险。",
+      "fields": {
+        "medical_practice": {
+          "label": "普通诊所/医疗保健提供者",
+          "placeholder": "诊所名称和联系方式"
+        },
+        "medical_conditions": {
+          "placeholder": "相关诊断或护理需求"
+        },
+        "allergies": {
+          "placeholder": "已知的过敏、反应或未知"
+        },
+        "medications": {
+          "placeholder": "药物、剂量以及当前清单的保存位置"
+        },
+        "care_needs": {
+          "label": "护理/无障碍需求",
+          "placeholder": "相关的交流、无障碍或护理需求"
+        },
+        "advance_care_location": {
+          "label": "预先护理计划地点",
+          "placeholder": "当前正式文件的安全位置"
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "私人、雇主和其他保险单。终身健保和其他国家计划不是私人保单；单独记录applicable封面。",
+      "columns": {
+        "insured_name": {
+          "label": "保单持有人",
+          "placeholder": "保单上的姓名",
+          "errors": {
+            "required": "需要保单持有人"
+          }
+        },
+        "insurance_type": {
+          "label": "盖子类型",
+          "errors": {
+            "required": "选择封面类型"
+          }
+        },
+        "provider": {
+          "label": "保险公司/提供商",
+          "placeholder": "保险公司、雇主或提供商",
+          "errors": {
+            "required": "提供商为必填项"
+          }
+        },
+        "policy_no": {
+          "label": "政策/会员参考",
+          "placeholder": "政策或会员参考",
+          "errors": {
+            "required": "需要参考"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "银行账户",
+      "description": "Singapore 银行和支付账户。记录每个机构提供的帐户详细信息；请勿记录登录凭据或 authentication 代码。",
+      "columns": {
+        "holder_name": {
+          "label": "账户持有人",
+          "placeholder": "账户上的姓名",
+          "errors": {
+            "required": "需要账户持有人"
+          }
+        },
+        "bank_name": {
+          "label": "银行/Fin金融机构",
+          "placeholder": "机构名称",
+          "errors": {
+            "required": "机构名称为必填项"
+          }
+        },
+        "account_type": {
+          "label": "账户类型"
+        },
+        "account_no": {
+          "label": "帐号",
+          "placeholder": "如您的银行所示"
+        },
+        "bank_branch_code": {
+          "placeholder": "由您的银行提供"
+        },
+        "paynow_identifier": {
+          "label": "PayNow 标识符（如果 applicable）",
+          "placeholder": "移动、NRIC/FIN、UEN 或其他链接的 ID；选修的"
+        },
+        "ownership_notes": {
+          "placeholder": "联名持有人或授权签字人详细信息"
+        },
+        "provider_contact": {
+          "label": "银行联系方式",
+          "placeholder": "丧亲或客户服务联系方式"
+        },
+        "document_location": {
+          "label": "声明位置"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "储蓄和投资",
+      "description": "储蓄和投资资产。记录可选的估计值以及截止日期；与提供商或合格的顾问确认所有权和税务处理。",
+      "columns": {
+        "asset_type": {
+          "label": "资产类型"
+        },
+        "provider": {
+          "label": "提供者/机构",
+          "placeholder": "银行、经纪人、注册机构或提供商"
+        },
+        "account_reference": {
+          "label": "账户/持有参考",
+          "placeholder": "有用的话参考一下"
+        },
+        "owners": {
+          "placeholder": "独资、联名、信托或公司所有权"
+        },
+        "beneficiary": {
+          "label": "受益人/提名",
+          "placeholder": "当前指定的记录位置"
+        },
+        "value": {
+          "label": "近似值 (SGD)",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "contact_location": {
+          "label": "联系方式/文件位置",
+          "placeholder": "提供者联系方式或安全记录位置"
+        }
+      }
+    },
+    "cpfPensionsAndGovernmentBenefits": {
+      "title": "CPF，养老金和政府福利",
+      "description": "CPF 账户、CPF LIFE、SRS、雇主计划和符合条件的公共福利。 CPF 提名和分配规则与遗嘱不同；使用 CPF 板验证当前状态。",
+      "columns": {
+        "plan_type": {
+          "label": "计划/福利类型",
+          "errors": {
+            "required": "选择计划或福利类型"
+          }
+        },
+        "provider": {
+          "label": "管理员/提供商",
+          "placeholder": "CPF 董事会、雇主、受托人或提供者",
+          "errors": {
+            "required": "需要管理员"
+          }
+        },
+        "employer": {
+          "label": "雇主（如果适用icable）",
+          "placeholder": "现任或前任雇主"
+        },
+        "member_reference": {
+          "label": "会员/索赔参考",
+          "placeholder": "有用的话参考一下"
+        },
+        "beneficiary": {
+          "label": "CPF 提名/受益人票据",
+          "placeholder": "提名是否存在以及确认的存储位置"
+        },
+        "contact": {
+          "label": "方案联系",
+          "placeholder": "官方网站或联系方式"
+        },
+        "document_location": {
+          "label": "声明/决定函位置",
+          "placeholder": "安全的存储位置"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "description": "HDB 和私有财产、租赁、车辆、所有权、贷款和相关保险。所有权和转让规则取决于资产和情况。",
+      "columns": {
+        "address_description": {
+          "placeholder": "完整地址和邮政编码或资产描述"
+        },
+        "owners": {
+          "label": "所有者/所有权"
+        },
+        "title_reference": {
+          "label": "标题/注册参考",
+          "placeholder": "产权、车辆登记或其他参考资料"
+        },
+        "mortgage_lien": {
+          "placeholder": "贷款人和参考人；没有登录详细信息"
+        },
+        "document_location": {
+          "label": "产权/租赁/注册地点"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "贷款和负债",
+      "description": "抵押贷款、信贷、税收和其他负债。付款或变更账户前确认法律责任。",
+      "columns": {
+        "creditor": {
+          "placeholder": "机构或组织"
+        },
+        "account_reference": {
+          "placeholder": "有用的话参考一下"
+        },
+        "borrowers": {
+          "label": "借款人/担保人",
+          "placeholder": "姓名和共同责任"
+        },
+        "balance": {
+          "label": "近似余额 (SGD)",
+          "placeholder": "可选估价",
+          "errors": {
+            "min": "输入一个非负值"
+          }
+        },
+        "payment_details": {
+          "label": "付款/审核详情",
+          "placeholder": "可选数量和频率"
+        },
+        "contact_location": {
+          "placeholder": "联系或安全记录位置"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "description": "就业、商业、固定收入和 CPF 或政府付款来源。",
+      "columns": {
+        "organisation": {
+          "placeholder": "雇主或计划"
+        },
+        "survivor_benefit": {
+          "placeholder": "记录计划或计划条款的地方"
+        },
+        "document_location": {
+          "placeholder": "工资单、纳税表或奖励函"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "税务和政府记录",
+      "description": "IRAS、CPF Board、MOM、HDB 和其他机构的参考详细信息。切勿记录 Singpass 或网上银行凭证。",
+      "columns": {
+        "authority": {
+          "placeholder": "IRAS、CPF 板、MOM、HDB 或其他机构"
+        },
+        "reference": {
+          "placeholder": "可选帐户或参考"
+        },
+        "period_location": {
+          "label": "纳税年度/财产"
+        },
+        "adviser": {
+          "label": "税务顾问/联系方式"
+        },
+        "document_location": {
+          "label": "退货/通信地点"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "法律和遗产规划",
+      "description": "索引遗嘱、持久授权书、预先护理计划记录和 CPF 提名。这些是具有不同法律效力的单独安排。",
+      "columns": {
+        "jurisdiction": {
+          "label": "适用法律/注释",
+          "placeholder": "Singapore 或相关跨境法律"
+        },
+        "review_date": {
+          "label": "制作/上次评论"
+        },
+        "appointed_person": {
+          "label": "执行人/受赠人/代表",
+          "placeholder": "姓名和联系方式（如果适用）"
+        },
+        "professional_contact": {
+          "label": "律师/Certificate 发行人/顾问",
+          "placeholder": "公司和联系方式"
+        },
+        "document_location": {
+          "placeholder": "安全位置和 OPG 注册详细信息（如果适用）icable"
+        },
+        "instructions": {
+          "label": "说明/注释",
+          "placeholder": "指向正式指示；请勿复制icate敏感内容"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "原件和当前副本保存位置的索引，而不是文档本身。",
+      "columns": {
+        "location": {
+          "placeholder": "Physical 或安全数字位置",
+          "errors": {
+            "required": "位置为必填项"
+          }
+        },
+        "contact": {
+          "placeholder": "值得信赖的人、律师或机构"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "数字帐户和设备",
+      "description": "盘点重要的服务和设备。切勿输入密码、PIN、Singpass 凭据、一次性代码、安全答案或恢复密钥。",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "用户名或电子邮件（如果可以安全记录）"
+        },
+        "recovery_method": {
+          "label": "恢复/多因素方法",
+          "placeholder": "仅方法；没有代码或秘密值"
+        },
+        "legacy_contact": {
+          "placeholder": "人员及联系方式"
+        },
+        "instructions_location": {
+          "label": "安全指令位置",
+          "placeholder": "密码管理器紧急访问或安全位置"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "为值得信赖的家庭成员或代表提供的其他实践ical 注释。不要将帐户机密放在这里。",
+      "fields": {
+        "notes": {
+          "placeholder": "非秘密笔记或指向安全记录的指针"
+        }
+      }
+    }
+  },
+  "options": {
+    "identity_type": {
+      "singapore_citizen": "Singapore 公民",
+      "permanent_resident": "永久居民",
+      "employment_pass_s_pass": "就业准证/S准证",
+      "work_permit": "工作许可证",
+      "student_dependant_pass": "学生/家属准证",
+      "other_not_applicable": "其他/不适用icable"
+    },
+    "insurance_type": {
+      "integrated_shield_plan": "综合盾计划",
+      "care_shield_life_supplement": "CareShield Life / 补充品"
+    },
+    "account_type": {
+      "fixed_deposit": "定期存款",
+      "srs": "SRS",
+      "singpass_reference_only": "Singpass（仅供参考）",
+      "banking_cpf_srs": "银行 / CPF / SRS"
+    },
+    "asset_type": {
+      "fixed_deposit": "定期存款",
+      "singapore_savings_bonds": "Singapore 储蓄债券 / Singapore 政府证券",
+      "unit_trust": "单位信托",
+      "srs_investment": "SRS 投资",
+      "hdb_flat": "HDB 平",
+      "private_residential_property": "私人住宅物业",
+      "commercial_property": "商业地产",
+      "rental_tenancy": "出租/租赁"
+    },
+    "plan_type": {
+      "cpf_ordinary_account": "CPF 普通账户",
+      "cpf_special_account": "CPF 特别账户",
+      "cpf_medi_save_account": "CPF 保健储蓄账户",
+      "cpf_retirement_account": "CPF 退休账户",
+      "cpf_life": "CPF LIFE",
+      "supplementary_retirement_scheme": "补充退休计划 (SRS)",
+      "employer_pension_annuity": "雇主养老金/年金",
+      "workfare_other_government": "工作福利/其他政府福利"
+    },
+    "liability_type": {
+      "property_tax_tax": "财产税/税"
+    },
+    "income_type": {
+      "self_employment": "自营职业",
+      "cpf_life_retirement_payout": "CPF LIFE / 退休金",
+      "employer_pension": "雇主养老金",
+      "workfare_government_benefit": "工作福利/政府福利"
+    },
+    "record_type": {
+      "iras_individual_income_tax": "IRAS 个人所得税",
+      "corporate_business_tax": "企业/营业税",
+      "gst": "GST",
+      "cpf": "CPF",
+      "mom_work_pass": "MOM / 工作通行证",
+      "hdb": "HDB"
+    },
+    "document_type": {
+      "lasting_power_of_attorney_lpa": "持久授权书 (LPA)",
+      "advance_care_plan_acp": "预先护理计划 (ACP)",
+      "advance_medical_directive_amd": "高级医疗ical 指令 (AMD)",
+      "cpf_nomination": "CPF 提名",
+      "deputyship_court_order": "代理/法院命令",
+      "nric_fin_passport": "NRIC / FIN / 护照",
+      "cpf_statement_nomination": "CPF 声明/提名",
+      "medi_save_health_records": "医疗储蓄/健康记录",
+      "will_lpa_acp": "威尔 / LPA / ACP",
+      "property_title_hdb_records": "产权/HDB 记录",
+      "tax_returns_iras_notices": "纳税申报表/IRAS 通知",
+      "employment_work_pass_records": "就业/工作准证记录"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_11": "如需紧急报警，请致电 999。如需救护车或火灾紧急情况，请致电 995。",
+      "item_22": "对于紧急但非紧急的医疗 ical 需求，请联系医疗保健提供者或使用官方 MOH 和 HealthHub 服务目录。",
+      "item_55": "查看紧急联系人、健康信息、法律文件位置、保险、银行账户、CPF、SRS 和基本责任。",
+      "item_31": "如果有人死亡，请确定遗嘱执行人或授权代表，并使用官方流程联系 CPF 董事会、银行、保险公司、雇主、IRAS 和服务提供商。",
+      "item_02": "CPF 提名和遗嘱不可互换。与 CPF 董事会确认 CPF 提名状态，并就遗产问题获取法律建议。",
+      "item_45": "保持导出加密。切勿在其中存储密码、Singpass 凭据、身份验证ication 代码或恢复密钥。"
+    },
+    "legalNotes": {
+      "item_113": "Singapore 公共医疗补贴和计划具有资格和计划条件； MediSave 是针对经批准的医疗费用的储蓄计划，而不是全民保险单。",
+      "item_55": "NRIC/FIN 是敏感的个人数据。 Singapore 政府指南称，IC 对于年满 15 的公民和永久居民来说是强制性的；在此管理器中记录号码是可选的。",
+      "item_11": "CPF 储蓄和 CPF 提名具有特定的 CPF 董事会规则，并且不能与遗嘱互换。直接与 CPF 董事会核实当前提名状态和分配程序。",
+      "item_112": "Singapore LPA 是在精神能力丧失的情况下针对财产/事务和/或个人福利决定的注册安排。 LPA 不会取代遗嘱或决定死后遗产分配。",
+      "item_40": "IRAS 规定，在 15 2 月 2008 当天或之后死亡的遗产税被取消；与 IRAS 或合格顾问确认任何历史ical 或当前税务/报告问题。",
+      "item_97": "官方：Singapore NRIC：https://www.ica.gov.sg/documents/identity-cards",
+      "item_57": "官方：CPF 提名：https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/cpf-nomination",
+      "item_86": "官方：保健储蓄：https://www.moh.gov.sg/healthcare-schemes-subsidies/medisave",
+      "item_85": "官方：持久授权书：https://www.msf.gov.sg/what-we-do/opg/lasting-power-of-attorney",
+      "item_80": "官方：IRAS 遗产税：https://www.iras.gov.sg/taxes/other-taxes/estate-duty",
+      "item_96": "官方：Singapore 法院：https://www.judiciary.gov.sg/",
+      "item_23": "紧急情况：Singapore 警察：https://www.police.gov.sg/",
+      "item_22": "紧急情况：Singapore 民防部队：https://www.scdf.gov.sg/"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "公共、健康、financial 和法律程序的身份和联系方式。 NRIC 或 FIN 高度敏感，并非每次交互都需要。",
+        "usefulFor": {
+          "item_21": "ICA 和政府服务",
+          "item_08": "CPF 董事会和银行"
+        },
+        "firstActions": {
+          "item_02": "根据官方记录检查身份详情",
+          "item_29": "仅在法律要求或授权时共享 NRIC/FIN",
+          "item_15": "保持地址和联系信息最新"
+        },
+        "criticalFields": {
+          "item_15": "NRIC / FIN （如果应用icable）"
+        }
+      },
+      "emergencyContacts": {
+        "description": "值得信赖的人及其可能的角色；列出某人并不赋予他们法律或fin财务权力。",
+        "usefulFor": {
+          "item_04": "执行人和受赠人"
+        },
+        "firstActions": {
+          "item_10": "需要授权时找到正式的 LPA、遗嘱或护理计划文件"
+        }
+      },
+      "healthAndCareInformation": {
+        "description": "可选的健康和护理信息。公共计划、医疗储蓄的使用和补贴都有资格和计划规则。",
+        "usefulFor": {
+          "item_13": "医疗保健提供者",
+          "item_05": "家庭和指定受赠人"
+        },
+        "firstActions": {
+          "item_07": "致电 995 寻求紧急救护车",
+          "item_16": "找到当前的预先护理计划并指定发言人（如果适用）icable"
+        }
+      },
+      "insuranceDetails": {
+        "description": "私人、雇主和其他保险单。 MediShield Life 和 CareShield Life 等国家计划有单独的规则，不应被视为私人保单。",
+        "usefulFor": {
+          "item_02": "CPF 板"
+        },
+        "firstActions": {
+          "item_05": "与每个提供商核实承保范围和受益人详细信息",
+          "item_01": "询问索赔证据和限制"
+        }
+      },
+      "bankAccounts": {
+        "description": "Singapore 银行和支付帐户以及提供商发布的帐户详细信息。",
+        "firstActions": {
+          "item_08": "确保帐户和 PayNow 参考资料的安全"
+        },
+        "criticalFields": {
+          "item_14": "PayNow 标识符（如果 applicable）"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "存款、证券、基金、财产和其他投资。",
+        "firstActions": {
+          "item_09": "与提供商确认所有权和估价"
+        },
+        "criticalFields": {
+          "item_11": "近似值 (SGD)"
+        }
+      },
+      "cpfPensionsAndGovernmentBenefits": {
+        "description": "CPF 账户、CPF LIFE、SRS、雇主计划和公共福利。 CPF 提名与遗嘱不同；与 CPF 板确认当前的分发详细信息。",
+        "usefulFor": {
+          "item_01": "CPF 板",
+          "item_02": "雇主和养老金管理机构",
+          "item_04": "SRS 运算符",
+          "item_03": "提名人和家属"
+        },
+        "firstActions": {
+          "item_01": "直接与 CPF 董事会检查 CPF 提名状态",
+          "item_03": "联系每个 SRS 运营商和雇主计划管理员",
+          "item_02": "确认当前的福利资格和税务后果"
+        },
+        "criticalFields": {
+          "item_04": "计划/福利类型",
+          "item_01": "管理员/提供商",
+          "item_03": "会员/索赔参考",
+          "item_02": "CPF 提名/受益人票据"
+        }
+      },
+      "propertyAndVehicles": {
+        "description": "HDB 和私有财产、租赁、车辆、产权、贷款和相关保险。",
+        "usefulFor": {
+          "item_04": "HDB 和贷方",
+          "item_05": "保险公司和车辆管理局"
+        },
+        "firstActions": {
+          "item_10": "找到标题、HDB 和贷款文件"
+        },
+        "criticalFields": {
+          "item_02": "资产类型"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "债务和经常性义务，包括联合借款人和担保。",
+        "firstActions": {
+          "item_03": "询问保险或担保是否影响余额"
+        },
+        "criticalFields": {
+          "item_09": "近似余额 (SGD)"
+        }
+      },
+      "employmentAndIncome": {
+        "description": "就业、商业、CPF、退休金和政府福利来源。",
+        "usefulFor": {
+          "item_02": "CPF 板",
+          "item_06": "政府机构"
+        },
+        "firstActions": {
+          "item_05": "检查相关计划的福利延续情况",
+          "item_12": "保留就业和付款记录"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "IRAS 和其他机构的参考资料；切勿记录 Singpass 或银行凭证。",
+        "usefulFor": {
+          "item_12": "IRAS",
+          "item_05": "CPF 板",
+          "item_16": "MOM 和 HDB"
+        },
+        "firstActions": {
+          "item_17": "使用官方渠道并确认当前的税收或报告义务",
+          "item_15": "切勿共享 Singpass 密码或身份验证ication 代码"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "遗嘱、LPA、预先护理计划和 CPF 提名。每个都有独特的法律目的和程序。",
+        "usefulFor": {
+          "item_16": "LPA 受赠者",
+          "item_11": "医疗保健代表",
+          "item_15": "律师和公共监护人办公室"
+        },
+        "firstActions": {
+          "item_13": "找到已签名的文档并通过 OPG 确认 LPA 状态",
+          "item_12": "将 CPF 提名确认书与遗嘱分开保存",
+          "item_23": "就遗产、身份或跨境问题寻求 Singapore 法律建议"
+        },
+        "criticalFields": {
+          "item_05": "执行人/受赠人/代表",
+          "item_09": "律师/Certificate 发行人/顾问"
+        }
+      },
+      "importantDocuments": {
+        "description": "身份、financial、健康和法律文件的索引。"
+      },
+      "digitalAccountsAndDevices": {
+        "description": "在线帐户、设备和恢复指针（而不是密码）的安全清单。"
+      },
+      "additionalDetails": {
+        "description": "其他 practical 注释不适合其他部分。不要在此处放置凭据或访问代码。"
+      }
+    },
+    "generalGuidance": {
+      "securityTips": {
+        "item_14": "切勿将密码、PIN、Singpass 凭据、身份验证ication 代码或恢复密钥放入导出中。"
+      }
+    },
+    "emergencyServices": {
+      "medical": "995 用于紧急救护车",
+      "police": "999 用于警察紧急情况",
+      "non_emergency_ambulance": "1777;使用 SCDF 验证当前的服务范围和费用",
+      "crisis_support": "Singapore (SOS) 的撒玛利亚人：1767；请访问 sos.org.sg 验证当前可用性"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "Singapore 死亡后的一般清单。行动前确认代表权限和当前的 CPF、法院、税务和提供商要求。",
+    "meta": {
+      "title": "家庭恢复路线图 - Singapore",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "审查政府消息来源；可能需要针对具体情况的法律和税务建议",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "对于您的损失，我们深感抱歉。此清单旨在使第一个 pracical 步骤更加清晰。",
+      "howToUse": "遵循官方注册指南，确定执行者或授权代表，联系每个提供商，并保留每个操作的记录。"
+    },
+    "startHere": {
+      "0": "遵循官方死亡登记和葬礼指导。",
+      "1": "找到遗嘱并确定遗嘱执行人；检查是否需要遗嘱认证或遗产管理书。",
+      "2": "使用当前程序联系 CPF 委员会、IRAS、银行、保险公司、雇主、SRS 运营商和服务提供商。",
+      "3": "列出资产、债务、定期付款和索赔；在更改付款或分配财产之前确认授权。",
+      "4": "保留所提供的联系人、表格和文件的日志。切勿使用死者的 Singpass 或在线帐户凭据。"
+    },
+    "legalFramework": {
+      "0": "Singapore 法院遗嘱认证和管理书流程。",
+      "1": "CPF 董事会账户、提名和死亡抚恤金规则。",
+      "2": "IRAS 所得税和任何遗产或历史ical 税务事项。",
+      "3": "MSF 公共监护人办公室 LPA 注册和决策支持要求。",
+      "4": "保险、SRS、财产和fin金融机构合同规则。"
+    },
+    "phases": {
+      "0": {
+        "title": "注册并建立权限",
+        "timeframe": "第一天",
+        "priority": "先做",
+        "focus": "遵循官方死亡流程，找到遗嘱，并确定谁可以采取行动。",
+        "keyActions": {
+          "0": {
+            "action": "遵循相关 Singapore 机构的最新登记、葬礼和死亡证明icate 说明。",
+            "priority": "先做",
+            "why": "所需的文件和流程取决于具体情况和所涉及的机构。",
+            "legalRef": "https://www.gov.sg/"
+          },
+          "1": {
+            "action": "Find 遗嘱并确认执行人；如果没有遗嘱、争议或复杂的遗产，请获取法律建议。",
+            "priority": "先做",
+            "why": "执行人或管理人在处理资产之前可能需要法院拨款。",
+            "legalRef": "https://www.judiciary.gov.sg/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "死亡登记和证明icate 详细信息",
+          "1": "遗嘱及附件",
+          "2": "执行人或管理员详细信息",
+          "3": "NRIC/FIN 和 CPF 记录位置",
+          "4": "银行、保险、财产和责任参考资料"
+        },
+        "criticalMistakes": {
+          "0": "假设近亲 automatically 有权限",
+          "1": "假设 CPF 储蓄遵循意愿",
+          "2": "将 Singpass 或银行凭证放入导出中"
+        }
+      },
+      "1": {
+        "title": "通知并确定索赔",
+        "timeframe": "第一周",
+        "priority": "先做",
+        "focus": "通知CPF、IRAS、fin金融机构、雇主和保险公司；保存准确的库存。",
+        "keyActions": {
+          "0": {
+            "action": "请联系 CPF 董事会，了解 CPF 储蓄、任何提名以及已故会员流程。",
+            "priority": "先做",
+            "why": "CPF 分配遵循 CPF 立法和提名程序，这与遗嘱管理不同。",
+            "legalRef": "https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/cpf-nomination"
+          },
+          "1": {
+            "action": "分别通知银行、保险公司、雇主、SRS 运营商、IRAS 和公用事业公司。",
+            "priority": "先做",
+            "why": "没有一个通知可以完成所有私人索赔或帐户管理。",
+            "legalRef": "https://www.iras.gov.sg/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "提供商声明",
+          "1": "CPF 和 SRS 详细信息",
+          "2": "保险和就业记录",
+          "3": "经常性付款和负债清单"
+        },
+        "criticalMistakes": {
+          "0": "Automaticaly 停止基本付款",
+          "1": "假设 CPF 提名和遗嘱相同",
+          "2": "未经授权就支付债务"
+        }
+      },
+      "2": {
+        "title": "管理和 finalise",
+        "timeframe": "接下来的几周和几个月",
+        "priority": "道顺",
+        "focus": "在 fin 分发之前，完成所有必需的法庭、IRAS、财产和提供商步骤。",
+        "keyActions": {
+          "0": {
+            "action": "确认当前 Singapore 法院程序是否需要遗嘱认证或遗产管理书。",
+            "priority": "先做",
+            "why": "要求取决于遗产、遗嘱和持有资产的组织。",
+            "legalRef": "https://www.judiciary.gov.sg/"
+          },
+          "1": {
+            "action": "在分配资产之前，请使用 IRAS 检查未决的所得税或历史ical 遗产税问题。",
+            "priority": "先做",
+            "why": "纳税身份取决于日期、收入、资产以及当前或历史ical 规则。",
+            "legalRef": "https://www.iras.gov.sg/taxes/other-taxes/estate-duty"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "如果需要的话法院拨款",
+          "1": "资产负债清单",
+          "2": "IRAS对应",
+          "3": "CPF、SRS、财产和保险记录"
+        },
+        "criticalMistakes": {
+          "0": "在确认授权之前分配遗产资产",
+          "1": "假设没有税务或报告步骤",
+          "2": "使用死者的凭证"
+        }
+      },
+      "3": {
+        "title": "审查家庭安排",
+        "timeframe": "当即时任务完成时",
+        "priority": "准备好时",
+        "focus": "审查幸存家庭的遗嘱、LPA、ACP、CPF 提名，并安全记录保存。",
+        "keyActions": {
+          "0": {
+            "action": "审查遗嘱、LPA 受赠人、预先护理计划、CPF 提名、保险以及与适当专业人员的紧急联系。",
+            "priority": "准备好时",
+            "why": "重大家庭变动后，任命和提名可能需要更新。",
+            "legalRef": "https://www.msf.gov.sg/what-we-do/opg/lasting-power-of-attorney"
+          },
+          "1": {
+            "action": "保留资产和数字账户索引；仅将凭据存储在合适的密码管理器中。",
+            "priority": "准备好时",
+            "why": "安全索引可帮助授权人员 find 记录而不会泄露秘密。",
+            "legalRef": "提供商条款和安全指南"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "更新了遗嘱和 LPA 信息",
+          "1": "当前 CPF 提名",
+          "2": "安全家庭记录索引"
+        },
+        "criticalMistakes": {
+          "0": "留下过时的代表或提名",
+          "1": "将凭据存储在电子表格或 PDF 中",
+          "2": "未能保留提供商确认信息"
+        }
+      }
+    },
+    "quickReference": {
+      "emergency": {
+        "police": "999",
+        "ambulanceAndFire": "995",
+        "crisisSupport": "SOS 1767;在 sos.org.sg 确认当前的服务信息"
+      },
+      "cpf": {
+        "note": "直接与 CPF 董事会检查当前 CPF 提名和成员死亡流程要求。",
+        "url": "https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/cpf-nomination"
+      },
+      "estate": {
+        "note": "向 Singapore 法院确认是否需要遗嘱认证或遗产管理书。",
+        "url": "https://www.judiciary.gov.sg/"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "CPF 提名",
+        "definition": "CPF 董事会提名，指定谁将根据 CPF 规则获得 CPF 节省；它与遗嘱不同。"
+      },
+      "1": {
+        "term": "持久授权书",
+        "definition": "一份注册法律文件，指定受赠人在捐赠人丧失心智能力时做出特定的个人福利和/或财产和事务决定。"
+      },
+      "2": {
+        "term": "遗嘱认证的授予",
+        "definition": "法院授予，授权遗嘱中指定的执行人在需要授予时管理遗产。"
+      }
+    }
+  }
+}
