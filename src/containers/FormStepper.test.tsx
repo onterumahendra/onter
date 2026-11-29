@@ -83,6 +83,7 @@ describe('FormStepper', () => {
     expect(screen.getByText('Personal details')).toBeInTheDocument();
     expect(screen.getByText('formStepper.progress')).toBeInTheDocument();
     expect(screen.getByText('formStepper.saved')).toBeInTheDocument();
+    expect(screen.queryByRole('combobox', { name: 'app.language' })).not.toBeInTheDocument();
     expect(screen.getByRole('img', { name: 'US' })).toHaveAttribute('src', expect.stringMatching(/flags\/us\.svg$/));
     expect(screen.getByRole('button', { name: 'formStepper.navigation.previous' })).toBeDisabled();
     fireEvent.click(screen.getByRole('img', { name: 'Onter' }));
@@ -131,6 +132,8 @@ describe('FormStepper', () => {
     renderStepper();
     expect(screen.getByText('0%')).toBeInTheDocument();
     expect(screen.queryByText('formStepper.progress')).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'app.language: English' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('combobox', { name: 'app.language' })).not.toBeInTheDocument();
 
     fireEvent.click(document.querySelector('button[data-size="sm"]')!);
     fireEvent.click(screen.getByText('Contacts'));

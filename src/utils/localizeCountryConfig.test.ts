@@ -29,6 +29,26 @@ describe('localizeCountryConfig', () => {
     expect(config.recoveryRoadmap?.phases?.length).toBeGreaterThan(0);
   });
 
+  it('localizes Indian form content and option labels in Simplified Chinese', async () => {
+    const rawConfig = await loadCountryConfig('IN');
+    const translations = await loadCountryTranslations('IN', 'zh-CN');
+    const config = localizeCountryConfig(rawConfig, translations);
+    const personalDetails = config.formSections[0];
+    const pan = personalDetails.type === 'simple'
+      ? personalDetails.fields.find(field => field.name === 'pan')
+      : undefined;
+    const emergencyContacts = config.formSections.find(section => section.id === 'emergencyContacts');
+    const contactType = emergencyContacts?.type === 'table'
+      ? emergencyContacts.columns.find(field => field.name === 'contact_type')
+      : undefined;
+
+    expect(config.countryName).toBe('印度');
+    expect(personalDetails.section).toBe('个人信息');
+    expect(pan?.label).toBe('PAN（永久账号）');
+    expect(pan?.placeholder).toBe('例如：ABCDE1234F');
+    expect(contactType?.options).toContain('我的朋友');
+  });
+
   it('resolves config IDs and option labels for every selectable country', async () => {
     for (const countryCode of ['AU', 'CA', 'GB', 'HK', 'IE', 'IN', 'JP', 'KR', 'NZ', 'SG', 'US']) {
       const countryConfig = await loadCountryConfig(countryCode);

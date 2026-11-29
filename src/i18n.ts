@@ -2,6 +2,7 @@ import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import en from './i18n/global/en.json';
 import { brand } from './branding';
+import { LANGUAGES } from './constants/languages';
 
 const globalTranslationModules = import.meta.glob('./i18n/global/*.json');
 const localeFilenamePattern = /\/([a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?)\.json$/;
@@ -9,8 +10,14 @@ const availableLocaleCodes = Object.keys(globalTranslationModules)
   .map((path) => path.match(localeFilenamePattern)?.[1])
   .filter((locale): locale is string => Boolean(locale))
   .sort();
+const registeredLocaleCodes: string[] = LANGUAGES.map(({ code }) => code).sort();
 
-if (!availableLocaleCodes.includes('en')) {
+if (availableLocaleCodes.join(',') !== registeredLocaleCodes.join(',')) {
+  throw new Error(
+    `Global translation files (${availableLocaleCodes.join(', ')}) do not match the language catalog (${registeredLocaleCodes.join(', ')})`,
+  );
+}
+if (!registeredLocaleCodes.includes('en')) {
   throw new Error('Missing required English global translations');
 }
 
@@ -27,7 +34,7 @@ function readPreferredLocale(): string {
 }
 
 export const initialLocale = readPreferredLocale();
-export const availableLocales = availableLocaleCodes;
+export const availableLocales = registeredLocaleCodes;
 
 export function savePreferredLocale(locale: string): void {
   if (!availableLocales.includes(locale)) {

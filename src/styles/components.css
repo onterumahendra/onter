@@ -10,6 +10,12 @@
   text-align: center;
 }
 
+.introduction-brand-header {
+  position: relative;
+  width: 100%;
+  margin-bottom: var(--mantine-spacing-md);
+}
+
 .introduction-brand-title {
   display: flex;
   align-items: center;
@@ -49,6 +55,17 @@
 
 .language-switcher {
   min-width: 10rem;
+}
+
+.language-switcher-compact {
+  min-width: 0;
+}
+
+.introduction-brand-header > .language-switcher-compact {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
 }
 
 .form-shell-header {
@@ -192,6 +209,10 @@ html[dir='rtl'] .rtl-mirror {
 }
 
 @media (max-width: 48em) {
+  .introduction-brand-header {
+    padding-top: 40px;
+  }
+
   .introduction-brand-title {
     min-height: 20px;
   }

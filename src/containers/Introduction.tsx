@@ -223,32 +223,34 @@ export function Introduction() {
       <Container size="md" py="xl">
         <Stack gap="xl">
           <div className="introduction-brand">
-            <Title 
-              order={1} 
-              c="slate.8" 
-              mb="md"
-              className="introduction-brand-title"
-            >
-              <Group
-                gap="sm"
-                align="center"
-                className={`introduction-brand-assets${showLogo ? ' is-visible' : ''}`}
+            <div className="introduction-brand-header">
+              <LanguageSwitcher compact />
+              <Title
+                order={1}
+                c="slate.8"
+                className="introduction-brand-title"
               >
-                <img
-                  src={publicAsset(brand.logoAsset)}
-                  alt={brand.name}
-                  loading="lazy"
-                  className="brand-logo"
-                />
-                <Box className="brand-separator" />
-                <img
-                  src={countryFlagSrc}
-                  alt={selectedCountry}
-                  loading="lazy"
-                  className="brand-country-flag"
-                />
-              </Group>
-            </Title>
+                <Group
+                  gap="sm"
+                  align="center"
+                  className={`introduction-brand-assets${showLogo ? ' is-visible' : ''}`}
+                >
+                  <img
+                    src={publicAsset(brand.logoAsset)}
+                    alt={brand.name}
+                    loading="lazy"
+                    className="brand-logo"
+                  />
+                  <Box className="brand-separator" />
+                  <img
+                    src={countryFlagSrc}
+                    alt={selectedCountry}
+                    loading="lazy"
+                    className="brand-country-flag"
+                  />
+                </Group>
+              </Title>
+            </div>
             <Stack gap="xs" align="center">
               <Text c="slate.6" size="lg">
                 {brand.tagline}
@@ -265,8 +267,6 @@ export function Introduction() {
               )}
             </Stack>
           </div>
-
-          <LanguageSwitcher />
           
           <Alert 
             icon={<IconShieldLock size={20} />} 

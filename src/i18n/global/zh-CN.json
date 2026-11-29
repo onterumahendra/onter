@@ -1,0 +1,177 @@
+{
+  "app": {
+    "title": "Onter",
+    "tagline": "今天做好整理，明天守护家人。",
+    "viewSource": "信任并验证：GitHub 上的源代码",
+    "language": "语言",
+    "languageChangeFailed": "无法更改应用语言。"
+  },
+  "errorBoundary": {
+    "title": "出错了",
+    "description": "发生了意外错误。您的数据仍安全地保存在浏览器中。您可以刷新页面；如果问题仍然存在，请联系支持人员。",
+    "details": "错误详情（仅开发环境）",
+    "tryAgain": "重试",
+    "reload": "重新加载页面"
+  },
+  "introduction": {
+    "welcome": "欢迎使用 ",
+    "privacy": {
+      "title": "以隐私为先的安全保护",
+      "features": {
+        "localStorage": "您的所有数据都保存在自己的设备上",
+        "noServer": "不会向任何服务器或第三方发送数据",
+        "autoDelete": "为加强隐私保护，数据会在 24 小时后自动清除",
+        "noCloud": "不使用云存储，也没有隐藏追踪",
+        "offline": "完全离线运行"
+      }
+    },
+    "country": {
+      "label": "选择国家或地区",
+      "description": "选择国家或地区以加载相应的表单字段"
+    },
+    "start": {
+      "title": "选择开始方式",
+      "resumeSession": "继续上次会话",
+      "resumeDescription": "从上次离开的地方继续",
+      "lastSaved": "上次保存于 {{time}} 前",
+      "manualEntry": "手动输入数据",
+      "downloadTemplate": "下载模板",
+      "importExcel": "导入 Excel",
+      "fileSelected": "✓ 已选择文件",
+      "importContinue": "导入并继续",
+      "selectedFile": "已选择：{{filename}}",
+      "fileSize": "{{size}} KB",
+      "confirmClear": {
+        "title": "清除现有数据？",
+        "message": "您之前已保存此国家或地区的数据。重新开始将永久删除该国家或地区已保存的信息。其他国家或地区的已保存会话不会受到影响。",
+        "confirm": "是，重新开始",
+        "cancel": "取消"
+      }
+    },
+    "howItWorks": {
+      "title": "运作方式：",
+      "description": "您的信息仅保存在自己的设备上，不会存储在我们的服务器中。没有第三方访问或隐藏追踪，并会在 24 小时后自动清理数据，以加强安全保护。"
+    },
+    "errors": {
+      "selectFile": "请选择要导入的文件",
+      "templateFailed": "生成模板失败，请重试。",
+      "importFailed": "导入 Excel 文件失败",
+      "clearFailed": "清除已保存的数据失败，请重试。",
+      "loadFailed": "检查已保存的数据失败，请重试。"
+    }
+  },
+  "formStepper": {
+    "loading": "正在加载表单配置……",
+    "loadingDescription": "请稍候，正在加载 {{country}} 的表单",
+    "progress": "进度：{{completed}}/{{total}}",
+    "saving": "正在保存……",
+    "saved": "已于 {{time}} 保存",
+    "sections": "表单章节",
+    "header": {
+      "backToHome": "返回首页"
+    },
+    "stats": {
+      "completed": "已完成",
+      "skipped": "已跳过",
+      "remaining": "剩余"
+    },
+    "navigation": {
+      "previous": "上一步",
+      "next": "下一步",
+      "skip": "跳过",
+      "exportData": "导出数据"
+    },
+    "success": {
+      "title": "成功！",
+      "message": "数据已成功导出！此国家或地区已保存的数据已从浏览器中清除。"
+    },
+    "export": {
+      "title": "导出您的数据",
+      "warning": {
+        "title": "重要：数据将被清除",
+        "message": "导出后，为保障安全，此国家或地区已保存的数据将自动从浏览器中删除。其他国家或地区的已保存会话不会受到影响。请将下载的 Excel 文件保存在安全的位置。"
+      },
+      "stats": {
+        "totalSections": "章节总数：",
+        "completed": "已完成：",
+        "skipped": "已跳过："
+      },
+      "cancel": "取消",
+      "confirm": "下载 Excel 并清除数据",
+      "error": {
+        "title": "导出失败",
+        "defaultMessage": "导出数据失败，请重试。"
+      }
+    },
+    "stepLabel": "第 {{current}} 步，共 {{total}} 步",
+    "stepStatus": {
+      "completed": "已完成",
+      "skipped": "已跳过"
+    },
+    "validation": {
+      "title": "验证错误",
+      "message": "请先修正以下错误，然后再继续：",
+      "rowError": "第 {{row}} 行：{{error}}",
+      "minimumRowsOne": "此章节至少需要 {{min}} 条完整记录",
+      "minimumRowsOther": "此章节至少需要 {{min}} 条完整记录",
+      "complexRowError": "{{section}} - 第 {{row}} 行：{{error}}",
+      "complexMinimumRowsOne": "{{section}}：至少需要 {{min}} 条完整记录",
+      "complexMinimumRowsOther": "{{section}}：至少需要 {{min}} 条完整记录"
+    },
+    "skip": {
+      "title": "跳过此章节？",
+      "warning": {
+        "title": "您已在此章节中输入了一些数据",
+        "message": "跳过后将前往下一章节，但已输入的数据会保存，您之后可以回来继续填写。"
+      },
+      "info": {
+        "dataSaved": "您的数据将自动保存",
+        "canReturn": "您可以随时从侧边栏返回"
+      },
+      "cancel": "继续编辑",
+      "confirm": "跳过章节"
+    }
+  },
+  "table": {
+    "actions": "操作",
+    "entry": "条目",
+    "noEntries": "还没有条目。点击“添加行”开始填写。",
+    "addRow": "添加行",
+    "addRowWithCount": "添加行（{{current}}/{{max}}）",
+    "maxRowsReached": "已达到最大行数",
+    "minRowsRequired": "至少需要 {{min}} 行",
+    "removeRow": "删除行",
+    "completeCurrentRow": "请先完成当前行"
+  },
+  "validation": {
+    "required": "必填",
+    "minLength": "最少 {{min}} 个字符",
+    "maxLength": "最多 {{max}} 个字符",
+    "minValue": "最小值 {{min}}",
+    "maxValue": "最大值 {{max}}",
+    "invalidFormat": "格式无效",
+    "fieldRequired": "{{field}}为必填项",
+    "fieldMinLength": "{{field}}至少需要 {{min}} 个字符",
+    "fieldMaxLength": "{{field}}不能超过 {{max}} 个字符",
+    "fieldMinValue": "{{field}}不能小于 {{min}}",
+    "fieldMaxValue": "{{field}}不能大于 {{max}}",
+    "fieldInvalidFormat": "{{field}}格式无效"
+  },
+  "common": {
+    "loading": "正在加载……",
+    "error": "错误",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "yes": "是",
+    "no": "否"
+  },
+  "pdf": {
+    "field": "字段",
+    "value": "值",
+    "page": "第 {{current}} 页，共 {{total}} 页"
+  }
+}

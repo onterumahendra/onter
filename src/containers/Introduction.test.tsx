@@ -6,6 +6,7 @@ import { MantineProvider } from '@mantine/core';
 import { MemoryRouter } from 'react-router-dom';
 import { theme } from '../theme';
 import { brand } from '../branding';
+import i18n from '../i18n';
 
 const mockNavigate = vi.fn();
 const mockLoadFromIndexedDB = vi.fn();
@@ -101,8 +102,59 @@ describe('Introduction', () => {
     );
 
     expect(screen.getByText(brand.tagline)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'app.language: English' })).toBeInTheDocument();
     await waitFor(() => expect(mockLoadFromIndexedDB).toHaveBeenCalledWith('US'));
     expect(screen.queryByRole('button', { name: 'introduction.start.resumeSession' })).not.toBeInTheDocument();
+  });
+
+  it('offers the shared Simplified Chinese language option', async () => {
+    render(
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>,
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'app.language: English' }));
+    expect(await screen.findByRole('menuitem', {
+      name: 'Chinese (Simplified) — 简体中文',
+    })).toBeInTheDocument();
+  });
+
+  it('changes and persists the selected language', async () => {
+    const previousLanguage = i18n.language;
+    const storageKey = `brand.${brand.id}.locale`;
+    const previousPreference = localStorage.getItem(storageKey);
+
+    render(
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>,
+    );
+
+    try {
+      fireEvent.click(screen.getByRole('button', { name: 'app.language: English' }));
+      fireEvent.click(await screen.findByRole('menuitem', {
+        name: 'Chinese (Simplified) — 简体中文',
+      }));
+
+      await waitFor(() => {
+        expect(i18n.language).toBe('zh-CN');
+        expect(localStorage.getItem(storageKey)).toBe('zh-CN');
+      });
+    } finally {
+      await act(async () => {
+        await i18n.changeLanguage(previousLanguage);
+      });
+      if (previousPreference === null) {
+        localStorage.removeItem(storageKey);
+      } else {
+        localStorage.setItem(storageKey, previousPreference);
+      }
+    }
   });
 
   it('hides the resume card when switching to a country without saved data', async () => {

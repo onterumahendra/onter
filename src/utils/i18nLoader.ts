@@ -88,7 +88,9 @@ export async function loadCountryTranslations(
   i18n.addResourceBundle(language, 'translation', globalLanguage ?? english, true, true);
   i18n.removeResourceBundle(language, 'country');
   i18n.addResourceBundle(language, 'country', merged, true, true);
-  if (i18n.language !== language) await i18n.changeLanguage(language);
+  if (i18n.language !== language || i18n.resolvedLanguage !== language) {
+    await i18n.changeLanguage(language);
+  }
 
   return merged;
 }

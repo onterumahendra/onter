@@ -1,26 +1,36 @@
 import { useState } from 'react';
-import { Select, Text } from '@mantine/core';
+import { Button, Menu, Select, Text } from '@mantine/core';
+import { IconCheck, IconWorld } from '@tabler/icons-react';
 import { useTranslation } from 'react-i18next';
 import { useAppStore } from '../store/appStore';
+import { LANGUAGES } from '../constants/languages';
 import i18n, { availableLocales, savePreferredLocale } from '../i18n';
 import { loadCountryTranslations } from '../utils/i18nLoader';
 
-const languageNames = new Intl.DisplayNames(['en'], { type: 'language' });
-
-export function LanguageSwitcher() {
+export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
   const { t } = useTranslation();
   const selectedCountry = useAppStore((state) => state.selectedCountry);
   const [error, setError] = useState<string | null>(null);
+  const [isChangingLanguage, setIsChangingLanguage] = useState(false);
 
-  if (availableLocales.length < 2) return null;
+  if (!compact && availableLocales.length < 2) return null;
 
-  const language = i18n.resolvedLanguage || i18n.language;
+  const language = i18n.language || i18n.resolvedLanguage || 'en';
   const value = availableLocales.includes(language)
     ? language
     : availableLocales.find((locale) => locale === language.split('-')[0]) || availableLocales[0];
+  const languageOptions = LANGUAGES
+    .filter(({ code }) => availableLocales.includes(code))
+    .map(({ code, name, nativeName, shortName }) => ({
+      value: code,
+      label: name === nativeName ? name : `${name} — ${nativeName}`,
+      shortName,
+    }));
+  const selectedLanguage = languageOptions.find(({ value: code }) => code === value);
 
   const handleChange = async (nextLanguage: string) => {
     setError(null);
+    setIsChangingLanguage(true);
     try {
       await loadCountryTranslations(selectedCountry, nextLanguage);
       savePreferredLocale(nextLanguage);
@@ -28,25 +38,58 @@ export function LanguageSwitcher() {
       const message = cause instanceof Error ? cause.message : t('app.languageChangeFailed');
       console.error('Failed to change application language:', cause);
       setError(message);
+    } finally {
+      setIsChangingLanguage(false);
     }
   };
 
   return (
-    <div className="language-switcher">
-      <Select
-        label={t('app.language')}
-        data={availableLocales.map((locale) => ({
-          value: locale,
-          label: languageNames.of(locale) || locale,
-        }))}
-        value={value}
-        onChange={(nextLanguage) => {
-          if (nextLanguage) void handleChange(nextLanguage);
-        }}
-        allowDeselect={false}
-        size="sm"
-        aria-label={t('app.language')}
-      />
+    <div className={`language-switcher${compact ? ' language-switcher-compact' : ''}`}>
+      {compact ? (
+        <Menu position="bottom-end" offset={6} withinPortal>
+          <Menu.Target>
+            <Button
+              aria-label={`${t('app.language')}: ${selectedLanguage?.label ?? value}`}
+              variant="subtle"
+              size="xs"
+              radius="md"
+              leftSection={<IconWorld size={16} aria-hidden="true" />}
+              loading={isChangingLanguage}
+            >
+              {selectedLanguage?.shortName ?? value}
+            </Button>
+          </Menu.Target>
+          <Menu.Dropdown>
+            <Menu.Label>{t('app.language')}</Menu.Label>
+            {languageOptions.map(({ value: code, label }) => (
+              <Menu.Item
+                key={code}
+                leftSection={code === value ? <IconCheck size={14} /> : null}
+                disabled={isChangingLanguage}
+                onClick={() => {
+                  if (code !== value) void handleChange(code);
+                }}
+              >
+                {label}
+              </Menu.Item>
+            ))}
+          </Menu.Dropdown>
+        </Menu>
+      ) : (
+        <Select
+          label={t('app.language')}
+          data={languageOptions}
+          value={value}
+          onChange={(nextLanguage) => {
+            if (nextLanguage) void handleChange(nextLanguage);
+          }}
+          allowDeselect={false}
+          disabled={isChangingLanguage}
+          size="sm"
+          radius="md"
+          aria-label={t('app.language')}
+        />
+      )}
       {error && <Text role="alert" size="xs" c="red.7">{error}</Text>}
     </div>
   );

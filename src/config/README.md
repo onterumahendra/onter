@@ -21,6 +21,3 @@ When adding a country:
    provides them.
 4. Add the country to `src/constants/countries.ts`.
 5. Test the config loader, form rendering, validation, and export generation.
-
-The one-time migration utility for the original public configs is
-`scripts/migrate-configs.js`.

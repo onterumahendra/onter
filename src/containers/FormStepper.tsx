@@ -32,7 +32,6 @@ import { ComplexFieldsContainer } from './FormFields/ComplexFieldsContainer';
 import { downloadFormAsZip } from '../utils/zipService';
 import { publicAsset } from '../utils/paths';
 import { brand } from '../branding';
-import { LanguageSwitcher } from '../components/LanguageSwitcher';
 import i18n from '../i18n';
 
 /**
@@ -458,7 +457,6 @@ export function FormStepper() {
 
       <AppShell.Navbar p="md" bg="slate.0">
         <AppShell.Section>
-          <LanguageSwitcher />
           <Text size="xs" fw={600} c="slate.5" mb="xs" tt="uppercase">
             {t('formStepper.sections')}
           </Text>
