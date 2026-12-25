@@ -7,12 +7,10 @@ import {
   Text,
   Stack,
   Button,
-  Select,
   Card,
   Group,
   FileButton,
   Alert,
-  List,
   Modal,
   SimpleGrid,
   Box,
@@ -22,23 +20,17 @@ import {
   IconFileUpload,
   IconEdit,
   IconShieldLock,
-  IconInfoCircle,
   IconAlertTriangle,
   IconClockHour4,
 } from '@tabler/icons-react';
 import { useTranslation } from 'react-i18next';
-import { getAvailableCountries } from '../constants';
 import { useAppStore } from '../store/appStore';
 import { useExcelOperations } from '../hooks/useExcelOperations';
 import { publicAsset } from '../utils/paths';
 import { brand } from '../branding';
 import { LanguageSwitcher } from '../components/LanguageSwitcher';
+import { CountryPicker } from '../components/CountryPicker';
 
-/**
- * Introduction component following SOLID principles
- * - Single Responsibility: Only handles introduction UI and user choices
- * - Dependency Inversion: Uses hooks for all external dependencies
- */
 export function Introduction() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
@@ -48,7 +40,6 @@ export function Introduction() {
   const [checkedCountry, setCheckedCountry] = useState<string | null>(null);
   const [showConfirmModal, setShowConfirmModal] = useState(false);
   const [pendingAction, setPendingAction] = useState<'manual' | 'import' | 'download' | null>(null);
-  const [showLogo, setShowLogo] = useState(false);
   const [now, setNow] = useState<number>(0);
 
   const {
@@ -65,7 +56,6 @@ export function Introduction() {
   
   const { isGenerating, isImporting, generateTemplate, importData } = useExcelOperations();
   
-  // Check for saved data on mount
   useEffect(() => {
     let isCurrent = true;
     const checkSavedData = async () => {
@@ -98,14 +88,6 @@ export function Introduction() {
     return () => window.clearInterval(intervalId);
   }, []);
 
-  // Lazy load logo with delay to improve FCP/LCP
-  useEffect(() => {
-    const logoTimer = setTimeout(() => {
-      setShowLogo(true);
-    }, 100);
-    return () => clearTimeout(logoTimer);
-  }, []);
-  
   const formatTimeAgo = (timestamp: number | null) => {
     if (!timestamp) return '';
     const seconds = Math.floor((now - timestamp) / 1000);
@@ -134,7 +116,6 @@ export function Introduction() {
     setShowConfirmModal(false);
     setSavedDataCountry(null);
     
-    // Execute the pending action
     if (pendingAction === 'manual') {
       executeManualEntry();
     } else if (pendingAction === 'download') {
@@ -148,7 +129,7 @@ export function Introduction() {
   const handleCancelClear = () => {
     setShowConfirmModal(false);
     setPendingAction(null);
-    setFile(null); // Clear file selection if import was cancelled
+    setFile(null);
   };
   
   const executeDownloadTemplate = async () => {
@@ -168,11 +149,9 @@ export function Introduction() {
     
     try {
       setError('');
-      
       const data = await importData(file);
       setImportMode(true);
       
-      // Update form data with imported data
       Object.entries(data).forEach(([section, sectionData]) => {
         updateFormData(section, sectionData);
       });
@@ -187,11 +166,6 @@ export function Introduction() {
     setImportMode(false);
     navigate('/form');
   };
-  
-  const handleDownloadTemplate = async () => {
-    await executeDownloadTemplate();
-  };
-
   const handleImport = async () => {
     if (hasSavedData) {
       setPendingAction('import');
@@ -220,8 +194,8 @@ export function Introduction() {
   
   return (
     <>
-      <Container size="md" py="xl">
-        <Stack gap="xl">
+      <Container size="md" py={{ base: 'md', sm: 'xl' }}>
+        <Stack gap="md">
           <div className="introduction-brand">
             <div className="introduction-brand-header">
               <LanguageSwitcher compact />
@@ -230,11 +204,7 @@ export function Introduction() {
                 c="slate.8"
                 className="introduction-brand-title"
               >
-                <Group
-                  gap="sm"
-                  align="center"
-                  className={`introduction-brand-assets${showLogo ? ' is-visible' : ''}`}
-                >
+                <Group gap="sm" align="center">
                   <img
                     src={publicAsset(brand.logoAsset)}
                     alt={brand.name}
@@ -267,73 +237,55 @@ export function Introduction() {
               )}
             </Stack>
           </div>
-          
-          <Alert 
-            icon={<IconShieldLock size={20} />} 
-            color="blue" 
-            variant="light"
-            title={t('introduction.privacy.title')}
-          >
-            <List size="sm" spacing="xs">
-              <List.Item>{t('introduction.privacy.features.localStorage')}</List.Item>
-              <List.Item>{t('introduction.privacy.features.noServer')}</List.Item>
-              <List.Item>{t('introduction.privacy.features.autoDelete')}</List.Item>
-              <List.Item>{t('introduction.privacy.features.noCloud')}</List.Item>
-              <List.Item>{t('introduction.privacy.features.offline')}</List.Item>
-            </List>
-          </Alert>
-          
-          <Select
-            label={t('introduction.country.label')}
-            description={t('introduction.country.description')}
-            data={getAvailableCountries().map(country => ({
-              value: country.code,
-              label: country.name
-            }))}
-            value={selectedCountry}
-            onChange={(value) => value && setCountry(value)}
-            required
-            size="md"
+          <CountryPicker
+            selectedCountry={selectedCountry}
+            onSelectCountry={setCountry}
           />
-          
-          {hasSavedData && (
-            <Card withBorder padding="lg" bg="blue.0">
-              <Group justify="space-between" align="flex-start" mb="sm">
-                <div>
-                  <Group gap="xs" mb={4}>
-                    <IconClockHour4 size={20} color="var(--mantine-color-blue-6)" />
-                    <Title order={4} c="blue.8">
-                      {t('introduction.start.resumeSession')}
-                    </Title>
-                  </Group>
-                  <Text size="sm" c="blue.7">
-                    {t('introduction.start.resumeDescription')}
-                  </Text>
-                  {lastSaveTime && (
-                    <Text size="xs" c="blue.6" mt={4}>
-                      {t('introduction.start.lastSaved', { time: formatTimeAgo(lastSaveTime) })}
-                    </Text>
-                  )}
-                </div>
-              </Group>
-              <Button
-                fullWidth
-                size="lg"
-                onClick={handleResumeSession}
-                color="blue"
-                variant="filled"
-              >
-                {t('introduction.start.resumeSession')}
-              </Button>
-            </Card>
-          )}
-          
-          <Card withBorder padding="lg" bg="slate.0">
-            <Title order={4} mb="md" c="slate.8">
+          <Card
+            component="section"
+            aria-labelledby="introduction-start-heading"
+            withBorder
+            padding="md"
+            bg="slate.0"
+          >
+            <Title id="introduction-start-heading" order={3} mb="md" c="slate.8">
               {t('introduction.start.title')}
             </Title>
             
             <Stack gap="md">
+              {hasSavedData && (
+                <Box
+                  p="sm"
+                  bg="blue.0"
+                  style={{ borderRadius: 'var(--mantine-radius-md)' }}
+                >
+                  <Group gap="xs" align="flex-start" mb="sm">
+                    <IconClockHour4 size={20} color="var(--mantine-color-blue-6)" />
+                    <div>
+                      <Text fw={600} c="blue.8">
+                        {t('introduction.start.resumeSession')}
+                      </Text>
+                      <Text size="sm" c="blue.7">
+                        {t('introduction.start.resumeDescription')}
+                      </Text>
+                      {lastSaveTime && (
+                        <Text size="xs" c="blue.6" mt={4}>
+                          {t('introduction.start.lastSaved', { time: formatTimeAgo(lastSaveTime) })}
+                        </Text>
+                      )}
+                    </div>
+                  </Group>
+                  <Button
+                    fullWidth
+                    onClick={handleResumeSession}
+                    color="blue"
+                    variant="light"
+                  >
+                    {t('introduction.start.resumeSession')}
+                  </Button>
+                </Box>
+              )}
+
               <Button
                 fullWidth
                 size="lg"
@@ -349,9 +301,10 @@ export function Introduction() {
               
               <SimpleGrid cols={{ base: 1, sm: 2 }} spacing="md">
                 <Button
+                  fullWidth
                   variant="light"
                   leftSection={<IconFileDownload size={18} />}
-                  onClick={handleDownloadTemplate}
+                  onClick={executeDownloadTemplate}
                   disabled={isGenerating || isImporting}
                   loading={isGenerating}
                 >
@@ -366,6 +319,7 @@ export function Introduction() {
                   {(props) => (
                     <Button
                       {...props}
+                      fullWidth
                       variant="outline"
                       leftSection={<IconFileUpload size={18} />}
                     >
@@ -416,12 +370,12 @@ export function Introduction() {
               {error}
             </Alert>
           )}
-          
-          <Alert icon={<IconInfoCircle size={18} />} color="gray" variant="light">
-            <Text size="sm">
-              <strong>{t('introduction.howItWorks.title')}</strong> {t('introduction.howItWorks.description')}
+          <Group gap="xs" align="flex-start" c="slate.6">
+            <IconShieldLock size={18} aria-hidden="true" />
+            <Text size="xs">
+              {t('introduction.howItWorks.description')}
             </Text>
-          </Alert>
+          </Group>
         </Stack>
       </Container>
       

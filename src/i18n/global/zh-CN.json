@@ -27,7 +27,9 @@
     },
     "country": {
       "label": "选择国家或地区",
-      "description": "选择国家或地区以加载相应的表单字段"
+      "description": "选择国家或地区以加载相应的表单字段",
+      "search": "搜索国家或地区",
+      "noResults": "未找到国家或地区"
     },
     "start": {
       "title": "选择开始方式",

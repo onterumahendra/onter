@@ -1152,7 +1152,9 @@
     },
     "country": {
       "label": "Select Your Country",
-      "description": "Choose your country to load appropriate form fields"
+      "description": "Choose your country to load appropriate form fields",
+      "search": "Search countries",
+      "noResults": "No countries found"
     },
     "start": {
       "title": "Choose How to Start",

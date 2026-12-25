@@ -16,6 +16,7 @@ const mockUpdateFormData = vi.fn();
 const mockGenerateTemplate = vi.fn();
 const mockImportData = vi.fn();
 let mockSelectedCountry = 'US';
+const mocks = vi.hoisted(() => ({ isMobile: false }));
 const mockSetCountry = vi.fn((country: string) => {
   mockSelectedCountry = country;
 });
@@ -41,7 +42,7 @@ vi.mock('@mantine/hooks', async () => {
   const actual = await vi.importActual<typeof import('@mantine/hooks')>('@mantine/hooks');
   return {
     ...actual,
-    useMediaQuery: () => false,
+    useMediaQuery: () => mocks.isMobile,
   };
 });
 
@@ -86,6 +87,7 @@ describe('Introduction', () => {
   beforeEach(() => {
     vi.clearAllMocks();
     mockSelectedCountry = 'US';
+    mocks.isMobile = false;
     mockGenerateTemplate.mockResolvedValue(undefined);
     mockImportData.mockResolvedValue({ personalInfo: { name: 'Jane' } });
     mockClearData.mockResolvedValue(undefined);
@@ -105,6 +107,97 @@ describe('Introduction', () => {
     expect(screen.getByRole('button', { name: 'app.language: English' })).toBeInTheDocument();
     await waitFor(() => expect(mockLoadFromIndexedDB).toHaveBeenCalledWith('US'));
     expect(screen.queryByRole('button', { name: 'introduction.start.resumeSession' })).not.toBeInTheDocument();
+  });
+
+  it('groups country selection and start actions before the privacy note', () => {
+    render(
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>,
+    );
+
+    const countryPicker = screen.getByRole('button', {
+      name: 'introduction.country.label: United States',
+    });
+    const startSection = screen.getByRole('region', { name: 'introduction.start.title' });
+    const privacyNote = screen.getByText('introduction.howItWorks.description');
+
+    expect(countryPicker).toBeInTheDocument();
+    expect(startSection).not.toContainElement(countryPicker);
+    expect(countryPicker.compareDocumentPosition(startSection) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(startSection.compareDocumentPosition(privacyNote) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(screen.queryByRole('region', { name: 'introduction.country.label' })).not.toBeInTheDocument();
+  });
+
+  it('searches country names and selects a result from the picker', async () => {
+    render(
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>,
+    );
+
+    fireEvent.click(screen.getByRole('button', {
+      name: 'introduction.country.label: United States',
+    }));
+    const search = await screen.findByRole('textbox', { name: 'introduction.country.search' });
+    fireEvent.change(search, { target: { value: 'india' } });
+
+    expect(screen.getByRole('button', { name: 'India' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'United States' })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'India' }));
+
+    expect(mockSetCountry).toHaveBeenCalledWith('IN');
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+  });
+
+  it('uses a right chevron on desktop and a down chevron on mobile', async () => {
+    const introduction = (
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>
+    );
+    const { unmount } = render(introduction);
+    const countryPicker = screen.getByRole('button', {
+      name: 'introduction.country.label: United States',
+    });
+
+    expect(countryPicker.querySelector('svg')).toHaveClass('tabler-icon-chevron-right');
+    await waitFor(() => expect(mockLoadFromIndexedDB).toHaveBeenCalledWith('US'));
+    unmount();
+
+    mocks.isMobile = true;
+    render(introduction);
+
+    expect(screen.getByRole('button', {
+      name: 'introduction.country.label: United States',
+    }).querySelector('svg')).toHaveClass('tabler-icon-chevron-down');
+    await waitFor(() => expect(mockLoadFromIndexedDB).toHaveBeenCalledWith('US'));
+  });
+
+  it('shows an empty state when the country search has no matches', async () => {
+    render(
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>,
+    );
+
+    fireEvent.click(screen.getByRole('button', {
+      name: 'introduction.country.label: United States',
+    }));
+    fireEvent.change(
+      await screen.findByRole('textbox', { name: 'introduction.country.search' }),
+      { target: { value: 'not a country' } },
+    );
+
+    expect(await screen.findByRole('status')).toHaveTextContent('introduction.country.noResults');
   });
 
   it('offers the shared Simplified Chinese language option', async () => {
