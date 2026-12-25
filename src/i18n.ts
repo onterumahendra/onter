@@ -10,14 +10,14 @@ const availableLocaleCodes = Object.keys(globalTranslationModules)
   .map((path) => path.match(localeFilenamePattern)?.[1])
   .filter((locale): locale is string => Boolean(locale))
   .sort();
-const registeredLocaleCodes: string[] = LANGUAGES.map(({ code }) => code).sort();
+const languageCatalogCodes: string[] = LANGUAGES.map(({ code }) => code);
 
-if (availableLocaleCodes.join(',') !== registeredLocaleCodes.join(',')) {
+if (availableLocaleCodes.some((locale) => !languageCatalogCodes.includes(locale))) {
   throw new Error(
-    `Global translation files (${availableLocaleCodes.join(', ')}) do not match the language catalog (${registeredLocaleCodes.join(', ')})`,
+    `Global translation files (${availableLocaleCodes.join(', ')}) contain a locale missing from the language catalog`,
   );
 }
-if (!registeredLocaleCodes.includes('en')) {
+if (!availableLocaleCodes.includes('en')) {
   throw new Error('Missing required English global translations');
 }
 
@@ -34,7 +34,7 @@ function readPreferredLocale(): string {
 }
 
 export const initialLocale = readPreferredLocale();
-export const availableLocales = registeredLocaleCodes;
+export const availableLocales = availableLocaleCodes;
 
 export function savePreferredLocale(locale: string): void {
   if (!availableLocales.includes(locale)) {
