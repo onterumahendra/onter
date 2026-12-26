@@ -21,7 +21,7 @@ export const PDF_CONFIG = {
   LOGO_PATH: publicAsset(brand.logoAsset),
   PAGE_MARGIN: 10,
   LOGO_HEIGHT: 7, // ~20px in PDF units (mm)
-  THEME_COLOR: hexToRgb(brand.primaryPalette[5]),
+  THEME_COLOR: hexToRgb(brand.themePalettes.blue[5]),
   HEADER_TEXT_COLOR: [255, 255, 255] as [number, number, number],
   FONT_SIZE: 9,
   CELL_PADDING: 3,

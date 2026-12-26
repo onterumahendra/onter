@@ -52,6 +52,21 @@
   min-width: 0;
 }
 
+.theme-switcher-trigger {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.theme-switcher-swatch {
+  display: block;
+  width: 12px;
+  height: 12px;
+  flex: none;
+  border: 1px solid rgb(0 0 0 / 12%);
+  border-radius: 50%;
+}
+
 .country-picker-flag {
   display: block;
   width: 24px;
@@ -68,11 +83,11 @@
   overscroll-behavior: contain;
 }
 
-.introduction-brand-header > .language-switcher-compact {
+.introduction-header-controls {
   position: absolute;
   z-index: 1;
   top: 0;
-  right: 0;
+  inset-inline-end: 0;
 }
 
 .form-shell-header {

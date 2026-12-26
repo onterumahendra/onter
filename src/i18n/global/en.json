@@ -1129,7 +1129,13 @@
     "tagline": "Organize today. Protect your family tomorrow.",
     "viewSource": "Trust & verify: Source code on GitHub",
     "language": "Language",
-    "languageChangeFailed": "Could not change the application language."
+    "languageChangeFailed": "Could not change the application language.",
+    "theme": "Color theme",
+    "themeOptions": {
+      "blue": "Blue",
+      "red": "Red",
+      "green": "Green"
+    }
   },
   "errorBoundary": {
     "title": "Oops! Something went wrong",

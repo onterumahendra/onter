@@ -1129,7 +1129,13 @@
     "tagline": "نظّم اليوم. واحمِ عائلتك غداً.",
     "viewSource": "ثق وتحقّق: الشفرة المصدرية على GitHub",
     "language": "اللغة",
-    "languageChangeFailed": "تعذّر تغيير لغة التطبيق."
+    "languageChangeFailed": "تعذّر تغيير لغة التطبيق.",
+    "theme": "المظهر اللوني",
+    "themeOptions": {
+      "blue": "أزرق",
+      "red": "أحمر",
+      "green": "أخضر"
+    }
   },
   "errorBoundary": {
     "title": "عذراً! حدث خطأ ما",

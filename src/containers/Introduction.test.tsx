@@ -1,12 +1,20 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 import { beforeEach, describe, expect, it, vi } from 'vite-plus/test';
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, fireEvent, render as testingLibraryRender, screen, waitFor, type RenderOptions } from '@testing-library/react';
+import type { ReactNode } from 'react';
 import { MantineProvider } from '@mantine/core';
 import { MemoryRouter } from 'react-router-dom';
 import { theme } from '../theme';
 import { brand } from '../branding';
 import i18n from '../i18n';
+import { AppThemeProvider } from '../components/AppThemeProvider';
+
+const render = (ui: ReactNode, options?: Omit<RenderOptions, 'wrapper'>) =>
+  testingLibraryRender(ui, {
+    ...options,
+    wrapper: ({ children }) => <AppThemeProvider>{children}</AppThemeProvider>,
+  });
 
 const mockNavigate = vi.fn();
 const mockLoadFromIndexedDB = vi.fn();

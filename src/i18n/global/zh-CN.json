@@ -4,7 +4,13 @@
     "tagline": "今天做好整理，明天守护家人。",
     "viewSource": "信任并验证：GitHub 上的源代码",
     "language": "语言",
-    "languageChangeFailed": "无法更改应用语言。"
+    "languageChangeFailed": "无法更改应用语言。",
+    "theme": "配色主题",
+    "themeOptions": {
+      "blue": "蓝色",
+      "red": "红色",
+      "green": "绿色"
+    }
   },
   "errorBoundary": {
     "title": "出错了",

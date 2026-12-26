@@ -1,5 +1,9 @@
 import type { MantineColorsTuple } from '@mantine/core';
 
+export const THEME_VARIANTS = ['blue', 'red', 'green'] as const;
+
+export type ThemeVariant = (typeof THEME_VARIANTS)[number];
+
 export interface BrandConfig {
   id: string;
   name: string;
@@ -15,7 +19,7 @@ export interface BrandConfig {
   filePrefix: string;
   accessGuideFilePrefix: string;
   recoveryRoadmapFilePrefix: string;
-  primaryPalette: MantineColorsTuple;
+  themePalettes: Record<ThemeVariant, MantineColorsTuple>;
   accentPalette: MantineColorsTuple;
   rtlPdfFont?: {
     family: string;

@@ -13,7 +13,7 @@ export const GUIDE_CONFIG = {
     LOGO_PATH: publicAsset(brand.logoAsset),
     PAGE_MARGIN: 15,
     LOGO_HEIGHT: 15,
-    THEME_COLOR: hexToRgb(brand.primaryPalette[5]),
+    THEME_COLOR: hexToRgb(brand.themePalettes.blue[5]),
     FONT_FAMILY: brand.rtlPdfFont?.family ?? 'helvetica',
     ACCENT_COLOR: [239, 68, 68] as [number, number, number], // Red for urgent items
     SUCCESS_COLOR: [34, 197, 94] as [number, number, number], // Green for success

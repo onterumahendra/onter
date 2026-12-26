@@ -1,14 +1,13 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { HashRouter } from 'react-router-dom'
-import { MantineProvider } from '@mantine/core'
 import '@mantine/core/styles.css'
 import '@mantine/dates/styles.css'
 import './styles/fonts.css'
 import './styles/components.css'
 import App from './App.tsx'
 import { ErrorBoundary } from './components/ErrorBoundary'
-import { theme } from './theme'
+import { AppThemeProvider } from './components/AppThemeProvider'
 import { initialLocale, i18nReady } from './i18n'
 import { DEFAULT_COUNTRY } from './constants'
 import { loadCountryTranslations } from './utils/i18nLoader'
@@ -28,11 +27,11 @@ if (isIOS) {
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ErrorBoundary>
-      <MantineProvider theme={theme}>
+      <AppThemeProvider>
         <HashRouter>
           <App />
         </HashRouter>
-      </MantineProvider>
+      </AppThemeProvider>
     </ErrorBoundary>
   </StrictMode>,
 )

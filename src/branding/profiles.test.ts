@@ -6,7 +6,9 @@ describe('brand profiles', () => {
     const profile = resolveBrandProfile();
 
     expect(profile.id).toBe('onter');
-    expect(profile.primaryPalette[5]).toBe('#2563EB');
+    expect(profile.themePalettes.blue[5]).toBe('#2563EB');
+    expect(profile.themePalettes.red[5]).toBe('#DC2626');
+    expect(profile.themePalettes.green[5]).toBe('#15803D');
     expect(profile.accentPalette[5]).toBe('#14B8A6');
   });
 

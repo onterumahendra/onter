@@ -29,6 +29,7 @@ import { useExcelOperations } from '../hooks/useExcelOperations';
 import { publicAsset } from '../utils/paths';
 import { brand } from '../branding';
 import { LanguageSwitcher } from '../components/LanguageSwitcher';
+import { ThemeSwitcher } from '../components/ThemeSwitcher';
 import { CountryPicker } from '../components/CountryPicker';
 
 export function Introduction() {
@@ -198,7 +199,10 @@ export function Introduction() {
         <Stack gap="md">
           <div className="introduction-brand">
             <div className="introduction-brand-header">
-              <LanguageSwitcher compact />
+              <Group gap={4} className="introduction-header-controls" wrap="nowrap">
+                <LanguageSwitcher compact />
+                <ThemeSwitcher />
+              </Group>
               <Title
                 order={1}
                 c="slate.8"

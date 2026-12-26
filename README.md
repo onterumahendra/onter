@@ -185,9 +185,10 @@ Each deployment selects one registered brand profile. To add a partner:
    - `fontFamily` to the desired CSS font stack.
    - `filePrefix`, `accessGuideFilePrefix`, and `recoveryRoadmapFilePrefix` to
      the prefixes used for downloaded exports.
-   - `primaryPalette` and `accentPalette` as ten six-digit hex colors each,
-     ordered from lightest (index 0) to darkest (index 9). Index 5 is the main
-     theme color; indices 6 and 7 are used for hover/active states.
+   - `themePalettes.blue`, `themePalettes.red`, `themePalettes.green`, and
+     `accentPalette` as ten six-digit hex colors each, ordered from lightest
+     (index 0) to darkest (index 9). Index 5 is the main theme color; indices 6
+     and 7 are used for hover/active states.
    - `rtlPdfFont` only if RTL PDF exports are needed; provide a font family and
      regular/bold TTF asset filenames in `public/`.
 3. Run or build with that profile ID:
@@ -201,6 +202,31 @@ Each deployment selects one registered brand profile. To add a partner:
    also set `VITE_BRAND_ID=partner-name` in the environment or a Vite env file.
    The default profile is `onter`; an unknown ID fails rather than silently
    falling back to it.
+
+### Add a selectable color theme
+
+The selectable colors are brand palettes, while the app applies the selected
+palette as its primary color. To add another option:
+
+1. Add its key to `THEME_VARIANTS` in `src/branding/types.ts`. The
+   `ThemeVariant` type and each brand profile's required palette keys are
+   derived from this list.
+2. Add a ten-color tuple for the new key under `themePalettes` in every brand
+   profile in `src/branding/profiles.ts`. Use six-digit hex values ordered from
+   lightest to darkest; index 5 is used as the main shade and should meet WCAG
+   AA contrast against white text (4.5:1 for normal text).
+3. Add `app.themeOptions.<key>` to the global translation files:
+   `src/i18n/global/en.json`, `src/i18n/global/zh-CN.json`, and
+   `src/i18n/global/ar.json`. These names are used for screen-reader labels;
+   the switcher displays color swatches rather than visible color names.
+4. Extend `src/theme.test.ts`, `src/branding/profiles.test.ts`, and
+   `src/components/ThemeSwitcher.test.tsx` to cover the new palette and
+   persisted selection.
+5. Run the focused theme tests and `npm run build`.
+
+The theme provider and switcher derive their options from `THEME_VARIANTS`.
+`src/theme.ts` spreads the configured palettes into Mantine and applies the
+selected one as the primary palette, so it needs no per-color branch.
 
 Languages are user-selectable only when a global translation file exists in
 `src/i18n/global/`. Country-specific translations can override global strings.
