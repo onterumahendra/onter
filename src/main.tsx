@@ -18,6 +18,13 @@ if (initialLocale !== 'en') {
   await loadCountryTranslations(DEFAULT_COUNTRY, initialLocale)
 }
 
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent)
+  || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+
+if (isIOS) {
+  document.documentElement.classList.add('ios')
+}
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ErrorBoundary>

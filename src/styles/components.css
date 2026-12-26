@@ -198,6 +198,12 @@
   background-color: var(--mantine-color-red-0);
 }
 
+html.ios input,
+html.ios textarea,
+html.ios select {
+  font-size: 16px !important;
+}
+
 .form-field-error-message {
   color: var(--mantine-color-red-7);
 }
