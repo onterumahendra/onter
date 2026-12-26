@@ -370,9 +370,9 @@ export function Introduction() {
               {error}
             </Alert>
           )}
-          <Group gap="xs" align="flex-start" c="slate.6">
-            <IconShieldLock size={18} aria-hidden="true" />
-            <Text size="xs">
+          <Group gap="xs" align="flex-start" wrap="nowrap" c="slate.6">
+            <IconShieldLock size={22} aria-hidden="true" style={{ flexShrink: 0 }} />
+            <Text size="xs" style={{ flex: 1, minWidth: 0 }}>
               {t('introduction.howItWorks.description')}
             </Text>
           </Group>
