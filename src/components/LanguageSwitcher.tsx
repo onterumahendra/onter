@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Button, Menu, Select, Text } from '@mantine/core';
-import { IconCheck, IconWorld } from '@tabler/icons-react';
+import { IconCheck, IconWorld, IconChevronDown } from '@tabler/icons-react';
 import { useTranslation } from 'react-i18next';
 import { useAppStore } from '../store/appStore';
 import { getCountryLanguages } from '../constants/languages';
@@ -78,6 +78,7 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
               loading={isChangingLanguage}
             >
               {selectedLanguage?.shortName ?? value}
+              <IconChevronDown size={14} aria-hidden="true" />
             </Button>
           </Menu.Target>
           <Menu.Dropdown>
