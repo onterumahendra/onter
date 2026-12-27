@@ -223,7 +223,7 @@ describe('Introduction', () => {
     })).toBeInTheDocument();
   });
 
-  it('offers shared Hindi everywhere and India-specific Arabic only for India', async () => {
+  it('offers languages specific to the selected country', async () => {
     render(
       <MantineProvider theme={theme}>
         <MemoryRouter>
@@ -233,8 +233,8 @@ describe('Introduction', () => {
     );
 
     fireEvent.click(screen.getByRole('button', { name: 'app.language: English' }));
-    expect(await screen.findByRole('menuitem', { name: 'Hindi — हिन्दी' })).toBeInTheDocument();
-    expect(screen.queryByRole('menuitem', { name: 'Arabic — العربية' })).not.toBeInTheDocument();
+    expect(await screen.findByRole('menuitem', { name: 'Spanish — Español' })).toBeInTheDocument();
+    expect(screen.queryByRole('menuitem', { name: 'Hindi — हिन्दी' })).not.toBeInTheDocument();
 
     mockSelectedCountry = 'IN';
     render(
@@ -246,7 +246,8 @@ describe('Introduction', () => {
     );
 
     fireEvent.click(screen.getAllByRole('button', { name: 'app.language: English' })[1]);
-    expect(await screen.findByRole('menuitem', { name: 'Arabic — العربية' })).toBeInTheDocument();
+    expect(await screen.findByRole('menuitem', { name: 'Bengali — বাংলা' })).toBeInTheDocument();
+    expect(screen.queryByRole('menuitem', { name: 'Spanish — Español' })).not.toBeInTheDocument();
   });
 
   it('changes and persists the selected language', async () => {

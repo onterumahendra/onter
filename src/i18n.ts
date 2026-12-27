@@ -26,7 +26,7 @@ const localeStorageKey = `brand.${brand.id}.locale`;
 function readPreferredLocale(): string {
   try {
     const savedLocale = localStorage.getItem(localeStorageKey);
-    return savedLocale && availableLocaleCodes.includes(savedLocale) ? savedLocale : 'en';
+    return savedLocale && languageCatalogCodes.includes(savedLocale) ? savedLocale : 'en';
   } catch (error) {
     console.warn('Unable to read the saved language preference:', error);
     return 'en';
@@ -34,7 +34,7 @@ function readPreferredLocale(): string {
 }
 
 export const initialLocale = readPreferredLocale();
-export const availableLocales = availableLocaleCodes;
+export const availableLocales = languageCatalogCodes;
 
 export function savePreferredLocale(locale: string): void {
   if (!availableLocales.includes(locale)) {

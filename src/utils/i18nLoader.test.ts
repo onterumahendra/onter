@@ -18,6 +18,10 @@ const hindiCountryModules = import.meta.glob<Record<string, unknown>>('../i18n/*
   eager: true,
   import: 'default',
 });
+const countryLocaleModules = import.meta.glob<Record<string, unknown>>('../i18n/*_*.json', {
+  eager: true,
+  import: 'default',
+});
 
 function hasSameJsonShape(source: unknown, translated: unknown): boolean {
   if (Array.isArray(source)) {
@@ -107,11 +111,34 @@ function hasSameNumericTokens(source: unknown, translated: unknown): boolean {
 }
 
 describe('i18nLoader', () => {
-  it('offers English, Chinese, and Hindi everywhere, with country-specific additions', async () => {
-    expect(getCountryLanguages('US').map(({ code }) => code)).toEqual(['en', 'zh-CN', 'hi']);
-    expect(getCountryLanguages('IN').map(({ code }) => code)).toEqual(['en', 'ar', 'zh-CN', 'hi']);
+  it('offers English and languages commonly spoken in each country', async () => {
+    expect(getCountryLanguages('AU').map(({ code }) => code)).toEqual(['en', 'zh-CN', 'ar', 'hi']);
+    expect(getCountryLanguages('CA').map(({ code }) => code)).toEqual(['en', 'fr', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('GB').map(({ code }) => code)).toEqual(['en', 'pl', 'cy', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('HK').map(({ code }) => code)).toEqual(['en', 'zh-HK', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('IN').map(({ code }) => code)).toEqual(['en', 'hi', 'bn', 'zh-CN']);
+    expect(getCountryLanguages('IE').map(({ code }) => code)).toEqual(['en', 'ga', 'pl', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('JP').map(({ code }) => code)).toEqual(['en', 'ja', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('NZ').map(({ code }) => code)).toEqual(['en', 'mi', 'sm', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('SG').map(({ code }) => code)).toEqual(['en', 'zh-CN', 'ms', 'hi']);
+    expect(getCountryLanguages('KR').map(({ code }) => code)).toEqual(['en', 'ko', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('US').map(({ code }) => code)).toEqual(['en', 'es', 'zh-CN', 'hi']);
     await expect(loadCountryTranslations('US', 'ar'))
       .rejects.toThrow('No ar translations are available for country "US"');
+  });
+
+  it('includes an empty country resource for every selected locale without translations', () => {
+    const translatedLocales = new Set(['en', 'hi', 'zh-CN']);
+    const countryCodes = ['AU', 'CA', 'GB', 'HK', 'IN', 'IE', 'JP', 'NZ', 'SG', 'KR', 'US'];
+    for (const countryCode of countryCodes) {
+      for (const { code } of getCountryLanguages(countryCode)) {
+        const resource = countryLocaleModules[`../i18n/${countryCode}_${code}.json`];
+        expect(resource, `${countryCode}_${code}.json`).toBeDefined();
+        if (!translatedLocales.has(code)) {
+          expect(resource, `${countryCode}_${code}.json placeholder`).toEqual({});
+        }
+      }
+    }
   });
 
   it('deep-merges translations in fallback precedence order', () => {
@@ -156,18 +183,25 @@ describe('i18nLoader', () => {
   });
 
   it('loads Hindi global and country-specific translations', async () => {
-    const translations = await loadCountryTranslations('CA', 'hi');
+    const translations = await loadCountryTranslations('IN', 'hi');
 
     expect(translations).toMatchObject({
       app: { themeOptions: { blue: 'नीला' } },
-      countryName: 'कनाडा',
+      countryName: 'भारत',
       forms: {
         personalDetails: {
-          fields: {
-            sin: { label: 'सामाजिक बीमा संख्या (SIN)' },
-          },
+          description: 'कृपया अपनी व्यक्तिगत पहचान का विवरण दें',
         },
       },
+    });
+  });
+
+  it('uses English resources for a supported locale with an empty translation placeholder', async () => {
+    const translations = await loadCountryTranslations('CA', 'fr');
+
+    expect(translations).toMatchObject({
+      countryName: 'Canada',
+      forms: { personalDetails: { title: 'Personal Details' } },
     });
   });
 

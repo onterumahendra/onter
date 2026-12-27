@@ -10,10 +10,11 @@ import { ErrorBoundary } from './components/ErrorBoundary'
 import { AppThemeProvider } from './components/AppThemeProvider'
 import { initialLocale, i18nReady } from './i18n'
 import { DEFAULT_COUNTRY } from './constants'
+import { getCountryLanguages } from './constants/languages'
 import { loadCountryTranslations } from './utils/i18nLoader'
 
 await i18nReady
-if (initialLocale !== 'en') {
+if (initialLocale !== 'en' && getCountryLanguages(DEFAULT_COUNTRY).some(({ code }) => code === initialLocale)) {
   await loadCountryTranslations(DEFAULT_COUNTRY, initialLocale)
 }
 
