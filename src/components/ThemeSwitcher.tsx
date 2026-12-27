@@ -28,6 +28,7 @@ export function ThemeSwitcher() {
           size="xs"
           radius="md"
           color="blue"
+          style={{ paddingRight: 0 }}
         >
           <span className="theme-switcher-trigger">
             <ThemeSwatch variant={variant} />

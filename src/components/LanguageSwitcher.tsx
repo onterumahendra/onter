@@ -74,6 +74,7 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
               variant="subtle"
               size="xs"
               radius="md"
+              style={{ paddingRight: 0 }}
               leftSection={<IconWorld size={16} aria-hidden="true" />}
               loading={isChangingLanguage}
             >
