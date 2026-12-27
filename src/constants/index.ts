@@ -50,7 +50,8 @@ export * from './featureFlags';
 export { DEFAULT_COUNTRY, AVAILABLE_COUNTRIES } from './countries';
 export type { Country } from './countries';
 
-export { LANGUAGES } from './languages';
+export { LANGUAGES, getCountryLanguages } from './languages';
+export type { CountryLanguage, LanguageCode } from './languages';
 
 // Export config loader
 export { loadCountryConfig } from '../utils/configLoader';

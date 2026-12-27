@@ -1,4 +1,5 @@
 import i18n, { availableLocales, i18nReady } from '../i18n';
+import { getCountryLanguages } from '../constants/languages';
 
 export type TranslationValue =
   | string
@@ -69,6 +70,9 @@ export async function loadCountryTranslations(
   }
   if (!availableLocales.includes(language)) {
     throw new Error(`No global translations are available for language "${language}"`);
+  }
+  if (!getCountryLanguages(countryCode).some(({ code }) => code === language)) {
+    throw new Error(`No ${language} translations are available for country "${countryCode}"`);
   }
 
   const english = await loadOptional(globalModules, '../i18n/global/en.json');

@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vite-plus/test';
 import i18n from '../i18n';
-import { deepMergeTranslations, loadCountryTranslations } from './i18nLoader';
+import { getCountryLanguages } from '../constants/languages';
+import {
+  deepMergeTranslations,
+  loadCountryTranslations,
+} from './i18nLoader';
 
 const englishCountryModules = import.meta.glob<Record<string, unknown>>('../i18n/*_en.json', {
   eager: true,
@@ -103,6 +107,13 @@ function hasSameNumericTokens(source: unknown, translated: unknown): boolean {
 }
 
 describe('i18nLoader', () => {
+  it('offers English, Chinese, and Hindi everywhere, with country-specific additions', async () => {
+    expect(getCountryLanguages('US').map(({ code }) => code)).toEqual(['en', 'zh-CN', 'hi']);
+    expect(getCountryLanguages('IN').map(({ code }) => code)).toEqual(['en', 'ar', 'zh-CN', 'hi']);
+    await expect(loadCountryTranslations('US', 'ar'))
+      .rejects.toThrow('No ar translations are available for country "US"');
+  });
+
   it('deep-merges translations in fallback precedence order', () => {
     expect(
       deepMergeTranslations(

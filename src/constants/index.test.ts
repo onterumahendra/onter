@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vite-plus/test';
 import { getAvailableCountries, getAvailableCountryCodes, getFormConfig, getFormSections, loadCountryConfig } from './index';
 import { AVAILABLE_COUNTRIES, DEFAULT_COUNTRY } from './countries';
+import { getCountryLanguages, LANGUAGES } from './languages';
 import { FEATURE_FLAGS } from './featureFlags';
 import type { CountryFormConfig, RawCountryFormConfig } from './types';
 import { loadCountryTranslations } from '../utils/i18nLoader';
@@ -35,6 +36,10 @@ describe('country constants and public configuration API', () => {
   it('returns country metadata, codes, and feature flags', () => {
     expect(getAvailableCountries()).toBe(AVAILABLE_COUNTRIES);
     expect(getAvailableCountryCodes()).toEqual(['AU', 'CA', 'GB', 'HK', 'IN', 'IE', 'JP', 'NZ', 'SG', 'KR', 'US']);
+    expect(Object.keys(LANGUAGES).sort()).toEqual(getAvailableCountryCodes().sort());
+    for (const countryCode of getAvailableCountryCodes()) {
+      expect(getCountryLanguages(countryCode)[0]?.code).toBe('en');
+    }
     expect(DEFAULT_COUNTRY).toBe('IN');
     expect(FEATURE_FLAGS.ENABLE_PASSPHRASE).toBe(false);
   });

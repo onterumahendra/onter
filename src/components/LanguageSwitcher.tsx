@@ -1,9 +1,9 @@
-import { useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Button, Menu, Select, Text } from '@mantine/core';
 import { IconCheck, IconWorld } from '@tabler/icons-react';
 import { useTranslation } from 'react-i18next';
 import { useAppStore } from '../store/appStore';
-import { LANGUAGES } from '../constants/languages';
+import { getCountryLanguages } from '../constants/languages';
 import i18n, { availableLocales, savePreferredLocale } from '../i18n';
 import { loadCountryTranslations } from '../utils/i18nLoader';
 
@@ -12,15 +12,17 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
   const selectedCountry = useAppStore((state) => state.selectedCountry);
   const [error, setError] = useState<string | null>(null);
   const [isChangingLanguage, setIsChangingLanguage] = useState(false);
-
-  if (!compact && availableLocales.length < 2) return null;
+  const countryLanguages = useMemo(
+    () => getCountryLanguages(selectedCountry)
+      .filter(({ code }) => availableLocales.includes(code)),
+    [selectedCountry],
+  );
 
   const language = i18n.language || i18n.resolvedLanguage || 'en';
-  const value = availableLocales.includes(language)
+  const value = countryLanguages.some(({ code }) => code === language)
     ? language
-    : availableLocales.find((locale) => locale === language.split('-')[0]) || availableLocales[0];
-  const languageOptions = LANGUAGES
-    .filter(({ code }) => availableLocales.includes(code))
+    : countryLanguages.find(({ code }) => code === language.split('-')[0])?.code || 'en';
+  const languageOptions = countryLanguages
     .map(({ code, name, nativeName, shortName }) => ({
       value: code,
       label: name === nativeName ? name : `${name} — ${nativeName}`,
@@ -42,6 +44,25 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
       setIsChangingLanguage(false);
     }
   };
+
+  useEffect(() => {
+    if (countryLanguages.some(({ code }) => code === language)) return;
+
+    let isCurrent = true;
+    void loadCountryTranslations(selectedCountry, 'en')
+      .then(() => savePreferredLocale('en'))
+      .catch((cause: unknown) => {
+        const message = cause instanceof Error ? cause.message : t('app.languageChangeFailed');
+        console.error('Failed to change application language:', cause);
+        if (isCurrent) setError(message);
+      });
+
+    return () => {
+      isCurrent = false;
+    };
+  }, [countryLanguages, language, selectedCountry, t]);
+
+  if (!compact && countryLanguages.length < 2) return null;
 
   return (
     <div className={`language-switcher${compact ? ' language-switcher-compact' : ''}`}>

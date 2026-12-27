@@ -223,6 +223,32 @@ describe('Introduction', () => {
     })).toBeInTheDocument();
   });
 
+  it('offers shared Hindi everywhere and India-specific Arabic only for India', async () => {
+    render(
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>,
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'app.language: English' }));
+    expect(await screen.findByRole('menuitem', { name: 'Hindi — हिन्दी' })).toBeInTheDocument();
+    expect(screen.queryByRole('menuitem', { name: 'Arabic — العربية' })).not.toBeInTheDocument();
+
+    mockSelectedCountry = 'IN';
+    render(
+      <MantineProvider theme={theme}>
+        <MemoryRouter>
+          <Introduction />
+        </MemoryRouter>
+      </MantineProvider>,
+    );
+
+    fireEvent.click(screen.getAllByRole('button', { name: 'app.language: English' })[1]);
+    expect(await screen.findByRole('menuitem', { name: 'Arabic — العربية' })).toBeInTheDocument();
+  });
+
   it('changes and persists the selected language', async () => {
     const previousLanguage = i18n.language;
     const storageKey = `brand.${brand.id}.locale`;

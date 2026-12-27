@@ -2,7 +2,7 @@ import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import en from './i18n/global/en.json';
 import { brand } from './branding';
-import { LANGUAGES } from './constants/languages';
+import { getLanguageCatalogCodes } from './constants/languages';
 
 const globalTranslationModules = import.meta.glob('./i18n/global/*.json');
 const localeFilenamePattern = /\/([a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?)\.json$/;
@@ -10,7 +10,7 @@ const availableLocaleCodes = Object.keys(globalTranslationModules)
   .map((path) => path.match(localeFilenamePattern)?.[1])
   .filter((locale): locale is string => Boolean(locale))
   .sort();
-const languageCatalogCodes: string[] = LANGUAGES.map(({ code }) => code);
+const languageCatalogCodes = getLanguageCatalogCodes();
 
 if (availableLocaleCodes.some((locale) => !languageCatalogCodes.includes(locale))) {
   throw new Error(
