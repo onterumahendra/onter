@@ -1,1 +1,796 @@
-{}
+{
+  "countryName": "Estados Unidos",
+  "forms": {
+    "personalDetails": {
+      "description": "Proporcione sus datos de identificación personal y de contacto",
+      "fields": {
+        "full_name": {
+          "placeholder": "Nombre legal completo"
+        },
+        "ssn": {
+          "label": "Número de Seguro Social (SSN)",
+          "placeholder": "XXX-XX-XXXX",
+          "errors": {
+            "required": "El SSN debe tener el formato: XXX-XX-XXXX",
+            "pattern": "El SSN debe tener el formato: XXX-XX-XXXX"
+          }
+        },
+        "passport_no": {
+          "label": "N.º de pasaporte",
+          "placeholder": "Número de pasaporte o N/A",
+          "errors": {
+            "pattern": "El número de pasaporte debe tener de 6 a 9 caracteres alfanuméricos"
+          }
+        },
+        "drivers_license_no": {
+          "label": "N.º de licencia de conducir / identificación estatal",
+          "placeholder": "Número de licencia o identificación estatal",
+          "errors": {
+            "pattern": "La licencia de conducir o identificación estatal debe tener de 5 a 20 caracteres alfanuméricos"
+          }
+        },
+        "phone": {
+          "placeholder": "(XXX) XXX-XXXX",
+          "errors": {
+            "required": "El número de teléfono debe tener el formato: (XXX) XXX-XXXX",
+            "pattern": "El número de teléfono debe tener el formato: (XXX) XXX-XXXX"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.com",
+          "errors": {
+            "pattern": "Ingrese una dirección de correo electrónico válida"
+          }
+        },
+        "residential_address": {
+          "label": "Domicilio de residencia",
+          "placeholder": "Dirección, ciudad, estado, código ZIP"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "Agregue contactos de emergencia para situaciones urgentes",
+      "columns": {
+        "contact_type": {
+          "label": "Tipo de contacto"
+        },
+        "name": {
+          "placeholder": "Nombre del contacto",
+          "errors": {
+            "required": "El nombre debe tener entre 2 y 100 caracteres",
+            "minLength": "El nombre debe tener entre 2 y 100 caracteres",
+            "maxLength": "El nombre debe tener entre 2 y 100 caracteres"
+          }
+        },
+        "phone": {
+          "label": "N.º de teléfono",
+          "placeholder": "(XXX) XXX-XXXX",
+          "errors": {
+            "required": "El número de teléfono debe tener el formato: (XXX) XXX-XXXX",
+            "pattern": "El número de teléfono debe tener el formato: (XXX) XXX-XXXX"
+          }
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "Pólizas de seguro médico, de vida, de automóvil y otras",
+      "columns": {
+        "insured_name": {
+          "label": "Nombre del titular de la póliza",
+          "placeholder": "Nombre de la persona asegurada",
+          "errors": {
+            "required": "El nombre del titular de la póliza es obligatorio"
+          }
+        },
+        "insurance_type": {
+          "label": "Tipo de seguro",
+          "errors": {
+            "required": "Seleccione el tipo de seguro"
+          }
+        },
+        "provider": {
+          "label": "Proveedor",
+          "placeholder": "Compañía de seguros",
+          "errors": {
+            "required": "El proveedor es obligatorio"
+          }
+        },
+        "policy_no": {
+          "label": "N.º de póliza",
+          "placeholder": "Número de póliza",
+          "errors": {
+            "required": "El número de póliza es obligatorio"
+          }
+        },
+        "member_id": {
+          "label": "ID de miembro"
+        },
+        "premium_amount": {
+          "label": "Monto de la prima",
+          "placeholder": "Prima mensual/anual",
+          "errors": {
+            "required": "Ingrese un monto válido",
+            "min": "Ingrese un monto válido"
+          }
+        },
+        "due_date": {
+          "label": "Fecha de vencimiento"
+        }
+      }
+    },
+    "bankDetails": {
+      "description": "La información de su cuenta bancaria",
+      "columns": {
+        "holder_name": {
+          "label": "Nombre del titular de la cuenta",
+          "placeholder": "Nombre en la cuenta",
+          "errors": {
+            "required": "El nombre del titular de la cuenta es obligatorio"
+          }
+        },
+        "account_no": {
+          "label": "N.º de cuenta",
+          "errors": {
+            "required": "El número de cuenta es obligatorio"
+          }
+        },
+        "routing_number": {
+          "label": "Número de ruta",
+          "placeholder": "Número de ruta de 9 dígitos",
+          "errors": {
+            "required": "El número de ruta debe tener 9 dígitos",
+            "pattern": "El número de ruta debe tener 9 dígitos"
+          }
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "Dónde guarda sus documentos legales y personales importantes",
+      "columns": {
+        "location": {
+          "placeholder": "Dónde se guarda",
+          "errors": {
+            "required": "La ubicación es obligatoria"
+          }
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "Cualquier otra información importante",
+      "fields": {
+        "notes": {
+          "placeholder": "Ingrese cualquier información adicional..."
+        }
+      }
+    }
+  },
+  "options": {
+    "insurance_type": {
+      "renter": "Inquilino",
+      "disability": "Discapacidad",
+      "property": "Propiedad"
+    },
+    "account_type": {
+      "checking": "Cuenta corriente",
+      "money_market": "Mercado monetario",
+      "brokerage": "Corretaje"
+    },
+    "doc_type": {
+      "social_security_card": "Tarjeta de Seguro Social",
+      "will_testament": "Testamento"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_34": "Si se trata de una emergencia médica, llame al 911 de inmediato",
+      "item_35": "Si está en crisis o necesita apoyo emocional, llame o envíe un mensaje de texto al 988",
+      "item_48": "Ubique el archivo ZIP descargado y extráigalo en una carpeta privada y segura",
+      "item_52": "Abra los archivos PDF y Excel para consulta rápida sin editar los originales",
+      "item_60": "Revise primero los contactos de emergencia, los seguros y los datos bancarios",
+      "item_37": "Conserve copias de identificaciones, pasaportes y documentos legales en un lugar seguro"
+    },
+    "legalNotes": {
+      "item_08": "Consulte a abogados calificados sobre planificación patrimonial, testamentos, fideicomisos y poderes notariales",
+      "item_129": "Verifique el cumplimiento de las leyes y reglamentos de su estado o jurisdicción",
+      "item_45": "Mantenga revisadas y actualizadas las designaciones de beneficiarios y los documentos de los planes",
+      "item_07": "Considere si una caja de seguridad, una bóveda digital o un almacenamiento seguro de documentos es adecuado para los originales",
+      "item_48": "Asegúrese de que las directivas de atención médica y las instrucciones médicas de emergencia estén debidamente documentadas",
+      "item_110": "Comparta el acceso a esta información solo con personas de confianza y autorizadas"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "Información de identidad básica requerida para los trámites legales, médicos, financieros y gubernamentales en los Estados Unidos.",
+        "firstActions": {
+          "item_35": "Verifique que el SSN, el pasaporte y la licencia de conducir o identificación estatal estén vigentes",
+          "item_09": "Confirme que el domicilio de residencia y los datos de contacto estén actualizados",
+          "item_13": "Asegúrese de que el tipo de sangre conste en los registros médicos, si lo conoce",
+          "item_30": "Comparta la información de los contactos de emergencia con familiares de confianza"
+        },
+        "criticalFields": {
+          "item_24": "SSN"
+        }
+      },
+      "emergencyContacts": {
+        "description": "Contactos principales y secundarios a quienes se debe notificar en caso de emergencia.",
+        "firstActions": {
+          "item_21": "Verifique los números de teléfono actuales de cada contacto incluido en la lista",
+          "item_07": "Asegúrese de que cada contacto sepa que figura en la lista para casos de emergencia",
+          "item_18": "Actualice la lista cada vez que cambien sus circunstancias personales"
+        }
+      },
+      "insuranceDetails": {
+        "description": "Pólizas de seguro de salud, de vida y de otro tipo que podrían tener que activarse o reclamarse.",
+        "firstActions": {
+          "item_16": "Confirme que la póliza esté vigente y que las primas estén al día",
+          "item_22": "Mantenga los datos de contacto de sus compañías de seguros fácilmente disponibles"
+        }
+      },
+      "bankDetails": {
+        "description": "Cuentas financieras que requieren acceso, verificación o coordinación en caso de emergencia.",
+        "firstActions": {
+          "item_05": "Guarde los números de cuenta y de ruta en un lugar seguro pero accesible",
+          "item_03": "Comuníquese de inmediato con el banco si el acceso a la cuenta se ve comprometido",
+          "item_09": "Guarde los estados de cuenta bancarios y los registros de las cuentas en un lugar seguro"
+        },
+        "criticalFields": {
+          "item_08": "Número de ruta",
+          "item_03": "Tipo de cuenta"
+        }
+      },
+      "importantDocuments": {
+        "description": "Ubicación física de los documentos legales, personales y financieros importantes.",
+        "firstActions": {
+          "item_05": "Deje las llaves de los documentos o la información de acceso a la caja de seguridad con una persona de confianza"
+        }
+      },
+      "additionalDetails": {
+        "description": "Información complementaria, instrucciones especiales o circunstancias particulares relevantes para su atención o sus necesidades legales.",
+        "firstActions": {
+          "item_03": "Siga las instrucciones específicas que se indiquen en esta sección",
+          "item_12": "Comparta la información importante con los contactos correspondientes"
+        }
+      }
+    },
+    "generalGuidance": {
+      "dataAccess": {
+        "item_20": "Use protección con contraseña o una carpeta protegida para la información sensible",
+        "item_12": "Comparta las credenciales de acceso con al menos una persona de confianza"
+      },
+      "securityTips": {
+        "item_17": "Nunca guarde contraseñas en archivos de texto sin cifrar"
+      }
+    },
+    "emergencyServices": {}
+  },
+  "recoveryRoadmap": {
+    "description": "Plan de recuperación familiar paso a paso para los primeros 30 a 365 días después de un fallecimiento o una incapacidad grave. Siga los pasos en orden y concéntrese en los documentos, el acceso bancario y las reclamaciones antes de abordar los trámites legales más amplios.",
+    "meta": {
+      "title": "Hoja de ruta de recuperación familiar – Estados Unidos",
+      "lastReviewed": "2026-10-14",
+      "reviewedBy": "Revisión del borrador pendiente",
+      "generatedOn": "2026-10-14"
+    },
+    "intro": {
+      "condolence": "Lamentamos su pérdida. Esta hoja de ruta está diseñada para reducir la confusión y mostrar qué es lo más importante primero.",
+      "howToUse": "Comience con los documentos inmediatos y el acceso financiero. Luego presente las reclamaciones de seguros y beneficios, complete los trámites legales de la sucesión y reconstruya el plan familiar."
+    },
+    "startHere": {
+      "0": "Obtenga copias certificadas del certificado de defunción y haga una lista de todas las cuentas, pólizas y bienes.",
+      "1": "Suspenda o cancele los pagos automáticos, las suscripciones y los cargos recurrentes a tarjetas.",
+      "2": "Revise los beneficiarios del seguro de vida, las cuentas de jubilación y las cuentas bancarias.",
+      "3": "Notifique el fallecimiento al empleador, al banco, a la aseguradora y al albacea o pariente más cercano.",
+      "4": "Reúna los testamentos originales, las escrituras, los documentos de identidad y los papeles de las pólizas en un lugar seguro.",
+      "5": "Verifique si existe un fideicomiso, un poder notarial (poder legal) o una directiva de atención médica.",
+      "6": "Lleve un registro sencillo de cada llamada, reclamación y cita."
+    },
+    "legalFramework": {
+      "0": "Leyes estatales sobre el proceso sucesorio (probate) y la administración de la herencia",
+      "1": "Principios del Código Uniforme de Sucesiones (Uniform Probate Code) vigentes en muchos estados",
+      "2": "ERISA y normas de los planes de beneficios del empleador",
+      "3": "Términos de los contratos de seguro de vida y de discapacidad",
+      "4": "RMD y normas sobre beneficiarios de cuentas de jubilación",
+      "5": "Requisitos federales y estatales de declaración de impuestos para el patrimonio de una persona fallecida"
+    },
+    "phases": {
+      "0": {
+        "title": "Estabilización inmediata",
+        "timeframe": "Del día 1 al día 30",
+        "priority": "do-first",
+        "focus": "Proteja los documentos, el dinero y los registros legales antes de que la herencia se complique.",
+        "keyActions": {
+          "0": {
+            "action": "Obtenga copias certificadas del certificado de defunción y conserve al menos de 10 a 15 copias. Calcule las que necesitará para el banco, la aseguradora, la hipoteca, el hospital y trámites federales.",
+            "priority": "do-first",
+            "why": "Cada reclamación, transferencia y trámite legal suele requerir una copia certificada. La falta de copias genera demoras evitables.",
+            "legalRef": "Normas estatales de registros civiles"
+          },
+          "1": {
+            "action": "Revise todas las cuentas conjuntas, las designaciones de beneficiarios y las cuentas con transferencia al fallecimiento. Confirme qué bienes pasan fuera del proceso sucesorio (probate) y cuáles requieren un trámite formal de la herencia.",
+            "priority": "do-first",
+            "why": "Algunos bienes se transfieren fuera del proceso sucesorio (probate) debido a los beneficiarios o a la titularidad conjunta. Esto es importante para la primera etapa de acceso y protección.",
+            "legalRef": "Normas bancarias, de jubilación y de beneficiarios"
+          },
+          "2": {
+            "action": "Detenga los cargos recurrentes: hipoteca, pagos automáticos, tarjetas de crédito, suscripciones, servicios públicos y cualquier pequeño pago automático. Solicite al banco una revisión temporal si es necesario.",
+            "priority": "do-first",
+            "why": "Los cargos recurrentes pueden generar recargos por mora, deterioro del crédito y confusión durante una emergencia familiar.",
+            "legalRef": "Términos de las cuentas de consumo y procedimientos bancarios"
+          },
+          "3": {
+            "action": "Disponga un lugar seguro para los documentos originales: pasaporte, documento de identidad, escritura, testamento, registros del fideicomiso, pólizas de seguro, declaraciones de impuestos y directivas de atención médica.",
+            "priority": "do-soon",
+            "why": "Los originales suelen agilizar los trámites más que las copias cuando un banco, una aseguradora o un tribunal necesita comprobantes.",
+            "legalRef": "Prácticas de conservación de documentos y administración de la herencia"
+          },
+          "4": {
+            "action": "Notifique el fallecimiento al empleador o al administrador del plan de jubilación y consulte sobre el seguro de vida, la discapacidad, el último pago de salario, la pensión o los beneficios para sobrevivientes.",
+            "priority": "do-first",
+            "why": "Los beneficios del empleador suelen tener plazos limitados y pueden ser independientes de las pólizas de seguro personales.",
+            "legalRef": "ERISA y disposiciones de beneficios del empleador"
+          },
+          "5": {
+            "action": "Comuníquese con cada aseguradora y solicite los formularios de reclamación del seguro de vida, el seguro de salud, la protección hipotecaria o los beneficios por discapacidad. Pregunte si la reclamación está sujeta a una revisión sin culpa (no-fault) o de impugnabilidad.",
+            "priority": "do-first",
+            "why": "Las aseguradoras suelen necesitar el número de póliza, la designación de beneficiarios y el certificado de defunción antes de poder pagar los beneficios.",
+            "legalRef": "Términos del contrato de seguro y normas estatales de reclamaciones"
+          },
+          "6": {
+            "action": "Verifique si existe un testamento, un fideicomiso o un poder notarial (poder legal). Si hay un albacea o representante personal designado por un tribunal, solicite una copia y documente todas las acciones.",
+            "priority": "do-soon",
+            "why": "Una cadena de autoridad clara reduce las demoras y evita disputas sobre quién puede actuar en nombre de la herencia.",
+            "legalRef": "Normas del proceso sucesorio (probate) y de administración de la herencia"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Certificado de defunción certificado",
+          "1": "Copias del pasaporte, la licencia de conducir y otros documentos de identidad",
+          "2": "Testamento, fideicomiso, poder notarial (poder legal), directiva de atención médica",
+          "3": "Pólizas de seguro y formularios de beneficiarios",
+          "4": "Estados de cuenta bancarios y números de cuenta",
+          "5": "Información de la hipoteca, los préstamos y las tarjetas de crédito",
+          "6": "Beneficios del empleador y detalles de las cuentas de jubilación",
+          "7": "Escrituras de propiedades y documentos de título de propiedad",
+          "8": "Declaraciones de impuestos de los últimos 2 a 3 años",
+          "9": "Lista de contactos familiares e información del albacea"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Aseguradora de vida",
+            "name": "Aseguradora de vida",
+            "use": "Seguro de vida, hipoteca y beneficios del empleador"
+          },
+          "1": {
+            "entity": "Departamento de recursos humanos o de beneficios del empleador",
+            "name": "Departamento de recursos humanos o de beneficios del empleador",
+            "use": "Último pago de salario, 401(k), pensión y beneficios del empleador"
+          },
+          "2": {
+            "entity": "Banco o cooperativa de crédito",
+            "name": "Banco o cooperativa de crédito",
+            "use": "Acceso a las cuentas, normas de cuentas conjuntas y transferencias"
+          },
+          "3": {
+            "entity": "Abogado especialista en herencias o abogado de sucesiones (probate)",
+            "name": "Abogado especialista en herencias o abogado de sucesiones (probate)",
+            "use": "Consultas sobre testamento, proceso sucesorio (probate), fideicomiso y tribunales"
+          }
+        },
+        "criticalMistakes": {
+          "0": "No solicitar suficientes copias certificadas del certificado de defunción. Los bancos, las aseguradoras y los tribunales suelen necesitar varias copias.",
+          "1": "Suponer que todas las cuentas pasan por el proceso sucesorio (probate). Las designaciones de beneficiarios y las cuentas conjuntas pueden evitarlo.",
+          "2": "Pagar deudas sin verificar si una póliza o un beneficio podría cubrirlas.",
+          "3": "Usar sin autorización la banca en línea, las tarjetas o las contraseñas de la persona fallecida después de su muerte.",
+          "4": "Ignorar un testamento, un fideicomiso o una directiva de atención médica porque la familia cree que no es urgente.",
+          "5": "Retrasar la notificación al empleador, al plan de jubilación y a la aseguradora porque la familia desconoce los detalles del plan."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Registro del certificado de defunción",
+            "deadline": "Lo antes posible; las normas varían según el estado",
+            "consequence": "La demora puede retrasar los arreglos fúnebres, el acceso a las cuentas y la presentación de reclamaciones.",
+            "type": "recommended"
+          },
+          "1": {
+            "item": "Reclamación del seguro de vida",
+            "deadline": "Generalmente entre unas pocas semanas y unos pocos meses después de presentar todos los documentos",
+            "consequence": "Las demoras en los beneficios pueden dificultar el manejo de los gastos diarios y los pagos de deudas.",
+            "type": "target"
+          },
+          "2": {
+            "item": "Beneficios del empleador",
+            "deadline": "Respete de inmediato los plazos y las instrucciones de presentación del plan",
+            "consequence": "Se pueden perder beneficios si la familia espera demasiado para presentar la solicitud.",
+            "type": "target"
+          }
+        }
+      },
+      "1": {
+        "title": "Reclamaciones y transferencia de cuentas",
+        "timeframe": "Del día 30 al día 90",
+        "priority": "do-first",
+        "focus": "Presente los beneficios, transfiera las cuentas e identifique qué bienes están sujetos al proceso sucesorio (probate) y cuáles no.",
+        "keyActions": {
+          "0": {
+            "action": "Presente las reclamaciones del seguro de vida, de los beneficios de jubilación y de cualquier beneficio por fallecimiento del empleador. Incluya el certificado de defunción, los números de póliza y los documentos de beneficiarios.",
+            "priority": "do-first",
+            "why": "Muchos beneficios tienen plazos urgentes y son independientes del proceso sucesorio.",
+            "legalRef": "Normas de seguros y de beneficiarios de ERISA"
+          },
+          "1": {
+            "action": "Transfiera o cierre las cuentas bancarias, de corretaje, de jubilación y de ahorros del fallecido según los términos de cada cuenta y las instrucciones de los beneficiarios.",
+            "priority": "do-first",
+            "why": "Las cuentas sin beneficiario o con un título de propiedad desactualizado suelen requerir una administración formal antes de poder transferirse.",
+            "legalRef": "Normas de cuentas bancarias, de corretaje y de jubilación"
+          },
+          "2": {
+            "action": "Revise los bienes inmuebles, vehículos y demás bienes con título de propiedad. Confirme si la transferencia de una escritura o título requiere un proceso sucesorio (probate), una declaración jurada de transferencia o un trámite ante la oficina de títulos.",
+            "priority": "do-soon",
+            "why": "Las cuestiones de transferencia de propiedades suelen costar tiempo y dinero si se atienden tarde.",
+            "legalRef": "Normas estatales de propiedad y de transferencia de títulos"
+          },
+          "3": {
+            "action": "Pregunte al banco o a la institución financiera si existe un proceso para sucesiones pequeñas, una administración sumaria o un formulario de transferencia de activos disponible para la sucesión.",
+            "priority": "do-soon",
+            "why": "Algunas sucesiones pueden acogerse a procedimientos más rápidos cuando los activos y las deudas son modestos.",
+            "legalRef": "Normas estatales de simplificación del proceso sucesorio (probate)"
+          },
+          "4": {
+            "action": "Documente todas las deudas, tarjetas de crédito y préstamos. Pregunte a cada acreedor si ofrece un beneficio por fallecimiento, un seguro o un proceso de cancelación de la deuda.",
+            "priority": "do-soon",
+            "why": "Esto evita pagar las deudas dos veces o perder beneficios que pertenecen a la sucesión o a la familia.",
+            "legalRef": "Normas sobre deudas y acreedores"
+          },
+          "5": {
+            "action": "Inicie el proceso de administración de la sucesión si no hay beneficiario o si los activos requieren un proceso sucesorio (probate). Pregunte si un testamento requiere el nombramiento formal de un albacea o representante personal.",
+            "priority": "do-soon",
+            "why": "Un proceso judicial formal puede ser importante para los bienes, la liberación frente a acreedores y las disputas familiares.",
+            "legalRef": "Procedimientos estatales del proceso sucesorio (probate)"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Formularios de reclamación de seguro de vida y de beneficios de jubilación",
+          "1": "Certificado de defunción y documentos de beneficiarios",
+          "2": "Datos de las cuentas bancarias y de corretaje",
+          "3": "Escrituras de bienes inmuebles y documentos de título de vehículos",
+          "4": "Estados de cuenta de préstamos y tarjetas de crédito",
+          "5": "Testamento, documentos del fideicomiso y documentos del proceso sucesorio (probate)",
+          "6": "Lista de todos los activos y pasivos",
+          "7": "Registros e información fiscal del causante"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Compañía de seguros",
+            "name": "Compañía de seguros",
+            "use": "Presentación de reclamaciones y revisión de pólizas"
+          },
+          "1": {
+            "entity": "Administrador del 401(k) o de la pensión",
+            "name": "Administrador del 401(k) o de la pensión",
+            "use": "Beneficios de jubilación y transferencia de cuentas"
+          },
+          "2": {
+            "entity": "Tribunal sucesorio (probate) del condado o del estado",
+            "name": "Tribunal sucesorio (probate) del condado o del estado",
+            "use": "Apertura de la sucesión, presentación del testamento y nombramiento del albacea"
+          },
+          "3": {
+            "entity": "DMV u oficina de títulos",
+            "name": "DMV u oficina de títulos",
+            "use": "Transferencia del título del vehículo y trámites relacionados con propiedades"
+          }
+        },
+        "criticalMistakes": {
+          "0": "No presentar las reclamaciones de beneficios antes de que la familia enfrente mayores apuros de liquidez.",
+          "1": "Suponer que se puede acceder a todo el dinero sin revisar las designaciones de beneficiarios ni la titularidad conjunta.",
+          "2": "Dejar sin resolver las cuestiones del título de propiedad mientras la familia aún está de duelo.",
+          "3": "Pagar las deudas de la sucesión o las reclamaciones de los acreedores antes de verificar los seguros o la cobertura de los activos.",
+          "4": "Ignorar las actualizaciones de beneficiarios en las cuentas de jubilación y de seguros.",
+          "5": "Esperar para abrir el proceso sucesorio (probate) cuando se requiere un título claro o un proceso con acreedores."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Reclamaciones de seguros y beneficios",
+            "deadline": "Presente la reclamación lo antes posible y respete los plazos específicos de cada plan",
+            "consequence": "La reclamación podría detenerse o ser denegada si la familia espera demasiado o no presenta los documentos requeridos.",
+            "type": "target"
+          },
+          "1": {
+            "item": "Administración de la sucesión",
+            "deadline": "No existe un plazo universal, pero presente los documentos sin demora cuando se requiera un proceso sucesorio (probate) o una acción judicial",
+            "consequence": "Las demoras pueden aumentar los conflictos, los costos y el riesgo legal.",
+            "type": "recommended"
+          },
+          "2": {
+            "item": "Presentación de impuestos e informes de la sucesión",
+            "deadline": "Respete los plazos de la declaración final del causante y de las presentaciones de la sucesión",
+            "consequence": "Las presentaciones tardías o omitidas pueden generar multas e intereses.",
+            "type": "legal"
+          }
+        }
+      },
+      "2": {
+        "title": "Liquidación legal y financiera",
+        "timeframe": "Del mes 3 al mes 6",
+        "priority": "do-soon",
+        "focus": "Finalizar la administración de la sucesión, la transferencia de propiedades, los impuestos y el manejo de las deudas.",
+        "keyActions": {
+          "0": {
+            "action": "Si se requiere un proceso sucesorio (probate), presente los documentos judiciales necesarios y lleve un registro de los activos, las deudas, los movimientos de las cuentas y las distribuciones.",
+            "priority": "do-first",
+            "why": "Un registro claro evita confusiones sobre lo que pertenece a la sucesión y lo que ya se ha distribuido.",
+            "legalRef": "Deberes estatales del proceso sucesorio (probate) y del albacea"
+          },
+          "1": {
+            "action": "Presente la declaración de impuestos final del fallecido y cualquier informe requerido sobre el impuesto sucesorio o los ingresos. Confirme si la familia debe presentarlo como albacea o representante personal.",
+            "priority": "do-first",
+            "why": "Es posible que la sucesión aún adeude impuestos y que el fiduciario tenga deberes de información. No presentar estos documentos puede generar multas y responsabilidad.",
+            "legalRef": "Normas fiscales federales y estatales"
+          },
+          "2": {
+            "action": "Revise todos los préstamos, tarjetas de crédito, hipotecas y deudas, y verifique si existe un seguro de vida o una cobertura de beneficios. No pague las deudas sin verificar.",
+            "priority": "do-first",
+            "why": "Algunas deudas están cubiertas por una póliza o un beneficio. Otras siguen siendo responsabilidad de la sucesión, a menos que fueran de titularidad conjunta o que un codeudor sea responsable.",
+            "legalRef": "Deudas, crédito y obligaciones de la sucesión"
+          },
+          "3": {
+            "action": "Complete la transferencia de bienes inmuebles, los cambios de servicios públicos y los registros de títulos de vehículos. Confirme la escritura, el estado de los impuestos a la propiedad y cualquier información sobre hipotecas o gravámenes antes de la venta o la transferencia.",
+            "priority": "do-soon",
+            "why": "Los defectos en el título y los gravámenes sin pagar pueden bloquear una venta o generar disputas posteriores.",
+            "legalRef": "Registros de títulos de propiedad, hipotecas y del gobierno local"
+          },
+          "4": {
+            "action": "Revise las directivas de atención médica, los poderes notariales (poderes legales) y los términos de cualquier fideicomiso. Pregunte si la familia necesita cambiar los cargos de fiduciario o actualizar las autorizaciones de las cuentas.",
+            "priority": "do-soon",
+            "why": "Es posible que, tras la pérdida, la familia necesite reemplazar la autoridad sobre cuentas, decisiones médicas u operaciones financieras.",
+            "legalRef": "Normas de atención médica y de fiduciarios"
+          },
+          "5": {
+            "action": "Proteja el acceso digital: correo electrónico, portales bancarios, almacenamiento en la nube, redes sociales y suscripciones. Guarde y proteja los registros de las cuentas de modo que la familia pueda utilizarlos más adelante.",
+            "priority": "do-soon",
+            "why": "Las cuentas digitales suelen contener información crítica y pueden requerir un proceso legal o la colaboración del proveedor para acceder de forma segura.",
+            "legalRef": "Términos de las cuentas digitales y ley de privacidad"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Documentos judiciales y del proceso sucesorio (probate)",
+          "1": "Inventario de los activos y las deudas de la sucesión",
+          "2": "Declaraciones de impuestos finales y documentos relacionados con la sucesión",
+          "3": "Registros de hipoteca, escritura, impuestos a la propiedad y título de propiedad",
+          "4": "Registros de beneficiarios y fiduciarios",
+          "5": "Directivas de atención médica y documentos del fideicomiso",
+          "6": "Lista de acceso a cuentas digitales e información de recuperación"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Abogado de sucesiones",
+            "name": "Abogado de sucesiones",
+            "use": "Administración del proceso sucesorio (probate), de fideicomisos y de testamentos"
+          },
+          "1": {
+            "entity": "Contador público (CPA) o preparador de impuestos",
+            "name": "Contador público (CPA) o preparador de impuestos",
+            "use": "Declaración de impuestos final e informes de la sucesión"
+          },
+          "2": {
+            "entity": "Entidad hipotecaria o prestamista",
+            "name": "Entidad hipotecaria o prestamista",
+            "use": "Estado del préstamo, seguros y consultas sobre la cancelación de la deuda"
+          },
+          "3": {
+            "entity": "Registro local de la propiedad u oficina de propiedades",
+            "name": "Registro local de la propiedad u oficina de propiedades",
+            "use": "Registros de escrituras, títulos de propiedad y transferencias de propiedades"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Confundir los activos sujetos al proceso sucesorio (probate) con los que no lo están. El proceso es diferente para los bienes con título de propiedad y para los beneficiarios.",
+          "1": "No presentar la declaración de impuestos final del fallecido o no mantener actualizados los registros de la sucesión.",
+          "2": "Vender o transferir una propiedad antes de completar las verificaciones del título y de los gravámenes.",
+          "3": "Ignorar una instrucción del fiduciario o de un fideicomiso o testamento porque la familia considera que es opcional.",
+          "4": "Dejar las cuentas digitales sin administrar tras un fallecimiento, lo que puede provocar la pérdida de registros y de acceso.",
+          "5": "Pagar una deuda sin verificar si estaba cubierta por una póliza, un beneficio o un activo de seguro."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Presentación del proceso sucesorio (probate)",
+            "deadline": "Tan pronto como sea posible cuando la sucesión requiera una acción judicial",
+            "consequence": "Las demoras pueden aumentar los costos judiciales, los conflictos y el tiempo de administración.",
+            "type": "recommended"
+          },
+          "1": {
+            "item": "Presentación final de impuestos",
+            "deadline": "Respete los plazos federales y estatales aplicables para el causante y la sucesión",
+            "consequence": "El incumplimiento de los plazos puede generar multas e intereses.",
+            "type": "legal"
+          },
+          "2": {
+            "item": "Reclamaciones de acreedores y problemas de gravámenes",
+            "deadline": "Atienda esto con anticipación cuando se planee una transferencia o venta de propiedad",
+            "consequence": "Los gravámenes sin resolver o las deudas sin pagar pueden impedir una transferencia limpia.",
+            "type": "recommended"
+          }
+        }
+      },
+      "3": {
+        "title": "Reconstruir y proteger a la familia",
+        "timeframe": "Del mes 6 al mes 12",
+        "priority": "do-soon",
+        "focus": "Proteja a la familia sobreviviente de futuras interrupciones actualizando planes, beneficiarios y registros de emergencia.",
+        "keyActions": {
+          "0": {
+            "action": "Actualice las designaciones de beneficiarios en todas las cuentas bancarias, cuentas de jubilación, seguros de vida y cuentas de inversión. Conserve un registro escrito de quién está designado y por qué.",
+            "priority": "do-first",
+            "why": "Las designaciones de beneficiarios suelen ser la forma más rápida de evitar que la siguiente generación tenga que repetir este proceso.",
+            "legalRef": "Normas sobre beneficiarios de cuentas y seguros"
+          },
+          "1": {
+            "action": "Revise el testamento, el fideicomiso y el plan de atención médica existentes de la familia. Actualice los poderes notariales, las designaciones de albacea y las instrucciones de atención de emergencia de todos los miembros adultos de la familia.",
+            "priority": "do-first",
+            "why": "Un plan válido reduce la incertidumbre cuando una familia está bajo estrés. Una buena planificación no es solo para los adultos mayores; es para cualquier familia con dependientes.",
+            "legalRef": "Leyes sobre testamentos, fideicomisos y planificación de atención médica"
+          },
+          "2": {
+            "action": "Constituya un fondo de emergencia líquido equivalente a 6 a 12 meses de gastos esenciales del hogar. Manténgalo en una cuenta de ahorros de alto rendimiento o en una reserva de efectivo, en lugar de inversiones bloqueadas.",
+            "priority": "do-first",
+            "why": "Una familia no puede manejar una crisis repentina sin efectivo accesible.",
+            "legalRef": "Orientación general de planificación financiera"
+          },
+          "3": {
+            "action": "Revise las necesidades de seguro de vida, de discapacidad y de salud. Confirme que los miembros sobrevivientes de la familia aún cuenten con cobertura adecuada para reemplazar ingresos y para atención médica.",
+            "priority": "do-first",
+            "why": "Las brechas de cobertura pueden generar graves dificultades financieras más adelante, especialmente cuando un hogar pasa a depender de un solo ingreso.",
+            "legalRef": "Términos de las pólizas de seguro y normas de renovación"
+          },
+          "4": {
+            "action": "Cree un registro único de activos familiares con números de cuenta, tipos de cuenta, contraseñas, ubicaciones de documentos y contactos clave. Guarde una copia de forma segura y comparta otra con un fiduciario o familiar de confianza.",
+            "priority": "do-soon",
+            "why": "Esto convierte una crisis estresante en una lista de verificación manejable para la siguiente generación.",
+            "legalRef": "Mejores prácticas generales de mantenimiento de registros y planificación patrimonial"
+          },
+          "5": {
+            "action": "Revise todos los roles legales y financieros: albacea, fiduciario, apoderado bajo un poder notarial y representante para atención médica. Asegúrese de que haya una persona de confianza lista para asumir el rol si es necesario.",
+            "priority": "do-soon",
+            "why": "La familia no debería enterarse en plena crisis de que un rol nunca fue designado o estaba desactualizado.",
+            "legalRef": "Leyes sobre fiduciarios y representación"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Documentos de testamento y fideicomiso actualizados",
+          "1": "Registros de beneficiarios actualizados en todas las cuentas y pólizas",
+          "2": "Plan de fondo de emergencia y reservas de efectivo",
+          "3": "Revisión de pólizas de seguro de salud y de vida",
+          "4": "Poder notarial y directivas de atención médica",
+          "5": "Registro de activos familiares actualizado",
+          "6": "Información del albacea o fiduciario"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Asesor financiero o CFP",
+            "name": "Asesor financiero o CFP",
+            "use": "Planificación de efectivo, revisión de seguros y actualización de beneficiarios"
+          },
+          "1": {
+            "entity": "Abogado de planificación patrimonial",
+            "name": "Abogado de planificación patrimonial",
+            "use": "Testamentos, fideicomisos, poderes y planificación familiar"
+          },
+          "2": {
+            "entity": "Corredor o agente de seguros",
+            "name": "Corredor o agente de seguros",
+            "use": "Revisión de la cobertura de vida, salud, discapacidad y seguro de vivienda"
+          }
+        },
+        "criticalMistakes": {
+          "0": "No actualizar los beneficiarios después de un evento importante en la vida.",
+          "1": "Dejar roles clave sin definir cuando la familia ya es vulnerable.",
+          "2": "No revisar la cobertura de vida, salud y discapacidad después de una pérdida importante.",
+          "3": "Guardar todos los registros familiares en un solo lugar sin una persona de confianza que tenga una copia de respaldo.",
+          "4": "No crear una reserva de efectivo antes de que ocurra una futura emergencia.",
+          "5": "Suponer que los documentos legales no necesitan una nueva revisión después de un cambio familiar."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Revisión de beneficiarios",
+            "deadline": "Al menos una vez al año y después de cambios en la situación familiar",
+            "consequence": "Los beneficiarios desactualizados pueden causar una gran confusión familiar y legal.",
+            "type": "recommended"
+          },
+          "1": {
+            "item": "Revisión de seguros",
+            "deadline": "Antes de la renovación o del vencimiento de la póliza",
+            "consequence": "Las brechas en la cobertura pueden resultar costosas y perjudiciales.",
+            "type": "recommended"
+          },
+          "2": {
+            "item": "Revisión del testamento o fideicomiso",
+            "deadline": "Después de cambios familiares importantes, matrimonio, divorcio o nacimiento de hijos",
+            "consequence": "La familia podría heredar un plan que ya no refleja sus deseos.",
+            "type": "recommended"
+          }
+        }
+      }
+    },
+    "quickReference": {
+      "deathCertificate": {
+        "issuedBy": "Oficina de registros civiles de la ciudad, el condado o el estado",
+        "timeToObtain": "Normalmente de unos pocos días a unas pocas semanas",
+        "cost": "Suele ser bajo, según la jurisdicción y la cantidad de copias",
+        "usedFor": {
+          "0": "Reclamaciones de seguros",
+          "1": "Acceso bancario",
+          "2": "Trámites de la sucesión",
+          "3": "Cuentas de jubilación",
+          "4": "Transferencias de propiedad y de título de propiedad"
+        },
+        "notSuitableFor": "Un sustituto de un testamento o de un documento de fideicomiso"
+      },
+      "beneficiaryChecklist": {
+        "primaryFocus": "Revise las cuentas de jubilación, los seguros de vida, las cuentas de inversión y las cuentas con transferencia por fallecimiento",
+        "warning": "Si el beneficiario está desactualizado, la familia puede enfrentar demoras, disputas y trámites legales adicionales",
+        "action": "Actualice por escrito y conserve una copia de la confirmación de cada cuenta"
+      },
+      "probate": {
+        "issuedBy": "Tribunal sucesorio (probate) del condado o del estado",
+        "mandatory": "Depende de la combinación de bienes, de la ley estatal y de si existe un testamento o un fideicomiso",
+        "timeToObtain": "De varias semanas a varios meses, según la jurisdicción",
+        "usedFor": "Transferencia de propiedad, nombramiento del albacea y administración de la sucesión"
+      },
+      "estateAdminChecklist": {
+        "mustTrack": {
+          "0": "Activos y deudas del fallecido",
+          "1": "Deberes del albacea o representante personal",
+          "2": "Designaciones de beneficiarios",
+          "3": "Declaraciones de impuestos",
+          "4": "Pasos para la transferencia de propiedad y de título de propiedad"
+        }
+      },
+      "emergencyFund": {
+        "target": "De 6 a 12 meses de gastos esenciales del hogar",
+        "preferredLocation": "Cuenta de ahorros de alto rendimiento o reserva líquida",
+        "whyItMatters": "El primer mes después de una pérdida suele ser el período más sensible en cuanto a efectivo."
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "Albacea",
+        "definition": "La persona designada para cumplir los términos de un testamento y encargarse de la administración de la sucesión."
+      },
+      "1": {
+        "term": "Representante personal",
+        "definition": "El fiduciario legal nombrado para administrar la sucesión conforme a la ley estatal."
+      },
+      "2": {
+        "term": "Beneficiario",
+        "definition": "La persona o entidad designada para recibir un activo o beneficio al fallecer."
+      },
+      "3": {
+        "term": "Proceso sucesorio (probate)",
+        "definition": "El proceso supervisado por un tribunal para autenticar un testamento y administrar la sucesión."
+      },
+      "4": {
+        "term": "Fideicomiso",
+        "definition": "Un acuerdo legal que mantiene activos en beneficio de los beneficiarios conforme a los términos de un contrato de fideicomiso."
+      },
+      "5": {
+        "term": "Poder notarial",
+        "definition": "Un documento que otorga a otra persona la facultad de actuar en su nombre en asuntos legales o financieros."
+      },
+      "6": {
+        "term": "Directiva de atención médica",
+        "definition": "Un documento que describe las preferencias médicas y quién puede tomar decisiones sobre la atención médica."
+      },
+      "7": {
+        "term": "Tenencia conjunta",
+        "definition": "Propiedad que puede pasar directamente al copropietario sobreviviente sin pasar por el proceso sucesorio (probate), según la jurisdicción."
+      },
+      "8": {
+        "term": "Transferencia por fallecimiento",
+        "definition": "Una cuenta o activo que puede pasar directamente a un beneficiario sin pasar por el proceso sucesorio (probate)."
+      },
+      "9": {
+        "term": "Gravamen",
+        "definition": "Un derecho legal sobre una propiedad para garantizar una deuda u obligación."
+      }
+    }
+  }
+}
