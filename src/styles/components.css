@@ -238,8 +238,8 @@ html[dir='rtl'] .rtl-mirror {
 
 @media (max-width: 48em) {
   .country-picker-options {
-    max-height: calc(85vh - 12rem);
-    max-height: calc(85dvh - 12rem);
+    max-height: calc(85vh - 8rem);
+    max-height: calc(85dvh - 8rem);
   }
 
   .introduction-brand-header {
