@@ -1,0 +1,1310 @@
+{
+  "forms": {
+    "personalDetails": {
+      "title": "Renseignements personnels",
+      "fields": {
+        "full_name": {
+          "label": "Nom légal complet",
+          "errors": {
+            "required": "Le nom légal complet est obligatoire",
+            "minLength": "Le nom légal complet est obligatoire"
+          }
+        },
+        "date_of_birth": {
+          "label": "Date de naissance",
+          "errors": {
+            "required": "La date de naissance est obligatoire"
+          }
+        },
+        "phone": {
+          "label": "Numéro de téléphone principal"
+        },
+        "email": {
+          "label": "Adresse courriel",
+          "errors": {
+            "required": "Veuillez entrer une adresse courriel valide"
+          }
+        },
+        "blood_group": {
+          "label": "Groupe sanguin",
+          "placeholder": "Sélectionnez le groupe sanguin",
+          "errors": {
+            "required": "Le groupe sanguin est obligatoire en cas d'urgence médicale"
+          }
+        }
+      }
+    },
+    "emergencyContacts": {
+      "title": "Coordonnées de la personne-ressource en cas d'urgence",
+      "columns": {
+        "relationship": {
+          "errors": {
+            "required": "Le lien de parenté est obligatoire"
+          }
+        },
+        "name": {
+          "label": "Nom"
+        },
+        "contact_details": {
+          "placeholder": "Coordonnées (facultatif)"
+        },
+        "contact_type": {
+          "errors": {
+            "required": "Veuillez sélectionner le type de contact"
+          }
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "title": "Renseignements sur la santé et les soins",
+      "fields": {
+        "medical_conditions": {
+          "label": "Problèmes de santé connus"
+        },
+        "allergies": {
+          "label": "Allergies et réactions"
+        },
+        "medications": {
+          "label": "Médicaments actuels"
+        },
+        "blood_group": {
+          "label": "Groupe sanguin (si confirmé)"
+        },
+        "health_insurer": {
+          "label": "Fournisseur d'assurance maladie / assureur"
+        },
+        "myna_health_registration": {
+          "label": "Inscription à l'assurance maladie avec la carte My Number"
+        }
+      }
+    },
+    "insuranceDetails": {
+      "title": "Détails de l'assurance",
+      "columns": {
+        "beneficiary": {
+          "label": "Personnes assurées / bénéficiaire",
+          "placeholder": "Tel qu'inscrit auprès du fournisseur"
+        },
+        "claims_contact": {
+          "label": "Contact pour les réclamations",
+          "placeholder": "Téléphone, courriel ou site Web officiel"
+        },
+        "premium_frequency": {
+          "label": "Prime et fréquence",
+          "placeholder": "Montant et fréquence de paiement (facultatif)"
+        },
+        "renewal_date": {
+          "label": "Date de renouvellement / d'examen"
+        },
+        "document_location": {
+          "label": "Emplacement du document de la police",
+          "placeholder": "Lieu d'entreposage sécurisé"
+        },
+        "member_id": {
+          "placeholder": "Identifiant de membre ou de groupe"
+        },
+        "due_date": {
+          "errors": {
+            "required": "La date d'échéance est obligatoire"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "columns": {
+        "ownership_notes": {
+          "label": "Titulaire du compte / notes sur les pouvoirs"
+        },
+        "document_location": {
+          "placeholder": "Lieu d'entreposage sécurisé"
+        },
+        "bank_branch_code": {
+          "label": "Code de banque / de succursale (le cas échéant)"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "columns": {
+        "asset_type": {
+          "errors": {
+            "required": "Sélectionnez un type d'actif"
+          }
+        },
+        "provider": {
+          "errors": {
+            "required": "Le fournisseur est obligatoire"
+          }
+        },
+        "owners": {
+          "label": "Propriétaire(s)"
+        },
+        "value_date": {
+          "label": "Valeur à la date du"
+        }
+      }
+    },
+    "pensionsAndGovernmentBenefits": {
+      "title": "Régimes de retraite et prestations gouvernementales",
+      "columns": {
+        "plan_type": {
+          "label": "Type de régime / de prestation",
+          "errors": {
+            "required": "Sélectionnez un type de régime ou de prestation"
+          }
+        },
+        "provider": {
+          "errors": {
+            "required": "L'administrateur est obligatoire"
+          }
+        },
+        "employer": {
+          "label": "Employeur (le cas échéant)",
+          "placeholder": "Employeur actuel ou ancien"
+        },
+        "member_reference": {
+          "placeholder": "Référence, si connue"
+        },
+        "contact": {
+          "placeholder": "Téléphone, courriel ou site Web officiel"
+        },
+        "document_location": {
+          "label": "Emplacement du relevé / de la lettre de décision",
+          "placeholder": "Lieu d'entreposage sécurisé"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "title": "Biens immobiliers et véhicules",
+      "columns": {
+        "asset_type": {
+          "label": "Type d'actif",
+          "errors": {
+            "required": "Sélectionnez un type d'actif"
+          }
+        },
+        "address_description": {
+          "label": "Adresse / description",
+          "errors": {
+            "required": "L'adresse ou la description est obligatoire"
+          }
+        },
+        "owners": {
+          "placeholder": "Noms et propriété tels qu'inscrits"
+        },
+        "mortgage_lien": {
+          "label": "Hypothèque / privilège / prêteur"
+        },
+        "insurance": {
+          "label": "Assureur / référence de la police",
+          "placeholder": "Fournisseur et référence de la police"
+        },
+        "value_date": {
+          "label": "Valeur approximative et date",
+          "placeholder": "Estimation et date d'évaluation (facultatif)"
+        },
+        "document_location": {
+          "placeholder": "Lieu d'entreposage sécurisé"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "columns": {
+        "liability_type": {
+          "label": "Type de dette",
+          "errors": {
+            "required": "Sélectionnez un type de dette"
+          }
+        },
+        "creditor": {
+          "label": "Prêteur / créancier",
+          "errors": {
+            "required": "Le créancier est obligatoire"
+          }
+        },
+        "account_reference": {
+          "label": "Référence du compte"
+        },
+        "balance_date": {
+          "label": "Solde à la date du"
+        },
+        "contact_location": {
+          "label": "Contact du créancier / documents"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "title": "Emploi et revenu",
+      "columns": {
+        "income_type": {
+          "label": "Type de revenu / de prestation",
+          "errors": {
+            "required": "Sélectionnez un type de revenu ou de prestation"
+          }
+        },
+        "organisation": {
+          "label": "Employeur / organisme payeur"
+        },
+        "contact_reference": {
+          "label": "Contact RH / paie / réclamations",
+          "placeholder": "Coordonnées et références"
+        },
+        "amount_frequency": {
+          "label": "Montant approximatif et fréquence",
+          "placeholder": "Estimation (facultatif)"
+        },
+        "survivor_benefit": {
+          "label": "Notes sur les prestations de survivant / de personne à charge"
+        },
+        "document_location": {
+          "label": "Emplacement des pièces justificatives"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "columns": {
+        "record_type": {
+          "label": "Type de dossier",
+          "errors": {
+            "required": "Sélectionnez un type de dossier"
+          }
+        },
+        "authority": {
+          "label": "Organisme / fournisseur"
+        },
+        "reference": {
+          "label": "Numéro de référence"
+        },
+        "period_jurisdiction": {
+          "label": "Année d'imposition / territoire de compétence",
+          "placeholder": "Si pertinent"
+        },
+        "adviser": {
+          "placeholder": "Nom et coordonnées"
+        },
+        "document_location": {
+          "placeholder": "Lieu d'entreposage sécurisé"
+        },
+        "period_location": {
+          "placeholder": "Si pertinent"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "columns": {
+        "document_type": {
+          "label": "Document / arrangement",
+          "errors": {
+            "required": "Sélectionnez un type de document"
+          }
+        },
+        "document_location": {
+          "label": "Emplacement de l'original / de la copie enregistrée"
+        }
+      }
+    },
+    "importantDocuments": {
+      "title": "Emplacement des documents importants",
+      "columns": {
+        "document_type": {
+          "label": "Type de document",
+          "errors": {
+            "required": "Sélectionnez un type de document"
+          }
+        },
+        "location": {
+          "label": "Emplacement"
+        },
+        "contact": {
+          "label": "Qui peut aider à le trouver"
+        },
+        "last_checked": {
+          "label": "Dernière vérification"
+        },
+        "doc_type": {
+          "label": "Type de document",
+          "errors": {
+            "required": "Le type de document est obligatoire"
+          }
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "columns": {
+        "account_type": {
+          "label": "Type de compte / d'appareil",
+          "errors": {
+            "required": "Sélectionnez un type de compte ou d'appareil"
+          }
+        },
+        "provider": {
+          "label": "Fournisseur / description",
+          "placeholder": "Nom du service ou de l'appareil",
+          "errors": {
+            "required": "Le fournisseur ou la description est obligatoire"
+          }
+        },
+        "account_identifier": {
+          "label": "Identifiant du compte (pas le mot de passe)"
+        },
+        "legacy_contact": {
+          "label": "Contact de confiance (contact légataire) / personne de confiance"
+        },
+        "account_preference": {
+          "label": "Préférence"
+        }
+      }
+    },
+    "additionalDetails": {
+      "title": "Détails supplémentaires",
+      "fields": {
+        "notes": {
+          "label": "Notes supplémentaires",
+          "errors": {
+            "maxLength": "Les notes ne peuvent pas dépasser 5000 caractères"
+          }
+        }
+      }
+    },
+    "bankDetails": {
+      "title": "Coordonnées bancaires",
+      "columns": {
+        "bank_name": {
+          "label": "Nom de la banque",
+          "placeholder": "Nom de la banque",
+          "errors": {
+            "required": "Le nom de la banque est obligatoire"
+          }
+        },
+        "account_type": {
+          "label": "Type de compte",
+          "errors": {
+            "required": "Veuillez sélectionner le type de compte"
+          }
+        },
+        "account_no": {
+          "placeholder": "Numéro de compte"
+        },
+        "branch_address": {
+          "label": "Succursale / Adresse",
+          "placeholder": "Nom ou adresse de la succursale"
+        }
+      }
+    },
+    "pensionsAndPublicBenefits": {
+      "title": "Pensions et prestations publiques",
+      "columns": {
+        "plan_type": {
+          "label": "Type de régime / prestation",
+          "errors": {
+            "required": "Sélectionnez un type de régime ou de prestation"
+          }
+        },
+        "provider": {
+          "errors": {
+            "required": "L'administrateur est obligatoire"
+          }
+        },
+        "employer": {
+          "label": "Employeur (le cas échéant)",
+          "placeholder": "Employeur actuel ou ancien"
+        },
+        "document_location": {
+          "label": "Emplacement du relevé / de la lettre de décision",
+          "placeholder": "Emplacement de stockage sécurisé"
+        }
+      }
+    }
+  },
+  "options": {
+    "blood_group": {
+      "a_positive": "A+",
+      "a_negative": "A-",
+      "b_positive": "B+",
+      "b_negative": "B-",
+      "ab_positive": "AB+",
+      "ab_negative": "AB-",
+      "o_positive": "O+",
+      "o_negative": "O-",
+      "unknown": "Inconnu"
+    },
+    "insurance_type": {
+      "life": "Assurance vie",
+      "income_protection": "Assurance protection du revenu",
+      "trauma_critical_illness": "Traumatisme / Maladie grave",
+      "private_health": "Assurance maladie privée",
+      "home_contents": "Contenu de l'habitation",
+      "travel": "Voyage",
+      "landlord": "Propriétaire bailleur",
+      "business": "Entreprise",
+      "other": "Autre",
+      "dental": "Dentaire",
+      "auto": "Automobile",
+      "disability_income_protection": "Invalidité / Protection du revenu",
+      "critical_illness": "Maladie grave",
+      "mortgage_protection": "Protection hypothécaire",
+      "home_buildings": "Bâtiment de l'habitation",
+      "motor": "Véhicule motorisé",
+      "personal_accident": "Accident personnel",
+      "medical_private_health": "Médicale / Maladie privée",
+      "cancer_serious_illness": "Cancer / Maladie grave",
+      "long_term_care_supplement": "Complément pour soins de longue durée",
+      "home_fire": "Habitation / Incendie",
+      "contents": "Contenu",
+      "health": "Santé",
+      "home": "Habitation"
+    },
+    "account_type": {
+      "savings": "Épargne",
+      "joint": "Conjoint",
+      "business": "Entreprise",
+      "other": "Autre",
+      "primary_email": "Courriel principal",
+      "phone_provider": "Fournisseur de téléphonie",
+      "password_manager": "Gestionnaire de mots de passe",
+      "cloud_storage": "Stockage infonuagique",
+      "social_media": "Médias sociaux",
+      "photo_file_archive": "Archive de photos / fichiers",
+      "domain_website": "Domaine / Site Web",
+      "subscription": "Abonnement",
+      "computer_phone_tablet": "Ordinateur / Téléphone / Tablette",
+      "crypto_wallet": "Portefeuille de cryptomonnaie",
+      "banking_financial_service": "Services bancaires / financiers",
+      "cryptocurrency_wallet": "Portefeuille de cryptomonnaie",
+      "current": "Compte courant",
+      "current_savings": "Compte courant / d'épargne",
+      "time_deposit": "Dépôt à terme",
+      "banking_pension": "Services bancaires / Pension",
+      "mynaportal_e_tax_reference_only": "Mynaportal / e-Tax (référence seulement)"
+    },
+    "asset_type": {
+      "term_deposit": "Dépôt à terme",
+      "managed_fund": "Fonds géré",
+      "shares": "Actions",
+      "exchange_traded_fund": "Fonds négocié en bourse",
+      "bonds": "Obligations",
+      "investment_account": "Compte de placement",
+      "investment_property": "Immeuble de placement",
+      "business_interest": "Participation dans une entreprise",
+      "cryptoasset": "Cryptoactif",
+      "other": "Autre",
+      "principal_residence": "Résidence principale",
+      "other_real_estate": "Autre bien immobilier",
+      "rental_property": "Immeuble locatif",
+      "lease_rental": "Bail / Location",
+      "motor_vehicle": "Véhicule motorisé",
+      "boat_caravan": "Bateau / Caravane",
+      "time_deposit": "Dépôt à terme",
+      "investment_fund": "Fonds de placement",
+      "brokerage_account": "Compte de courtage",
+      "other_property": "Autre bien",
+      "boat": "Bateau",
+      "property_interest": "Droit sur un bien immobilier",
+      "lease_tenancy": "Bail / Occupation locative",
+      "real_estate": "Bien immobilier"
+    },
+    "plan_type": {
+      "other": "Autre",
+      "personal_pension_annuity": "Pension personnelle / Rente",
+      "public_service_pension": "Pension de la fonction publique",
+      "other_government_benefit": "Autre prestation gouvernementale",
+      "national_pension": "Pension nationale",
+      "employees_pension_insurance": "Assurance-pension des employés"
+    },
+    "liability_type": {
+      "mortgage": "Hypothèque",
+      "credit_card": "Carte de crédit",
+      "personal_loan": "Prêt personnel",
+      "line_of_credit": "Marge de crédit",
+      "vehicle_finance": "Financement de véhicule",
+      "business_debt": "Dette d'entreprise",
+      "other": "Autre",
+      "student_loan": "Prêt étudiant",
+      "overdraft": "Découvert",
+      "tax": "Impôt"
+    },
+    "income_type": {
+      "employment": "Emploi",
+      "business": "Entreprise",
+      "rental_income": "Revenu locatif",
+      "other": "Autre",
+      "state_pension": "Pension de l'État",
+      "national_pension": "Pension nationale",
+      "employees_pension": "Pension des employés"
+    },
+    "record_type": {
+      "other": "Autre",
+      "property_tax": "Taxe foncière",
+      "student_loan": "Prêt étudiant",
+      "paye_employer": "Retenues à la source / Employeur",
+      "stamp_duty": "Droits de timbre",
+      "national_income_tax": "Impôt national sur le revenu",
+      "inheritance_tax": "Droits successoraux",
+      "resident_tax": "Taxe de résidence",
+      "health_insurance": "Assurance maladie",
+      "municipal_services": "Services municipaux"
+    },
+    "document_type": {
+      "will": "Testament",
+      "codicil": "Codicille",
+      "enduring_power_of_attorney": "Procuration durable (mandat de protection au Québec)",
+      "trust": "Fiducie",
+      "funeral_wishes": "Volontés relatives aux funérailles",
+      "other": "Autre",
+      "birth_citizenship_certificate": "Certificat de naissance / de citoyenneté",
+      "passport": "Passeport",
+      "driver_licence_vehicle_papers": "Permis de conduire / documents du véhicule",
+      "property_title_mortgage": "Titre de propriété / hypothèque",
+      "bank_investment_statements": "Relevés bancaires / de placement",
+      "insurance_policies": "Polices d'assurance",
+      "medical_records": "Dossiers médicaux",
+      "driving_licence_vehicle_papers": "Permis de conduire / documents du véhicule",
+      "notarised_will": "Testament notarié",
+      "handwritten_will_deposit": "Testament olographe / dépôt",
+      "voluntary_guardianship_contract": "Contrat de tutelle volontaire",
+      "adult_guardianship_family_court": "Tutelle d'un adulte / ordonnance du tribunal de la famille",
+      "care_preferences_advance_care": "Préférences en matière de soins / plan de soins anticipé",
+      "birth_family_register": "Certificat de naissance / registre familial",
+      "residence_record": "Registre de résidence",
+      "my_number_notice_card": "Avis / carte My Number",
+      "residence_card": "Carte de résidence",
+      "health_insurance_eligibility": "Document d'admissibilité à l'assurance maladie",
+      "pension_record": "Dossier de pension",
+      "will_guardianship_documents": "Testament / documents de tutelle",
+      "property_housing_records": "Dossiers de propriété / d'habitation",
+      "tax_returns_notices": "Déclarations de revenus / avis"
+    },
+    "jurisdiction": {
+      "other_cross_border": "Autre / transfrontalier"
+    },
+    "account_preference": {
+      "preserve": "Conserver",
+      "close": "Fermer",
+      "memorialise_transfer": "Commémorer / transférer",
+      "review_with_family": "À examiner avec la famille",
+      "not_specified": "Non précisé"
+    },
+    "contact_type": {
+      "spouse": "Conjoint",
+      "parent": "Parent",
+      "child": "Enfant",
+      "sibling": "Frère ou sœur",
+      "friend": "Ami",
+      "doctor": "Médecin",
+      "hospital": "Hôpital",
+      "emergency_service": "Service d'urgence",
+      "neighbor": "Voisin",
+      "other": "Autre",
+      "my_doctor": "Mon médecin",
+      "others": "Autres"
+    },
+    "doc_type": {
+      "birth_certificate": "Certificat de naissance",
+      "passport": "Passeport",
+      "marriage_certificate": "Certificat de mariage",
+      "property_deed_mortgage": "Titre de propriété / hypothèque",
+      "power_of_attorney": "Procuration",
+      "educational_certificates": "Diplômes et certificats scolaires",
+      "insurance_policies": "Polices d'assurance",
+      "tax_returns": "Déclarations de revenus",
+      "medical_records": "Dossiers médicaux",
+      "other": "Autre"
+    },
+    "loan_type": {
+      "home_loan": "Prêt hypothécaire",
+      "car_loan": "Prêt auto",
+      "personal_loan": "Prêt personnel",
+      "education_loan": "Prêt étudiant",
+      "other": "Autre"
+    },
+    "role": {
+      "lawyer": "Avocat",
+      "chartered_accountant": "Comptable professionnel agréé",
+      "financial_advisor": "Conseiller financier",
+      "insurance_agent": "Agent d'assurance",
+      "other": "Autre"
+    },
+    "myna_health_registration": {
+      "registered": "Inscrit",
+      "not_applicable": "Sans objet",
+      "unknown": "Inconnu"
+    }
+  },
+  "accessGuide": {
+    "legalNotes": {
+      "item_122": "Ce guide fournit des renseignements généraux et ne constitue pas un avis juridique, fiscal, d'assurance ou financier.",
+      "item_124": "Ce guide fournit uniquement des renseignements généraux sur l'accès en cas d'urgence et ne constitue pas un avis juridique",
+      "item_126": "Mettez à jour ces renseignements au moins une fois par année ou après tout événement de vie important",
+      "item_91": "Source officielle : système My Number : https://www.digital.go.jp/en/policies/mynumber/",
+      "item_90": "Source officielle : carte My Number : https://www.kojinbango-card.go.jp/en/",
+      "item_89": "Source officielle : carte My Number comme carte d'assurance maladie : https://www.digital.go.jp/en/policies/mynumber/faq-insurance-card/",
+      "item_82": "Source officielle : Service japonais des pensions (Japan Pension Service) : https://www.nenkin.go.jp/international/english/",
+      "item_92": "Source officielle : Agence nationale des impôts (National Tax Agency), impôt sur les successions : https://www.nta.go.jp/english/taxes/others/02/15001.htm",
+      "item_81": "Source officielle : tribunaux du Japon (Japan Courts) : https://www.courts.go.jp/english/",
+      "item_19": "Numéros d'urgence : Agence nationale de la police du Japon (Japan National Police Agency) : https://www.npa.go.jp/english/"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "usefulFor": {
+          "item_17": "Fournisseurs de soins de santé",
+          "item_26": "Représentants légaux",
+          "item_27": "Professionnels de la santé",
+          "item_13": "Organismes gouvernementaux",
+          "item_12": "Institutions financières",
+          "item_06": "Banques et fournisseurs de régimes de retraite",
+          "item_28": "Bureaux municipaux"
+        },
+        "firstActions": {
+          "item_01": "Vérifier les identifiants par rapport aux documents officiels",
+          "item_03": "Vérifier les noms et l'adresse par rapport aux documents officiels"
+        },
+        "criticalFields": {
+          "item_06": "Nom légal complet",
+          "item_03": "Date de naissance",
+          "item_19": "Numéro de téléphone principal",
+          "item_05": "Adresse courriel"
+        }
+      },
+      "emergencyContacts": {
+        "usefulFor": {
+          "item_06": "Famille",
+          "item_01": "Intervenants d'urgence",
+          "item_10": "Fournisseurs de soins de santé",
+          "item_03": "Liquidateurs et mandataires",
+          "item_11": "Personnel de l'hôpital",
+          "item_07": "Membres de la famille",
+          "item_13": "Représentants légaux",
+          "item_09": "Fournisseurs de soins de santé",
+          "item_17": "Whānau et famille",
+          "item_05": "Liquidateurs et tuteurs"
+        },
+        "firstActions": {
+          "item_02": "Confirmer que chaque personne sait qu'elle figure sur la liste",
+          "item_22": "Vérifier les numéros de téléphone et les adresses courriel",
+          "item_06": "Communiquer immédiatement avec la personne-ressource principale en cas d'urgence au besoin",
+          "item_13": "Repérer les nominations juridiques distinctes lorsqu'une autorisation est nécessaire"
+        },
+        "criticalFields": {
+          "item_07": "Lien de parenté",
+          "item_03": "Nom",
+          "item_05": "Numéro de téléphone",
+          "item_08": "Rôle / instructions",
+          "item_02": "Type de contact",
+          "item_04": "N° de téléphone"
+        }
+      },
+      "healthAndCareInformation": {
+        "usefulFor": {
+          "item_01": "Personnel ambulancier et hospitalier",
+          "item_11": "Médecin de famille et équipes de soins",
+          "item_04": "Famille et décideurs désignés",
+          "item_03": "Intervenants d'urgence",
+          "item_02": "Cliniques et hôpitaux",
+          "item_08": "Membres de la famille et représentants aux soins"
+        },
+        "firstActions": {
+          "item_21": "Informer les cliniciens des allergies connues et des médicaments actuels",
+          "item_22": "Informer les cliniciens des allergies et des médicaments connus",
+          "item_20": "Informer les cliniciens des allergies et des médicaments actuels"
+        },
+        "criticalFields": {
+          "item_05": "Médecin de famille / cabinet médical",
+          "item_09": "Problèmes de santé connus",
+          "item_01": "Allergies et réactions",
+          "item_02": "Médicaments actuels",
+          "item_10": "Clinique habituelle / fournisseur de soins de santé",
+          "item_07": "Assureur / fournisseur d'assurance maladie"
+        }
+      },
+      "insuranceDetails": {
+        "usefulFor": {
+          "item_09": "Assureurs et équipes de règlement des sinistres",
+          "item_04": "Exécuteurs testamentaires et bénéficiaires",
+          "item_07": "Membres du ménage",
+          "item_06": "Facturation hospitalière",
+          "item_08": "Agents d'assurance",
+          "item_05": "Membres de la famille",
+          "item_10": "Exécuteurs testamentaires légaux",
+          "item_03": "Employeurs"
+        },
+        "firstActions": {
+          "item_18": "Trouver les conditions particulières des polices en vigueur et les personnes-ressources pour les réclamations",
+          "item_25": "Repérer les documents originaux des polices et les numéros de membre",
+          "item_09": "Vérifier les limites de garantie et les procédures de réclamation de chaque fournisseur",
+          "item_02": "Se renseigner sur les preuves et les exigences de réclamation",
+          "item_15": "Confirmer l'état de la police et les renseignements sur les bénéficiaires auprès de chaque assureur"
+        },
+        "criticalFields": {
+          "item_02": "Type de garantie",
+          "item_05": "Assureur / fournisseur",
+          "item_09": "Référence de la police / du membre",
+          "item_01": "Personne-ressource pour les réclamations",
+          "item_08": "Nom du titulaire de la police",
+          "item_12": "Fournisseur",
+          "item_10": "N° de police",
+          "item_04": "Type d'assurance"
+        }
+      },
+      "bankAccounts": {
+        "usefulFor": {
+          "item_04": "Banques et caisses populaires",
+          "item_02": "Représentants autorisés",
+          "item_07": "Gestion des factures du ménage",
+          "item_05": "Banques et institutions financières"
+        },
+        "firstActions": {
+          "item_04": "Confirmer auprès de la banque les titulaires du compte et les pouvoirs",
+          "item_16": "Utiliser la procédure de décès du fournisseur",
+          "item_05": "Confirmer auprès de la banque les titulaires du compte et les pouvoirs",
+          "item_15": "Utiliser la procédure de décès de la banque",
+          "item_02": "Confirmer auprès de la banque les renseignements sur le titulaire du compte et les pouvoirs"
+        },
+        "criticalFields": {
+          "item_05": "Banque / caisse populaire",
+          "item_01": "Numéro de compte",
+          "item_03": "Titulaire du compte / notes sur les pouvoirs",
+          "item_06": "Banque / institution financière",
+          "item_09": "Nom / code de la succursale"
+        }
+      },
+      "savingsAndInvestments": {
+        "usefulFor": {
+          "item_03": "Exécuteurs testamentaires ou administrateurs",
+          "item_02": "Banques, courtiers et registres",
+          "item_12": "Conseillers fiscaux et financiers",
+          "item_01": "Banques et courtiers"
+        },
+        "firstActions": {
+          "item_08": "Confirmer auprès des fournisseurs la propriété et les valeurs actuelles",
+          "item_04": "Vérifier le traitement fiscal et les bénéficiaires avant tout transfert ou toute vente",
+          "item_05": "Vérifier le traitement fiscal et les bénéficiaires avant tout transfert ou toute vente",
+          "item_12": "Conserver les relevés et les dates d'évaluation",
+          "item_01": "Vérifier la dévolution du compte et le traitement fiscal avant tout transfert ou toute vente"
+        },
+        "criticalFields": {
+          "item_12": "Type d'actif",
+          "item_16": "Fournisseur / institution",
+          "item_02": "Référence du compte / de l'avoir"
+        }
+      },
+      "pensionsAndGovernmentBenefits": {
+        "usefulFor": {
+          "item_03": "Personnes à charge et bénéficiaires"
+        },
+        "criticalFields": {
+          "item_06": "Type de régime / de prestation"
+        }
+      },
+      "propertyAndVehicles": {
+        "usefulFor": {
+          "item_02": "Exécuteurs testamentaires et administrateurs",
+          "item_08": "Prêteurs et assureurs",
+          "item_09": "Bureaux municipaux"
+        },
+        "firstActions": {
+          "item_01": "Vérifier l'assurance et les services essentiels avant de modifier les arrangements",
+          "item_04": "Confirmer auprès de l'autorité compétente les exigences relatives à la propriété et au transfert",
+          "item_15": "Repérer les titres de propriété, baux, prêts et documents d'immatriculation"
+        },
+        "criticalFields": {
+          "item_01": "Adresse / description",
+          "item_04": "Propriétaire(s) / propriété",
+          "item_08": "Référence du titre / de l'immatriculation",
+          "item_03": "Hypothèque / privilège / prêteur"
+        }
+      },
+      "loansAndLiabilities": {
+        "usefulFor": {
+          "item_05": "Exécuteurs testamentaires et administrateurs",
+          "item_10": "Prêteurs et créanciers",
+          "item_08": "Planification de la trésorerie du ménage",
+          "item_01": "Banques et créanciers",
+          "item_09": "Planification financière du ménage"
+        },
+        "firstActions": {
+          "item_10": "Communiquer avec les créanciers par les voies officielles",
+          "item_09": "Confirmer qui est responsable avant de payer ou d'annuler",
+          "item_04": "Demander si une assurance ou une garantie a une incidence sur le solde",
+          "item_05": "Demander si une assurance ou des garanties ont une incidence sur le solde"
+        },
+        "criticalFields": {
+          "item_13": "Type de dette",
+          "item_12": "Prêteur / créancier",
+          "item_11": "Emprunteur(s) / garant"
+        }
+      },
+      "employmentAndIncome": {
+        "usefulFor": {
+          "item_04": "Ressources humaines et paie de l'employeur",
+          "item_19": "Représentants fiscaux",
+          "item_05": "Employeurs et paie",
+          "item_18": "Conseillers fiscaux"
+        },
+        "firstActions": {
+          "item_02": "Se renseigner auprès des employeurs sur la dernière paie et l'assurance collective",
+          "item_04": "Vérifier le maintien des prestations ou les demandes de prestations de survivant",
+          "item_03": "Se renseigner auprès des employeurs sur le dernier salaire et l'assurance collective",
+          "item_01": "Se renseigner auprès des employeurs sur la dernière paie et toute assurance collective",
+          "item_08": "Vérifier auprès de l'organisme concerné le maintien de la pension ou des prestations",
+          "item_17": "Conserver les dossiers de retenues et d'emploi"
+        },
+        "criticalFields": {
+          "item_04": "Type de revenu / de prestation",
+          "item_01": "Employeur / organisme payeur",
+          "item_03": "Personne-ressource RH / paie / réclamations"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "firstActions": {
+          "item_20": "Utiliser les services officiels et confirmer les obligations de déclaration en vigueur",
+          "item_03": "Conserver en lieu sûr les dossiers fiscaux et la correspondance",
+          "item_16": "Utiliser les voies officielles et confirmer les obligations de déclaration en vigueur",
+          "item_04": "Conserver en lieu sûr les dossiers fiscaux",
+          "item_05": "Conserver en lieu sûr les déclarations de revenus et les avis"
+        },
+        "criticalFields": {
+          "item_03": "Type de dossier",
+          "item_01": "Autorité / fournisseur",
+          "item_04": "Numéro de référence",
+          "item_05": "Emplacement des déclarations / de la correspondance"
+        },
+        "usefulFor": {
+          "item_14": "Administrations locales",
+          "item_29": "Conseillers fiscaux",
+          "item_18": "Bureaux municipaux"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "usefulFor": {
+          "item_08": "Exécuteurs testamentaires et administrateurs",
+          "item_10": "Tribunal de la famille et professionnels de la tutelle",
+          "item_17": "Notaires et avocats"
+        },
+        "criticalFields": {
+          "item_01": "Document / arrangement",
+          "item_11": "Emplacement de l'original / de la copie enregistrée",
+          "item_03": "Exécuteur testamentaire / mandataire / représentant",
+          "item_13": "Avocat / conseiller",
+          "item_06": "Exécuteur testamentaire / tuteur / représentant",
+          "item_10": "Notaire / avocat / conseiller"
+        },
+        "firstActions": {
+          "item_15": "Repérer le testament signé ou le contrat de tutelle",
+          "item_04": "Confirmer toute nomination de tuteur ou ordonnance du tribunal auprès du tribunal de la famille compétent",
+          "item_21": "Obtenir des conseils juridiques japonais pour l'administration de la succession ou les questions transfrontalières"
+        }
+      },
+      "importantDocuments": {
+        "usefulFor": {
+          "item_06": "Famille",
+          "item_03": "Exécuteurs testamentaires et administrateurs",
+          "item_10": "Institutions financières et conseillers",
+          "item_02": "Exécuteurs testamentaires de la succession",
+          "item_01": "Mandataires",
+          "item_08": "Membres de la famille",
+          "item_09": "Conseillers financiers",
+          "item_11": "Fournisseurs de soins de santé et conseillers"
+        },
+        "firstActions": {
+          "item_08": "Sécuriser les originaux et vérifier les versions à jour",
+          "item_12": "Indiquer au représentant approprié où les documents sont conservés",
+          "item_09": "Ne communiquer l'emplacement des documents qu'aux personnes de confiance",
+          "item_06": "Repérer et sécuriser immédiatement tous les documents originaux",
+          "item_02": "Confirmer que les testaments, les procurations et les titres de propriété sont à jour",
+          "item_11": "Conserver des copies à plusieurs endroits sûrs, dans la mesure du possible",
+          "item_13": "Indiquer au représentant autorisé où les documents sont conservés",
+          "item_10": "Ne communiquer les emplacements qu'aux personnes de confiance"
+        },
+        "criticalFields": {
+          "item_01": "Type de document",
+          "item_02": "Emplacement",
+          "item_04": "Qui peut aider à le retrouver",
+          "item_03": "Rangement sécurisé"
+        }
+      },
+      "digitalAccountsAndDevices": {
+        "usefulFor": {
+          "item_01": "Contacts pour l'héritage numérique",
+          "item_02": "Exécuteurs testamentaires",
+          "item_05": "Fournisseurs de services"
+        },
+        "firstActions": {
+          "item_07": "Utiliser le processus officiel de succession ou de décès de chaque fournisseur",
+          "item_08": "Utiliser l'accès d'urgence du gestionnaire de mots de passe plutôt que d'inscrire des informations secrètes dans cette exportation",
+          "item_02": "Sécuriser les appareils et ne pas contourner les contrôles des comptes",
+          "item_06": "Utiliser le processus officiel de décès ou de succession de chaque fournisseur"
+        },
+        "criticalFields": {
+          "item_03": "Fournisseur / Description",
+          "item_01": "Identifiant du compte (pas le mot de passe)",
+          "item_04": "Méthode de récupération / d'authentification multifacteur",
+          "item_02": "Contact pour l'héritage numérique / Personne de confiance"
+        }
+      },
+      "additionalDetails": {
+        "usefulFor": {
+          "item_10": "Proches de confiance",
+          "item_04": "Exécuteurs testamentaires",
+          "item_09": "Conseillers professionnels",
+          "item_02": "Toutes les parties",
+          "item_08": "Personnel médical",
+          "item_07": "Représentants légaux"
+        },
+        "firstActions": {
+          "item_06": "Garder les notes à jour et sans information secrète",
+          "item_08": "Renvoyer à des documents officiels ou à un gestionnaire d'identifiants sécurisé au besoin",
+          "item_10": "Lire attentivement toutes les notes"
+        },
+        "criticalFields": {
+          "item_01": "Notes supplémentaires"
+        }
+      },
+      "bankDetails": {
+        "usefulFor": {
+          "item_01": "Exécuteurs testamentaires de la succession",
+          "item_03": "Conseillers financiers",
+          "item_02": "Membres de la famille",
+          "item_05": "Représentants légaux"
+        },
+        "firstActions": {
+          "item_11": "Vérifier les titulaires de compte et les signataires autorisés"
+        },
+        "criticalFields": {
+          "item_04": "Nom de la banque",
+          "item_01": "N° de compte"
+        }
+      },
+      "pensionsAndPublicBenefits": {
+        "criticalFields": {
+          "item_05": "Régime / Type de prestation",
+          "item_04": "Référence du participant / de la demande",
+          "item_06": "Régime / Administrateur",
+          "item_07": "Notes sur le survivant / bénéficiaire"
+        },
+        "usefulFor": {
+          "item_01": "Employeurs et administrateurs de régimes de retraite",
+          "item_07": "Survivants et personnes à charge"
+        }
+      }
+    },
+    "generalGuidance": {
+      "fileStructure": {
+        "item_11": "Le fichier ZIP d'exportation peut contenir un tableur, des fichiers PDF et ce guide d'accès.",
+        "item_13": "Traitez chaque fichier comme confidentiel; il peut contenir des références d'identité, de santé, financières et juridiques.",
+        "item_16": "Votre trousse d'urgence est regroupée dans un seul fichier ZIP",
+        "item_04": "Classeur Excel (.xlsx) - Tableur modifiable contenant toutes vos informations",
+        "item_08": "Documents PDF - Fichiers en lecture seule faciles à imprimer et à partager",
+        "item_12": "Ce guide d'accès - Instructions complètes pour utiliser votre trousse d'urgence",
+        "item_01": "Tous les fichiers sont protégés par mot de passe pour votre sécurité (si cette option est activée)"
+      },
+      "dataAccess": {
+        "item_03": "Extrayez les fichiers dans un emplacement privé et chiffré, et conservez une sauvegarde intacte.",
+        "item_14": "Ne partagez qu'avec des personnes de confiance autorisées; un lien de parenté ne donne pas à lui seul un accès légal.",
+        "item_15": "Conservez les identifiants dans un gestionnaire de mots de passe réputé doté d'une fonction d'accès d'urgence, et non dans cette exportation.",
+        "item_21": "Windows : Cliquez avec le bouton droit sur le fichier ZIP et choisissez Extraire tout",
+        "item_08": "Mac : Double-cliquez sur le fichier ZIP pour l'extraire automatiquement",
+        "item_11": "Enregistrez les fichiers extraits dans un emplacement sûr et facile à retenir",
+        "item_02": "Envisagez une sauvegarde infonuagique chiffrée, par exemple OneDrive, Google Drive ou iCloud",
+        "item_06": "Conservez des copies de secours sur une clé USB chiffrée ou un appareil mobile sécurisé"
+      },
+      "securityTips": {
+        "item_30": "Utilisez un stockage chiffré et des canaux sécurisés pour les documents sensibles.",
+        "item_20": "Révisez après tout événement important de la vie et au moins une fois par année; supprimez de façon sécuritaire les copies périmées.",
+        "item_24": "Ne partagez des documents personnels que par des canaux chiffrés",
+        "item_01": "Évitez d'envoyer des renseignements sensibles par courriel ordinaire",
+        "item_31": "Utilisez des applications de messagerie sécurisées comme Signal ou WhatsApp au besoin",
+        "item_22": "Supprimez de façon sécuritaire les anciennes versions de documents et les sauvegardes",
+        "item_27": "Activez l'authentification à deux facteurs partout où c'est possible",
+        "item_26": "Conservez les documents juridiques originaux dans un endroit sûr ou une chambre forte professionnelle",
+        "item_08": "Conservez des copies numériques et physiques dans des emplacements sécurisés distincts",
+        "item_10": "N'inscrivez jamais dans l'exportation les NIP de la carte My Number, les mots de passe, les identifiants e-Tax, les codes d'authentification ou les clés de récupération."
+      }
+    },
+    "sectionHeaders": {
+      "quickStart": "Démarrage rapide : quoi faire MAINTENANT",
+      "emergencyServices": "Coordonnées des services d'urgence",
+      "fileStructure": "Comprendre vos fichiers",
+      "sectionGuide": "Guide section par section",
+      "emergencyContacts": "Vos contacts d'urgence",
+      "legalSecurity": "Notes juridiques et de sécurité"
+    },
+    "subsections": {
+      "whatsInZip": "Que contient le fichier ZIP?",
+      "howToAccess": "Comment accéder à vos données",
+      "howToUseEachSection": "Comment utiliser chaque section",
+      "importantNotes": "Notes importantes",
+      "securityBestPractices": "Bonnes pratiques de sécurité",
+      "legalConsiderations": "Considérations juridiques - {{country}}"
+    },
+    "boxTitles": {
+      "criticalFirstMinutes": "CRITIQUE : les 30 premières minutes",
+      "emergencyNumbers": "Numéros d'urgence - {{country}}",
+      "contactsFromData": "Contacts tirés de vos données",
+      "disclaimer": "Avis de non-responsabilité"
+    },
+    "labels": {
+      "whoNeedsThis": "Qui en a besoin :",
+      "firstActions": "Premières mesures :",
+      "criticalFields": "Champs essentiels :"
+    },
+    "descriptions": {
+      "zipFileContents": "Votre trousse d'urgence contient plusieurs formats de fichiers pour assurer l'accessibilité en toute situation.",
+      "accessSteps": "Suivez ces étapes pour accéder en toute sécurité à vos documents d'urgence et les gérer.",
+      "sectionPurpose": "Chaque section de votre formulaire a un objectif précis. Voici ce que vous devez savoir sur chacune.",
+      "verifyContacts": "Vérifiez que ces contacts sont à jour. Mettez le formulaire à jour si des renseignements ont changé.",
+      "securityGuidelines": "Protégez vos renseignements sensibles en suivant ces consignes de sécurité.",
+      "legalNotes": "Notes juridiques importantes propres à votre pays et à votre juridiction."
+    },
+    "defaults": {
+      "quickStart": [
+        "S'il s'agit d'une urgence médicale, appelez immédiatement les services d'urgence",
+        "Repérez le fichier ZIP téléchargé sur votre ordinateur",
+        "Extrayez tous les fichiers dans un emplacement sûr et facile à retrouver",
+        "Ouvrez les fichiers PDF pour une consultation rapide",
+        "Communiquez avec les contacts d'urgence indiqués dans ce guide",
+        "Gardez tous les documents en sécurité - ne les partagez qu'avec des personnes de confiance"
+      ],
+      "fileStructure": [
+        "Votre téléchargement contient un fichier ZIP renfermant plusieurs documents",
+        "Fichier Excel (.xlsx) - Tableur modifiable contenant toutes vos données",
+        "Fichiers PDF - Documents en lecture seule faciles à partager",
+        "Ce guide d'accès - Instructions pour tout utiliser"
+      ],
+      "dataAccess": [
+        "Extrayez le fichier ZIP à l'aide des outils intégrés (clic droit > Extraire)",
+        "Enregistrez les fichiers extraits dans un emplacement sûr et facile à retenir",
+        "Envisagez de faire une sauvegarde dans un service infonuagique sécurisé",
+        "Protégez par mot de passe les dossiers contenant des données sensibles",
+        "Communiquez l'information d'accès à au moins une personne de confiance"
+      ],
+      "securityTips": [
+        "Conservez ce document dans un endroit sûr",
+        "Ne le partagez qu'avec des membres de la famille et des représentants légaux de confiance",
+        "N'envoyez jamais de documents complets par courriel non chiffré",
+        "Utilisez des applications de messagerie sécurisées ou des services de partage de fichiers chiffrés",
+        "Supprimez de façon sécuritaire ou déchiquetez les copies périmées"
+      ],
+      "legalNotes": [
+        "Ce guide est destiné uniquement à l'accès en cas d'urgence",
+        "Consultez des professionnels du droit pour la planification successorale",
+        "Vérifiez la conformité avec la réglementation locale",
+        "Mettez à jour les renseignements régulièrement (au moins une fois par année)",
+        "Envisagez de faire enregistrer les documents importants auprès des autorités juridiques"
+      ],
+      "disclaimer": [
+        "Ce guide fournit uniquement des renseignements généraux et ne constitue pas un avis juridique.",
+        "Consultez des professionnels qualifiés pour obtenir des conseils juridiques, financiers ou médicaux précis.",
+        "Examinez et mettez à jour régulièrement votre trousse d'urgence pour en assurer l'exactitude."
+      ],
+      "noContactsFound": "Aucune personne-ressource en cas d'urgence trouvée dans les données du formulaire",
+      "sectionDescription": "Section des renseignements importants",
+      "sectionBullets": [
+        "Passez en revue tous les renseignements de cette section",
+        "Mettez à jour au besoin",
+        "Partagez avec les parties concernées"
+      ]
+    }
+  },
+  "recoveryRoadmap": {
+    "meta": {
+      "version": "1.0"
+    },
+    "quickReference": {
+      "probate": {
+        "reviewStatus": "needs-legal-review"
+      },
+      "estateAdminChecklist": {
+        "keyNote": "Tenez un registre écrit et conservez des copies de chaque dépôt et de chaque communication."
+      },
+      "healthInsurance": {
+        "url": "https://www.digital.go.jp/en/policies/mynumber/faq-insurance-card/"
+      },
+      "inheritanceTax": {
+        "note": "Vérifiez les règles de déclaration en vigueur de l'Agence nationale des impôts (National Tax Agency) et consultez un fiscaliste selon la situation de la succession.",
+        "url": "https://www.nta.go.jp/english/taxes/others/02/15001.htm"
+      }
+    }
+  },
+  "app": {
+    "title": "Onter",
+    "tagline": "Organisez-vous aujourd'hui. Protégez votre famille demain.",
+    "viewSource": "Faites confiance, mais vérifiez : code source sur GitHub",
+    "language": "Langue",
+    "languageChangeFailed": "Impossible de changer la langue de l'application.",
+    "theme": "Thème de couleur",
+    "themeOptions": {
+      "blue": "Bleu",
+      "red": "Rouge",
+      "green": "Vert"
+    }
+  },
+  "errorBoundary": {
+    "title": "Oups! Une erreur est survenue",
+    "description": "Nous avons rencontré une erreur inattendue. Vos données sont en sécurité dans votre navigateur. Vous pouvez essayer d'actualiser la page ou communiquer avec le soutien si le problème persiste.",
+    "details": "Détails de l'erreur (développement seulement)",
+    "tryAgain": "Réessayer",
+    "reload": "Recharger la page"
+  },
+  "introduction": {
+    "welcome": "Bienvenue à ",
+    "privacy": {
+      "title": "Sécurité axée sur la confidentialité",
+      "features": {
+        "localStorage": "Toutes vos données restent privées sur votre appareil",
+        "noServer": "Aucune donnée n'est envoyée à un serveur ou à un tiers",
+        "autoDelete": "Les données sont automatiquement effacées après 24 heures pour une confidentialité accrue",
+        "noCloud": "Aucun stockage infonuagique, aucun suivi caché",
+        "offline": "Fonctionne entièrement hors ligne"
+      }
+    },
+    "country": {
+      "label": "Sélectionnez votre pays",
+      "description": "Choisissez votre pays pour charger les champs de formulaire appropriés",
+      "search": "Rechercher des pays",
+      "noResults": "Aucun pays trouvé"
+    },
+    "start": {
+      "title": "Choisissez comment commencer",
+      "resumeSession": "Reprendre la dernière session",
+      "resumeDescription": "Poursuivez là où vous vous êtes arrêté",
+      "lastSaved": "Dernière sauvegarde : il y a {{time}}",
+      "manualEntry": "Saisir les données manuellement",
+      "downloadTemplate": "Télécharger le modèle",
+      "importExcel": "Importer un fichier Excel",
+      "fileSelected": "✓ Fichier sélectionné",
+      "importContinue": "Importer et continuer",
+      "selectedFile": "Sélectionné : {{filename}}",
+      "fileSize": "{{size}} Ko",
+      "confirmClear": {
+        "title": "Effacer les données existantes?",
+        "message": "Vous avez déjà des données sauvegardées pour ce pays. Repartir à zéro supprimera définitivement les renseignements sauvegardés pour ce pays. Les sessions sauvegardées pour les autres pays seront conservées.",
+        "confirm": "Oui, repartir à zéro",
+        "cancel": "Annuler"
+      }
+    },
+    "howItWorks": {
+      "title": "Comment ça fonctionne :",
+      "description": "Vos renseignements restent sur votre appareil, jamais sur nos serveurs. Aucun accès par des tiers, aucun suivi caché et un nettoyage automatique des données après 24 heures pour plus de sécurité."
+    },
+    "errors": {
+      "selectFile": "Veuillez sélectionner un fichier à importer",
+      "templateFailed": "Échec de la génération du modèle. Veuillez réessayer.",
+      "importFailed": "Échec de l'importation du fichier Excel",
+      "clearFailed": "Échec de l'effacement des données sauvegardées. Veuillez réessayer.",
+      "loadFailed": "Échec de la vérification des données sauvegardées. Veuillez réessayer."
+    }
+  },
+  "formStepper": {
+    "loading": "Chargement de la configuration du formulaire...",
+    "loadingDescription": "Veuillez patienter pendant que nous chargeons le formulaire pour {{country}}",
+    "progress": "Progression : {{completed}}/{{total}}",
+    "saving": "Enregistrement...",
+    "saved": "Enregistré {{time}}",
+    "sections": "Sections du formulaire",
+    "header": {
+      "backToHome": "Retourner à l'accueil"
+    },
+    "stats": {
+      "completed": "Terminées",
+      "skipped": "Ignorées",
+      "remaining": "Restantes"
+    },
+    "navigation": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "skip": "Ignorer",
+      "exportData": "Exporter les données"
+    },
+    "success": {
+      "title": "Réussite!",
+      "message": "Les données ont été exportées avec succès! Les données sauvegardées pour ce pays ont été effacées de votre navigateur."
+    },
+    "export": {
+      "title": "Exporter vos données",
+      "warning": {
+        "title": "Important : les données seront effacées",
+        "message": "Après l'exportation, les données sauvegardées pour ce pays seront automatiquement supprimées du navigateur par mesure de sécurité. Les sessions sauvegardées pour les autres pays seront conservées. Assurez-vous d'enregistrer le fichier Excel téléchargé dans un endroit sûr."
+      },
+      "stats": {
+        "totalSections": "Nombre total de sections :",
+        "completed": "Terminées :",
+        "skipped": "Ignorées :"
+      },
+      "cancel": "Annuler",
+      "confirm": "Télécharger le fichier Excel et effacer les données",
+      "error": {
+        "title": "Échec de l'exportation",
+        "defaultMessage": "Échec de l'exportation des données. Veuillez réessayer."
+      }
+    },
+    "stepLabel": "Étape {{current}} de {{total}}",
+    "stepStatus": {
+      "completed": "Terminée",
+      "skipped": "Ignorée"
+    },
+    "validation": {
+      "title": "Erreurs de validation",
+      "message": "Veuillez corriger les erreurs suivantes avant de continuer :",
+      "rowError": "Ligne {{row}} : {{error}}",
+      "minimumRowsOne": "Cette section exige au moins {{min}} entrée complète",
+      "minimumRowsOther": "Cette section exige au moins {{min}} entrées complètes",
+      "complexRowError": "{{section}} - Ligne {{row}} : {{error}}",
+      "complexMinimumRowsOne": "{{section}} : exige au moins {{min}} entrée complète",
+      "complexMinimumRowsOther": "{{section}} : exige au moins {{min}} entrées complètes"
+    },
+    "skip": {
+      "title": "Ignorer cette section?",
+      "warning": {
+        "title": "Vous avez saisi des données dans cette section",
+        "message": "En ignorant cette section, vous passerez à la suivante, mais les données saisies seront sauvegardées et vous pourrez revenir les compléter plus tard."
+      },
+      "info": {
+        "dataSaved": "Vos données seront sauvegardées automatiquement",
+        "canReturn": "Vous pouvez revenir en tout temps à partir de la barre latérale"
+      },
+      "cancel": "Continuer la modification",
+      "confirm": "Ignorer la section"
+    }
+  },
+  "table": {
+    "actions": "Actions",
+    "entry": "Entrée",
+    "noEntries": "Aucune entrée pour le moment. Cliquez sur « Ajouter une ligne » pour commencer.",
+    "addRow": "Ajouter une ligne",
+    "addRowWithCount": "Ajouter une ligne ({{current}}/{{max}})",
+    "maxRowsReached": "Nombre maximal de lignes atteint",
+    "minRowsRequired": "Minimum de {{min}} ligne(s) requis",
+    "removeRow": "Supprimer la ligne",
+    "completeCurrentRow": "Remplissez d'abord la ligne en cours"
+  },
+  "validation": {
+    "required": "Obligatoire",
+    "minLength": "Min. {{min}} caractères",
+    "maxLength": "Max. {{max}} caractères",
+    "minValue": "Min. {{min}}",
+    "maxValue": "Max. {{max}}",
+    "invalidFormat": "Format invalide",
+    "fieldRequired": "{{field}} est obligatoire",
+    "fieldMinLength": "{{field}} doit contenir au moins {{min}} caractères",
+    "fieldMaxLength": "{{field}} ne doit pas dépasser {{max}} caractères",
+    "fieldMinValue": "{{field}} doit être d'au moins {{min}}",
+    "fieldMaxValue": "{{field}} ne doit pas dépasser {{max}}",
+    "fieldInvalidFormat": "Le format de {{field}} est invalide"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "yes": "Oui",
+    "no": "Non"
+  },
+  "pdf": {
+    "field": "Champ",
+    "value": "Valeur",
+    "page": "Page {{current}} de {{total}}"
+  }
+}

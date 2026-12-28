@@ -1,1 +1,1263 @@
-{}
+{
+  "countryName": "Canada",
+  "forms": {
+    "personalDetails": {
+      "description": "Renseignements d'identité et coordonnées pour l'administration familiale, médicale, financière et gouvernementale. Le NAS et les renseignements de la carte d'assurance maladie sont sensibles; ne les consignez que lorsque c'est utile.",
+      "fields": {
+        "full_name": {
+          "placeholder": "Nom légal complet"
+        },
+        "sin": {
+          "label": "Numéro d'assurance sociale (NAS)",
+          "placeholder": "123 456 789",
+          "errors": {
+            "pattern": "Le NAS doit contenir 9 chiffres, avec ou sans espaces"
+          }
+        },
+        "health_card_no": {
+          "label": "Numéro de carte d'assurance maladie provinciale / territoriale (le cas échéant)",
+          "placeholder": "Numéro de carte d'assurance maladie provinciale ou territoriale (les formats varient)"
+        },
+        "blood_group": {
+          "errors": {
+            "default": "Sélectionnez une valeur de la liste ou Inconnu"
+          }
+        },
+        "passport_no": {
+          "label": "N° de passeport",
+          "placeholder": "Numéro de passeport ou s.o.",
+          "errors": {
+            "pattern": "Le numéro de passeport doit contenir de 6 à 9 caractères alphanumériques"
+          }
+        },
+        "drivers_license_no": {
+          "label": "Permis de conduire / carte d'identité provinciale",
+          "placeholder": "Numéro de permis ou de carte d'identité",
+          "errors": {
+            "pattern": "Le numéro de permis ou de carte d'identité doit contenir de 5 à 20 caractères alphanumériques"
+          }
+        },
+        "phone": {
+          "placeholder": "+1 416-555-0123 ou (416) 555-0123",
+          "errors": {
+            "required": "Le numéro de téléphone principal est obligatoire"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.com",
+          "errors": {
+            "pattern": "Veuillez saisir une adresse courriel valide"
+          }
+        },
+        "residential_address": {
+          "label": "Adresse résidentielle",
+          "placeholder": "Adresse municipale, ville, province ou territoire, code postal"
+        },
+        "province_territory": {
+          "label": "Province ou territoire"
+        },
+        "postal_code": {
+          "label": "Code postal (si connu)",
+          "placeholder": "A1A 1A1",
+          "errors": {
+            "pattern": "Saisissez un code postal canadien ou laissez le champ vide"
+          }
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "Ajoutez des personnes-ressources à joindre en cas d'urgence",
+      "columns": {
+        "contact_type": {
+          "label": "Type de personne-ressource"
+        },
+        "name": {
+          "placeholder": "Nom de la personne-ressource",
+          "errors": {
+            "required": "Le nom doit comporter entre 2 et 100 caractères",
+            "minLength": "Le nom doit comporter entre 2 et 100 caractères",
+            "maxLength": "Le nom doit comporter entre 2 et 100 caractères"
+          }
+        },
+        "phone": {
+          "label": "N° de téléphone",
+          "placeholder": "+1 416-555-0123 ou format de téléphone local",
+          "errors": {
+            "required": "Le numéro de téléphone de la personne-ressource est obligatoire"
+          }
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "Assurances privées, collectives d'employeur, habitation et autres polices d'assurance. La couverture publique d'assurance maladie provinciale ou territoriale n'est pas une police d'assurance privée.",
+      "columns": {
+        "insured_name": {
+          "label": "Nom du titulaire de la police",
+          "placeholder": "Nom de la personne assurée",
+          "errors": {
+            "required": "Le nom du titulaire de la police est obligatoire"
+          }
+        },
+        "insurance_type": {
+          "label": "Type d'assurance",
+          "errors": {
+            "required": "Veuillez sélectionner le type d'assurance"
+          }
+        },
+        "provider": {
+          "label": "Fournisseur",
+          "placeholder": "Compagnie d'assurance",
+          "errors": {
+            "required": "Le fournisseur est obligatoire"
+          }
+        },
+        "policy_no": {
+          "label": "N° de police",
+          "placeholder": "Numéro de police",
+          "errors": {
+            "required": "Le numéro de police est obligatoire"
+          }
+        },
+        "member_id": {
+          "label": "ID de membre / de groupe"
+        },
+        "premium_amount": {
+          "label": "Prime et fréquence (facultatif)",
+          "placeholder": "Par exemple, montant et fréquence mensuelle / annuelle"
+        },
+        "due_date": {
+          "label": "Date de renouvellement / d'examen (facultatif)"
+        }
+      }
+    },
+    "bankDetails": {
+      "description": "Comptes bancaires et de caisse populaire canadiens. Les numéros d'institution et de succursale (transit) comptent habituellement 3 et 5 chiffres; le format des numéros de compte varie selon l'institution.",
+      "columns": {
+        "holder_name": {
+          "label": "Nom du titulaire du compte",
+          "placeholder": "Nom figurant sur le compte",
+          "errors": {
+            "required": "Le nom du titulaire du compte est obligatoire"
+          }
+        },
+        "institution_no": {
+          "label": "N° d'institution",
+          "placeholder": "Numéro d'institution à 3 chiffres",
+          "errors": {
+            "required": "Le numéro d'institution doit contenir 3 chiffres",
+            "pattern": "Le numéro d'institution doit contenir 3 chiffres"
+          }
+        },
+        "transit_no": {
+          "label": "N° de transit",
+          "placeholder": "Numéro de transit à 5 chiffres",
+          "errors": {
+            "required": "Le numéro de transit doit contenir 5 chiffres",
+            "pattern": "Le numéro de transit doit contenir 5 chiffres"
+          }
+        },
+        "account_no": {
+          "label": "N° de compte",
+          "errors": {
+            "required": "Le numéro de compte est obligatoire"
+          }
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "Endroit où vous conservez vos documents juridiques et personnels importants",
+      "columns": {
+        "location": {
+          "placeholder": "Lieu de conservation",
+          "errors": {
+            "required": "L'emplacement est obligatoire"
+          }
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "Renseignements facultatifs sur les soins à l'intention de la famille et des professionnels de la santé. Le groupe sanguin ne doit être consigné que s'il est confirmé par un dossier médical fiable.",
+      "fields": {
+        "primary_care_provider": {
+          "label": "Médecin de famille / clinique de soins primaires",
+          "placeholder": "Clinique et coordonnées"
+        },
+        "medical_conditions": {
+          "placeholder": "Diagnostics ou besoins de soins pertinents"
+        },
+        "allergies": {
+          "placeholder": "Allergies connues, réactions, ou aucune connue"
+        },
+        "medications": {
+          "placeholder": "Médicament, dose et emplacement de la liste des médicaments actuels"
+        },
+        "care_needs": {
+          "label": "Besoins en matière de soins, d'accessibilité ou de communication",
+          "placeholder": "Besoins pertinents ou endroit où est conservé le plan de soins"
+        },
+        "advance_care_location": {
+          "label": "Emplacement du plan de soins préalable / de la directive préalable",
+          "placeholder": "Emplacement sûr du document à jour"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "Épargne et placements",
+      "description": "Actifs d'épargne ou de placement enregistrés et non enregistrés. Les valeurs sont des estimations facultatives; indiquez-en la date et confirmez les renseignements sur le bénéficiaire auprès du fournisseur.",
+      "columns": {
+        "asset_type": {
+          "label": "Type de compte / d'actif"
+        },
+        "provider": {
+          "label": "Institution / fournisseur",
+          "placeholder": "Banque, caisse populaire, maison de courtage ou fournisseur"
+        },
+        "account_reference": {
+          "label": "Référence du compte / du régime",
+          "placeholder": "Numéro de référence, si utile"
+        },
+        "owners": {
+          "placeholder": "Titulaire(s) du compte et notes sur la propriété"
+        },
+        "beneficiary": {
+          "label": "Bénéficiaire / titulaire remplaçant",
+          "placeholder": "Tel qu'il est consigné auprès du fournisseur"
+        },
+        "value": {
+          "label": "Valeur approximative (CAD)",
+          "placeholder": "Estimation facultative",
+          "errors": {
+            "min": "Entrez un montant non négatif"
+          }
+        },
+        "contact_location": {
+          "label": "Personne-ressource du fournisseur / emplacement des documents",
+          "placeholder": "Coordonnées ou emplacement sécurisé des dossiers"
+        }
+      }
+    },
+    "pensionsAndPublicBenefits": {
+      "description": "Dossiers du Régime de pensions du Canada (RPC), du Régime de rentes du Québec (RRQ), de la Sécurité de la vieillesse (SV), ainsi que des régimes de retraite d'employeur et personnels. L'admissibilité et les prestations de survivant dépendent des règles du programme et de la situation personnelle.",
+      "columns": {
+        "provider": {
+          "label": "Administrateur / fournisseur",
+          "placeholder": "Administrateur du régime ou programme gouvernemental"
+        },
+        "member_reference": {
+          "label": "Numéro de membre / de demande",
+          "placeholder": "Numéro de référence, s'il est connu"
+        },
+        "contact": {
+          "label": "Personne-ressource du régime",
+          "placeholder": "Téléphone, courriel ou site Web officiel"
+        },
+        "beneficiary": {
+          "label": "Bénéficiaire / renseignements sur le survivant",
+          "placeholder": "Où se trouvent la désignation actuelle ou les détails du régime"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "description": "Biens immobiliers, baux et véhicules. Les processus de propriété, d'homologation, d'enregistrement foncier et de transfert varient selon la province ou le territoire.",
+      "columns": {
+        "address_description": {
+          "placeholder": "Adresse complète de la propriété ou description du bien"
+        },
+        "owners": {
+          "label": "Propriétaire(s) / détails de la propriété"
+        },
+        "title_reference": {
+          "label": "Titre / lot / numéro d'immatriculation",
+          "placeholder": "S'il est connu"
+        },
+        "mortgage_lien": {
+          "placeholder": "Prêteur et numéro de référence; n'incluez pas d'identifiants de connexion"
+        },
+        "document_location": {
+          "label": "Emplacement du titre / du bail / de l'immatriculation"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "Prêts et dettes",
+      "description": "Hypothèques, crédit, prêts étudiants, impôts et autres dettes. Confirmez qui est légalement responsable avant de prévoir un paiement.",
+      "columns": {
+        "creditor": {
+          "placeholder": "Institution ou organisme"
+        },
+        "account_reference": {
+          "placeholder": "Référence du compte, si utile"
+        },
+        "borrowers": {
+          "label": "Emprunteur(s) / cosignataire",
+          "placeholder": "Noms et responsabilité partagée, le cas échéant"
+        },
+        "balance": {
+          "label": "Solde approximatif (CAD)",
+          "placeholder": "Estimation facultative",
+          "errors": {
+            "min": "Entrez un montant non négatif"
+          }
+        },
+        "payment_details": {
+          "label": "Détails du paiement / du renouvellement",
+          "placeholder": "Montant et fréquence (facultatif)"
+        },
+        "contact_location": {
+          "placeholder": "Coordonnées ou emplacement sécurisé des dossiers"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "description": "Coordonnées de l'employeur, du travail autonome, des revenus réguliers et des prestations pouvant être importantes pour un ménage ou une succession.",
+      "columns": {
+        "organization": {
+          "label": "Employeur / organisme payeur",
+          "placeholder": "Employeur, programme gouvernemental ou autre payeur"
+        },
+        "survivor_benefit": {
+          "placeholder": "Où sont consignées les modalités du régime ou du programme"
+        },
+        "document_location": {
+          "placeholder": "Relevés de paie, feuillets T4, lettres d'attribution ou contrats"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "Dossiers fiscaux et gouvernementaux",
+      "description": "Renseignements de référence pour l'ARC, les impôts provinciaux ou territoriaux et les services gouvernementaux. Ne conservez jamais de mots de passe de comptes, de réponses aux questions de sécurité ni de codes à usage unique.",
+      "columns": {
+        "authority": {
+          "placeholder": "ARC, province, territoire, municipalité ou autre"
+        },
+        "reference": {
+          "placeholder": "Référence de compte ou d'entreprise (facultatif)"
+        },
+        "adviser": {
+          "label": "Comptable / conseiller"
+        },
+        "document_location": {
+          "label": "Emplacement des déclarations / de la correspondance"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "Planification juridique et successorale",
+      "description": "Répertoriez les testaments, procurations, conventions de représentation et directives en matière de soins. Les exigences et les appellations juridiques diffèrent selon la province ou le territoire, particulièrement au Québec.",
+      "columns": {
+        "jurisdiction": {
+          "label": "Province / territoire dont relève le document"
+        },
+        "review_date": {
+          "label": "Date de rédaction / dernière révision"
+        },
+        "appointed_person": {
+          "label": "Exécuteur testamentaire / mandataire / représentant",
+          "placeholder": "Nom et coordonnées, s'il y a lieu"
+        },
+        "professional_contact": {
+          "label": "Avocat / notaire / conseiller",
+          "placeholder": "Cabinet et coordonnées"
+        },
+        "document_location": {
+          "placeholder": "Emplacement sécurisé et détails d'enregistrement, le cas échéant"
+        },
+        "instructions": {
+          "label": "Directives / notes",
+          "placeholder": "Renvoyez aux directives officielles; évitez de dupliquer du contenu sensible"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "Comptes numériques et appareils",
+      "description": "Répertoriez les comptes importants, les appareils et les mécanismes de récupération. N'entrez pas de mots de passe, de NIP, de réponses aux questions de sécurité, de codes à usage unique ni de clés de récupération.",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "Nom d'utilisateur ou courriel du compte, s'il est sûr de le consigner"
+        },
+        "recovery_method": {
+          "label": "Méthode de récupération / d'authentification multifacteur",
+          "placeholder": "Décrivez la méthode, pas les codes ni les valeurs secrètes"
+        },
+        "legacy_contact": {
+          "placeholder": "Personne et comment la joindre"
+        },
+        "instructions_location": {
+          "label": "Emplacement sécurisé des directives",
+          "placeholder": "Accès d'urgence au gestionnaire de mots de passe ou emplacement sécurisé des directives"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "Toute autre information importante",
+      "fields": {
+        "notes": {
+          "placeholder": "Entrez tout renseignement supplémentaire..."
+        }
+      }
+    }
+  },
+  "options": {
+    "province_territory": {
+      "AB": "Alberta",
+      "BC": "Colombie-Britannique",
+      "MB": "Manitoba",
+      "NB": "Nouveau-Brunswick",
+      "NL": "Terre-Neuve-et-Labrador",
+      "NT": "Territoires du Nord-Ouest",
+      "NS": "Nouvelle-Écosse",
+      "NU": "Nunavut",
+      "ON": "Ontario",
+      "PE": "Île-du-Prince-Édouard",
+      "QC": "Québec",
+      "SK": "Saskatchewan",
+      "YT": "Yukon"
+    },
+    "insurance_type": {
+      "supplemental_health": "Assurance santé complémentaire",
+      "homeowners": "Assurance habitation (propriétaire)",
+      "tenant_renters": "Locataire"
+    },
+    "account_type": {
+      "chequing": "Compte chèques",
+      "mobile_provider": "Fournisseur de services mobiles"
+    },
+    "doc_type": {
+      "sin_confirmation": "Confirmation du NAS",
+      "health_card": "Carte d'assurance maladie",
+      "will_testament": "Testament"
+    },
+    "asset_type": {
+      "rrsp": "REER",
+      "rrif": "FERR",
+      "tfsa": "CELI",
+      "fhsa": "CELIAPP",
+      "resp": "REEE",
+      "rdsp": "REEI",
+      "non_registered_investment": "Placement non enregistré",
+      "gic": "CPG",
+      "mutual_fund": "Fonds communs de placement",
+      "stocks_bonds": "Actions / obligations",
+      "brokerage": "Courtage",
+      "ns_i_government_savings_bond": "NS&I / obligation d'épargne du gouvernement",
+      "vehicle": "Véhicule",
+      "recreational_vehicle_boat": "Véhicule récréatif / bateau"
+    },
+    "plan_type": {
+      "canada_pension_plan_cpp": "Régime de pensions du Canada (RPC)",
+      "quebec_pension_plan_qpp": "Régime de rentes du Québec (RRQ)",
+      "old_age_security_oas": "Sécurité de la vieillesse (SV)",
+      "guaranteed_income_supplement_gis": "Supplément de revenu garanti (SRG)",
+      "workplace_defined_benefit": "Régime d'employeur à prestations déterminées",
+      "workplace_defined_contribution": "Régime d'employeur à cotisations déterminées",
+      "public_sector_pension": "Régime de retraite du secteur public",
+      "disability_survivor_benefit": "Prestation d'invalidité / de survivant"
+    },
+    "liability_type": {
+      "vehicle_financing": "Financement de véhicule",
+      "tax_liability": "Dette fiscale"
+    },
+    "income_type": {
+      "self_employment": "Travail autonome",
+      "business_ownership": "Propriété d'entreprise",
+      "cpp_qpp": "RPC / RRQ",
+      "oas_gis": "SV / SRG",
+      "provincial_territorial_benefit": "Prestation provinciale / territoriale"
+    },
+    "record_type": {
+      "cra_personal_tax": "Impôt personnel (ARC)",
+      "business_number_gst_hst": "Numéro d'entreprise / TPS-TVH",
+      "payroll_employer_account": "Compte de paie / d'employeur",
+      "provincial_territorial_tax": "Impôt provincial / territorial",
+      "veterans_benefit": "Prestation pour anciens combattants"
+    },
+    "document_type": {
+      "power_attorney_property": "Procuration - biens / finances",
+      "power_of_attorney_personal_care": "Procuration relative aux soins personnels",
+      "mandate_in_case_incapacity": "Mandat en cas d'inaptitude - Québec",
+      "representation_agreement": "Accord de représentation",
+      "advance_directive_health_care": "Directive médicale anticipée / Directive en matière de soins de santé",
+      "guardianship_minor_care_plan": "Tutelle / Plan de soins pour mineur"
+    },
+    "jurisdiction": {
+      "AB": "Alberta",
+      "BC": "Colombie-Britannique",
+      "MB": "Manitoba",
+      "NB": "Nouveau-Brunswick",
+      "NL": "Terre-Neuve-et-Labrador",
+      "NT": "Territoires du Nord-Ouest",
+      "NS": "Nouvelle-Écosse",
+      "NU": "Nunavut",
+      "ON": "Ontario",
+      "PE": "Île-du-Prince-Édouard",
+      "QC": "Québec",
+      "SK": "Saskatchewan",
+      "YT": "Yukon"
+    },
+    "account_preference": {
+      "transfer_memorialize": "Transférer / Commémorer"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_12": "En cas de menace immédiate pour la vie ou la sécurité, composez le 911 là où il est offert; sinon, utilisez le numéro d'urgence local.",
+      "item_21": "Pour obtenir du soutien en cas de crise suicidaire partout au Canada, appelez ou envoyez un texto au 9-8-8. Si votre sécurité est immédiatement en danger, composez le 9-1-1.",
+      "item_38": "Conservez les documents d'identité, de carte Santé, de passeport et de services bancaires dans un espace de stockage chiffré et à accès contrôlé.",
+      "item_61": "Passez en revue les personnes-ressources en cas d'urgence, les assurances et les renseignements bancaires avant qu'une crise ne survienne",
+      "item_65": "Conservez des copies des documents juridiques dans un coffret, un coffre-fort ou un coffre-fort numérique sécurisé",
+      "item_62": "Ne partagez l'accès qu'avec un membre de la famille de confiance, et seulement lorsque c'est approprié"
+    },
+    "legalNotes": {
+      "item_130": "Les testaments, l'administration de la succession, les procurations, la prise de décision au nom d'autrui, les directives en matière de santé et la couverture publique de soins de santé varient selon la province ou le territoire; le Québec a ses propres instruments de droit civil",
+      "item_06": "Confirmez les numéros d'urgence locaux et les coordonnées du centre antipoison; la disponibilité et les numéros peuvent varier selon la collectivité",
+      "item_02": "Le numéro d'assurance sociale (NAS) est un renseignement personnel sensible. Protégez-le et ne le fournissez que s'il existe un besoin légitime",
+      "item_27": "Pour toute question relative à la succession, aux impôts, aux prestations ou aux comptes, confirmez les exigences en vigueur auprès de l'autorité concernée et d'un professionnel local qualifié",
+      "item_108": "Passez régulièrement en revue les désignations de bénéficiaires et la titularité des comptes",
+      "item_46": "Conservez les documents juridiques originaux dans un endroit sûr et protégé, auprès d'un membre de la famille de confiance ou de l'exécuteur testamentaire",
+      "item_47": "Assurez-vous que les directives en matière de soins de santé et les instructions de soins d'urgence sont correctement documentées",
+      "item_53": "Ne stockez ni ne partagez jamais de mots de passe, de NIP, de réponses de sécurité, de codes à usage unique ou de clés de récupération dans cette exportation",
+      "item_73": "Directives officielles : Protection du numéro d'assurance sociale : https://www.canada.ca/en/employment-social-development/services/sin/protection.html",
+      "item_75": "Directives officielles : Que faire lorsqu'une personne décède : https://www.canada.ca/en/services/death.html",
+      "item_65": "Directives officielles : Régime de pensions du Canada et Sécurité de la vieillesse : https://www.canada.ca/en/services/benefits/publicpensions.html",
+      "item_63": "Directives officielles : Ligne d'aide en cas de crise suicidaire 9-8-8 : https://988.ca/",
+      "item_66": "Directives officielles : Préparation aux situations d'urgence : https://www.canada.ca/en/services/policing/emergencies/preparedness.html"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "Renseignements d'identité utilisés dans les démarches de santé, juridiques, gouvernementales et financières. Les dossiers de NAS et de carte Santé sont sensibles, et les formats et règles des cartes Santé varient selon la province ou le territoire.",
+        "firstActions": {
+          "item_07": "Confirmez les renseignements d'identité à l'aide des documents officiels et ne communiquez un NAS que s'il existe un besoin légitime",
+          "item_10": "Confirmez que l'adresse résidentielle et les coordonnées téléphoniques sont à jour",
+          "item_27": "N'inscrivez un groupe sanguin que s'il est confirmé par un dossier médical fiable",
+          "item_16": "Gardez les copies des documents accessibles à un membre de la famille de confiance"
+        },
+        "criticalFields": {
+          "item_23": "Numéro d'assurance sociale (NAS)",
+          "item_21": "Province ou territoire"
+        }
+      },
+      "emergencyContacts": {
+        "description": "Personnes à aviser en cas d'urgence médicale, financière ou familiale.",
+        "firstActions": {
+          "item_20": "Vérifiez les numéros de téléphone actuels de toutes les personnes-ressources inscrites",
+          "item_08": "Assurez-vous que chaque personne sait qu'elle est inscrite comme personne-ressource en cas d'urgence",
+          "item_17": "Mettez à jour les coordonnées après tout événement de vie important"
+        }
+      },
+      "insuranceDetails": {
+        "description": "Assurances privées et d'employeur qui pourraient devoir être maintenues ou réclamées. La couverture publique de soins de santé est administrée par les provinces et les territoires et ne constitue pas une police privée.",
+        "firstActions": {
+          "item_14": "Confirmez que les polices sont en vigueur et que les primes sont à jour",
+          "item_23": "Gardez à portée de main les coordonnées d'urgence des assureurs"
+        }
+      },
+      "bankDetails": {
+        "description": "Comptes financiers nécessitant un accès ou une coordination lors d'une urgence familiale.",
+        "firstActions": {
+          "item_10": "Conservez les numéros d'institution, de transit et de compte dans un espace de stockage chiffré",
+          "item_08": "Passez en revue les types de comptes bancaires pour décider lesquels traiter en priorité",
+          "item_06": "Conservez les relevés bancaires et les coordonnées de la succursale dans un endroit sûr"
+        },
+        "criticalFields": {
+          "item_09": "N° de transit",
+          "item_06": "N° d'institution"
+        }
+      },
+      "importantDocuments": {
+        "description": "Emplacement physique des documents juridiques, médicaux et financiers essentiels.",
+        "firstActions": {
+          "item_04": "Notez qui peut aider à retrouver les originaux; conservez séparément les combinaisons et les identifiants"
+        }
+      },
+      "additionalDetails": {
+        "description": "Renseignements complémentaires, instructions particulières ou situations uniques pertinentes pour le plan familial.",
+        "firstActions": {
+          "item_02": "Suivez toute instruction particulière figurant dans cette section",
+          "item_13": "Ne communiquez les renseignements importants qu'aux bonnes personnes",
+          "item_07": "N'inscrivez jamais de mots de passe, de NIP, de codes à usage unique, de réponses de sécurité ou de clés de récupération dans les notes"
+        }
+      },
+      "healthAndCareInformation": {
+        "description": "Renseignements de santé facultatifs, personnes-ressources en soins et emplacement des directives officielles en matière de santé.",
+        "usefulFor": {
+          "item_14": "Équipes hospitalières et de soins primaires",
+          "item_10": "Famille et mandataires ou décideurs substituts"
+        },
+        "firstActions": {
+          "item_06": "Composez le 911 là où il est offert pour les urgences immédiates; sinon, utilisez les services d'urgence locaux",
+          "item_18": "Repérez la directive ou le plan de soins en vigueur et confirmez son statut juridique selon la province"
+        },
+        "criticalFields": {
+          "item_03": "Médecin de famille / Clinique de soins primaires"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "Comptes d'épargne et de placement enregistrés et non enregistrés, avec les renseignements sur le fournisseur et le bénéficiaire.",
+        "usefulFor": {
+          "item_05": "Exécuteurs testamentaires ou représentants de la succession",
+          "item_08": "Institutions financières",
+          "item_07": "Conseillers financiers et fiscaux"
+        },
+        "firstActions": {
+          "item_06": "Confirmez auprès du fournisseur la titularité du compte et les dossiers de bénéficiaire ou de titulaire remplaçant",
+          "item_16": "Demandez les relevés ou évaluations à jour",
+          "item_11": "Obtenez des conseils fiscaux et juridiques avant de transférer ou de retirer des actifs d'un régime enregistré"
+        },
+        "criticalFields": {
+          "item_01": "Type de compte / d'actif",
+          "item_15": "Institution / Fournisseur",
+          "item_04": "Référence du compte / du régime",
+          "item_14": "Bénéficiaire / Titulaire remplaçant"
+        }
+      },
+      "pensionsAndPublicBenefits": {
+        "description": "RPC, RRQ, SV, régimes de retraite d'employeur et autres prestations publiques. L'admissibilité et les droits du survivant dépendent des règles de chaque programme.",
+        "usefulFor": {
+          "item_05": "Service Canada",
+          "item_04": "Administrateurs de régimes de retraite et de régimes d'employeur",
+          "item_06": "Conjoints survivants, partenaires et personnes à charge"
+        },
+        "firstActions": {
+          "item_04": "Communiquez avec l'administrateur de chaque programme ou régime pour confirmer les étapes de notification et de demande",
+          "item_01": "Renseignez-vous sur les prestations de survivant, d'enfant ou de décès du RPC/RRQ, le cas échéant",
+          "item_09": "Utilisez les renseignements officiels des programmes fédéraux ou provinciaux pour confirmer l'admissibilité actuelle"
+        },
+        "criticalFields": {
+          "item_01": "Administrateur / Fournisseur",
+          "item_03": "Renseignements sur le bénéficiaire / survivant"
+        }
+      },
+      "propertyAndVehicles": {
+        "description": "Biens immobiliers, baux, véhicules, titularité enregistrée, privilèges et dossiers d'assurance connexes.",
+        "usefulFor": {
+          "item_03": "Exécuteurs testamentaires ou représentants de la succession",
+          "item_10": "Autorités provinciales ou territoriales responsables du registre foncier et des véhicules"
+        },
+        "firstActions": {
+          "item_12": "Repérez les documents de titre, de bail, d'hypothèque et d'immatriculation",
+          "item_02": "Vérifiez le processus de la province ou du territoire avant une vente, un transfert ou un refinancement"
+        },
+        "criticalFields": {
+          "item_05": "Propriétaire(s) / Détails de la propriété",
+          "item_07": "Titre / Parcelle / Numéro d'immatriculation"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "Hypothèques, crédit, prêts étudiants, dettes fiscales et autres dettes, y compris les coemprunteurs ou cosignataires.",
+        "usefulFor": {
+          "item_04": "Représentants de la succession"
+        },
+        "firstActions": {
+          "item_11": "Communiquez avec les créanciers par leur canal de soutien officiel",
+          "item_08": "Confirmez la responsabilité légale avant d'effectuer des paiements",
+          "item_02": "Demandez si une police d'assurance ou une protection du prêteur s'applique et consignez la réponse"
+        },
+        "criticalFields": {
+          "item_10": "Emprunteur(s) / Cosignataire",
+          "item_03": "Solde approximatif (CAD)"
+        }
+      },
+      "employmentAndIncome": {
+        "description": "Sources d'emploi, d'entreprise, de pension et de prestations pouvant avoir une incidence sur un ménage ou une succession.",
+        "usefulFor": {
+          "item_14": "Service Canada et administrateurs de prestations",
+          "item_13": "Fournisseurs de régimes de retraite"
+        },
+        "firstActions": {
+          "item_10": "Communiquez avec les employeurs et les administrateurs au sujet de la paie finale et des prestations du régime",
+          "item_09": "Confirmez les exigences relatives aux prestations de survivant ou de personne à charge",
+          "item_15": "Gardez à portée de main les feuillets d'impôt, les relevés de paie et les lettres d'attribution"
+        },
+        "criticalFields": {
+          "item_02": "Employeur / Organisme payeur"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "Renseignements de référence pour l'ARC et les programmes provinciaux ou territoriaux. Les renseignements d'authentification ne doivent pas être conservés ici.",
+        "usefulFor": {
+          "item_04": "Agence du revenu du Canada",
+          "item_22": "Autorités provinciales, territoriales et municipales",
+          "item_02": "Comptables et conseillers fiscaux"
+        },
+        "firstActions": {
+          "item_19": "Utilisez les services gouvernementaux officiels et confirmez les exigences de production actuelles",
+          "item_06": "Conservez les feuillets d'impôt, les déclarations et la correspondance dans un espace de stockage sécurisé",
+          "item_07": "Ne partagez jamais les mots de passe de compte, les réponses de sécurité ou les codes à usage unique"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "Testaments, procurations, régimes de représentation et directives en matière de santé. Les appellations et les exigences légales varient selon les provinces et les territoires; le Québec a ses propres instruments de droit civil.",
+        "usefulFor": {
+          "item_09": "Exécuteurs testamentaires et représentants de la succession",
+          "item_03": "Mandataires et mandataires substituts",
+          "item_12": "Avocats et notaires"
+        },
+        "firstActions": {
+          "item_16": "Repérer l'original ou une copie valide et confirmer la province ou le territoire dont le droit s'applique",
+          "item_01": "Demander à un avocat ou à un notaire de la région quels sont les pouvoirs et les exigences d'enregistrement",
+          "item_07": "Ne pas considérer une liste de personnes-ressources ou cet inventaire comme un substitut à un document juridique"
+        },
+        "criticalFields": {
+          "item_12": "Province / territoire dont le droit s'applique"
+        }
+      },
+      "digitalAccountsAndDevices": {
+        "description": "Un inventaire des services et appareils importants avec des repères de récupération sécuritaires, sans identifiants de connexion.",
+        "usefulFor": {
+          "item_07": "Personnes-ressources de confiance pour l'héritage numérique",
+          "item_04": "Exécuteurs testamentaires ou représentants de la succession"
+        },
+        "firstActions": {
+          "item_04": "Utiliser la fonction d'accès d'urgence d'un gestionnaire de mots de passe plutôt que d'y consigner des identifiants",
+          "item_01": "Sécuriser les appareils et ne pas contourner les contrôles d'accès aux comptes"
+        }
+      }
+    },
+    "generalGuidance": {
+      "dataAccess": {
+        "item_18": "Utiliser un stockage chiffré dont l'accès est limité à des personnes de confiance autorisées",
+        "item_04": "Pour les mots de passe, utiliser un gestionnaire de mots de passe réputé doté d'une fonction d'accès d'urgence; ne pas placer d'identifiants dans cette exportation"
+      },
+      "securityTips": {
+        "item_19": "Ne jamais conserver de mots de passe, de NIP, de réponses de sécurité, de codes à usage unique ni de clés de récupération dans cette exportation ou dans un fichier non chiffré"
+      }
+    },
+    "emergencyServices": {
+      "medical": "911 là où il est offert; sinon, utiliser le numéro d'urgence local",
+      "police": "911 là où il est offert; sinon, utiliser le numéro d'urgence local",
+      "fire": "911 là où il est offert; sinon, utiliser le numéro d'urgence local",
+      "poison_control": "Communiquer avec le centre antipoison de votre province ou territoire; les coordonnées varient",
+      "suicide_prevention": "Appeler ou envoyer un texto au 9-8-8"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "Liste de vérification générale pour la famille après un décès. Les démarches d'enregistrement, de succession, d'impôt et de prestations varient selon la province ou le territoire; confirmez les exigences actuelles auprès de l'autorité concernée.",
+    "meta": {
+      "title": "Feuille de route de la famille après un décès – Canada",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "Sources fédérales examinées; un examen juridique propre à chaque province et territoire demeure nécessaire",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "Nous sommes désolés de votre perte. Cette feuille de route vise à réduire la confusion en montrant ce qui est important en premier et ce qui peut attendre.",
+      "howToUse": "Commencez par les documents immédiats et l'accès aux finances. Passez ensuite aux assurances, aux régimes de retraite, à l'administration de la succession et à la protection à long terme de la famille."
+    },
+    "startHere": {
+      "0": "Suivre la procédure d'enregistrement des décès de la province ou du territoire et demander quels registres ou certificats de décès sont requis.",
+      "1": "Dresser la liste des factures régulières et communiquer avec les fournisseurs avant d'arrêter les paiements ou les virements automatiques; confirmer l'autorité sur les comptes et les dates d'échéance.",
+      "2": "Vérifier les bénéficiaires des assurances vie, des régimes enregistrés et des régimes de retraite; confirmer la propriété et les modalités des comptes conjoints auprès de chaque institution.",
+      "3": "Aviser du décès l'employeur, les institutions financières, l'assureur, l'exécuteur testamentaire et les proches parents.",
+      "4": "Réunir en lieu sûr le testament, les documents de fiducie, les pièces d'identité et les polices d'assurance.",
+      "5": "Vérifier si une procuration, une directive en matière de soins de santé ou un représentant personnel a été désigné.",
+      "6": "Tenir un journal simple de chaque appel, demande de règlement et rendez-vous."
+    },
+    "legalFramework": {
+      "0": "Droit provincial et territorial en matière d'administration de succession, d'homologation et de succession",
+      "1": "Droit civil du Québec et procédures propres au Québec en matière de testament, de mandat et de succession",
+      "2": "Règles fédérales en matière de pensions et d'assurance",
+      "3": "Règles du RPC et de la SV relatives aux prestations de survivant",
+      "4": "Règles relatives aux bénéficiaires des REER, des CELI et des régimes de retraite",
+      "5": "Règles provinciales en matière de location et de transfert de propriété",
+      "6": "Exigences provinciales, territoriales et fédérales de production de déclarations de revenus pour une succession"
+    },
+    "phases": {
+      "0": {
+        "title": "Stabilisation immédiate",
+        "timeframe": "Du jour 1 au jour 30",
+        "priority": "do-first",
+        "focus": "Sécuriser les documents, l'argent et les dossiers essentiels avant que les tâches familiales et juridiques ne se multiplient.",
+        "keyActions": {
+          "0": {
+            "action": "Demander à l'organisme de l'état civil et à chaque institution quel type de registre ou de certificat de décès est exigé; commander les copies appropriées.",
+            "priority": "do-first",
+            "why": "Les documents exigés et les types de certificats offerts varient selon la province ou le territoire et selon l'institution.",
+            "legalRef": "Règles provinciales en matière d'état civil et d'enregistrement"
+          },
+          "1": {
+            "action": "Vérifier la propriété et les désignations de bénéficiaire ou de titulaire successeur sur les comptes conjoints, les régimes enregistrés, les régimes de retraite et les assurances. Confirmer le traitement de chaque bien auprès de l'institution et d'un professionnel de la région.",
+            "priority": "do-first",
+            "why": "Les règles de propriété, de désignation et de succession varient selon le bien et la province ou le territoire; ne présumez pas qu'un bien passe directement à une autre personne.",
+            "legalRef": "Règles bancaires, de retraite et de désignation de bénéficiaire"
+          },
+          "2": {
+            "action": "Repérer les factures récurrentes et parler à chaque fournisseur avant d'arrêter les paiements. Confirmer qui est responsable, ce qui reste dû et comment éviter l'interruption de services essentiels.",
+            "priority": "do-first",
+            "why": "L'annulation automatique ou les paiements à partir d'un compte restreint peuvent entraîner des problèmes de service, de crédit ou d'ordre juridique.",
+            "legalRef": "Contrat et conditions du compte bancaire"
+          },
+          "3": {
+            "action": "Prévoir un endroit sûr pour les documents et dossiers originaux : passeport, NAS, carte d'assurance maladie, polices d'assurance, testament, procurations, actes de propriété et déclarations de revenus.",
+            "priority": "do-soon",
+            "why": "Chaque banque, assureur et tribunal fixe ses propres exigences quant aux documents acceptables; gardez les originaux en lieu sûr et demandez avant de les envoyer.",
+            "legalRef": "Conservation des documents et pratique d'administration de succession"
+          },
+          "4": {
+            "action": "Informer l'employeur ou l'administrateur du régime de retraite du décès et se renseigner sur la dernière paie, les prestations de décès du régime de retraite, l'indemnité de départ ou l'assurance collective.",
+            "priority": "do-first",
+            "why": "Les régimes d'employeur comportent souvent des règles et des délais distincts de ceux des produits d'assurance personnels.",
+            "legalRef": "Règles fédérales en matière de pensions et d'avantages sociaux offerts par l'employeur"
+          },
+          "5": {
+            "action": "Communiquer avec tous les assureurs pour amorcer les demandes de règlement d'assurance vie, d'assurance maladie, d'assurance hypothécaire ou de prestation funéraire. Demander si la demande fait l'objet d'un examen dans le cadre d'un processus de contestabilité ou d'enquête.",
+            "priority": "do-first",
+            "why": "Les prestations d'assurance et le maintien des polices peuvent avoir une incidence sur les coûts, le remboursement des dettes et la trésorerie de la famille.",
+            "legalRef": "Conditions du contrat d'assurance et règles provinciales et fédérales en matière d'assurance"
+          },
+          "6": {
+            "action": "Vérifier si un testament, une fiducie ou un représentant personnel a été désigné. Demander une copie des documents de succession et comprendre qui a le pouvoir d'agir.",
+            "priority": "do-soon",
+            "why": "Une chaîne d'autorité claire réduit les frictions et aide à éviter les différends quant à savoir qui peut accéder aux fonds ou aux dossiers.",
+            "legalRef": "Droit provincial en matière de succession et d'homologation"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Certificat de décès certifié",
+          "1": "Copies de la carte d'assurance maladie, du NAS, du passeport et des pièces d'identité",
+          "2": "Testament, documents de fiducie et procurations",
+          "3": "Polices d'assurance et désignations de bénéficiaire",
+          "4": "Relevés bancaires et de cartes de crédit",
+          "5": "Renseignements sur l'hypothèque ou les prêts",
+          "6": "Dossiers de l'employeur et du régime de retraite",
+          "7": "Titres de propriété et documents d'immatriculation des véhicules",
+          "8": "Déclarations de revenus récentes",
+          "9": "Liste des personnes-ressources de la famille et coordonnées de l'exécuteur testamentaire"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Fournisseur d'assurance",
+            "name": "Fournisseur d'assurance",
+            "use": "Demandes de règlement d'assurance vie, d'assurance hypothécaire et de prestation funéraire"
+          },
+          "1": {
+            "entity": "Service des ressources humaines ou des avantages sociaux de l'employeur",
+            "name": "Service des ressources humaines ou des avantages sociaux de l'employeur",
+            "use": "Dernière paie, régime de retraite et prestations de décès de l'employeur"
+          },
+          "2": {
+            "entity": "Banque ou caisse populaire",
+            "name": "Banque ou caisse populaire",
+            "use": "Accès aux comptes et traitement du décès"
+          },
+          "3": {
+            "entity": "Avocat ou notaire spécialisé en successions",
+            "name": "Avocat ou notaire spécialisé en successions",
+            "use": "Testament, administration de la succession et procédure provinciale"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Commander le mauvais type de certificat ou présumer que toutes les institutions acceptent le même document.",
+          "1": "Présumer que tous les comptes passeront par l'homologation. Les comptes avec bénéficiaire et les comptes conjoints peuvent fonctionner différemment.",
+          "2": "Payer des dettes sans vérifier si un assureur ou une police les couvre.",
+          "3": "Utiliser les services bancaires en ligne ou la carte de la personne décédée après son décès sans autorisation.",
+          "4": "Ignorer le testament, la fiducie ou la directive en matière de soins de santé parce que la famille croit que ce n'est pas urgent.",
+          "5": "Attendre trop longtemps avant d'informer l'employeur ou l'administrateur du régime de retraite du décès."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Enregistrement du décès",
+            "deadline": "Dès que possible, selon les règles provinciales",
+            "consequence": "Les retards peuvent ralentir les démarches auprès des banques, des assureurs et du tribunal d'homologation.",
+            "type": "recommended"
+          },
+          "1": {
+            "item": "Demandes liées à l'emploi ou au régime de retraite",
+            "deadline": "Respecter immédiatement les délais de l'employeur ou du régime",
+            "consequence": "Les prestations peuvent être retardées ou perdues si la demande est produite en retard.",
+            "type": "target"
+          },
+          "2": {
+            "item": "Présentation de la demande de règlement d'assurance",
+            "deadline": "En général, quelques semaines une fois tous les documents réunis",
+            "consequence": "La famille pourrait avoir du mal à couvrir les frais quotidiens en attendant le paiement.",
+            "type": "target"
+          }
+        }
+      },
+      "1": {
+        "title": "Demandes de règlement et transfert des comptes",
+        "timeframe": "Du jour 30 au jour 90",
+        "priority": "do-first",
+        "focus": "Présenter les demandes de prestations, transférer les biens et déterminer ce qui est assujetti à l'homologation et ce qui ne l'est pas.",
+        "keyActions": {
+          "0": {
+            "action": "Présenter les demandes d'assurance vie, de pension, de prestation de survivant du RPC, de prestation de survivant de la SV et de toute prestation de décès de l'employeur. Joindre le certificat de décès, les renseignements sur les bénéficiaires et les numéros de police ou de compte.",
+            "priority": "do-first",
+            "why": "Ces prestations sont souvent versées en dehors de la succession et devraient être demandées rapidement afin de soutenir la trésorerie du ménage.",
+            "legalRef": "Règles fédérales sur les pensions, l'assurance et les prestations d'employeur"
+          },
+          "1": {
+            "action": "Transférer ou fermer les comptes bancaires, REER, CELI, de courtage et d'épargne selon les modalités des comptes et les instructions relatives aux bénéficiaires.",
+            "priority": "do-first",
+            "why": "Certains comptes exigent une procédure successorale avant de pouvoir être transférés, tandis que d'autres passent directement au bénéficiaire désigné.",
+            "legalRef": "Règles des institutions financières et des comptes"
+          },
+          "2": {
+            "action": "Passez en revue les véhicules, les biens immobiliers et les actifs sujets à un titre de propriété. Confirmez si le titre ou l'acte exige un formulaire de transfert, une procédure d'homologation ou un dépôt auprès du bureau foncier ou des véhicules.",
+            "priority": "do-soon",
+            "why": "Cela évite des retards lorsque les membres de la famille voudront plus tard vendre, assurer ou utiliser le bien.",
+            "legalRef": "Droit provincial des biens et du transfert de titres de propriété"
+          },
+          "3": {
+            "action": "Vérifiez tous les prêts, cartes de crédit et hypothèques, et demandez à chaque prêteur si une assurance ou une prestation de décès couvre le solde.",
+            "priority": "do-soon",
+            "why": "Ne payez pas les dettes à l'aveugle lorsqu'une police ou une prestation peut déjà s'appliquer.",
+            "legalRef": "Ententes avec les prêteurs et polices d'assurance"
+          },
+          "4": {
+            "action": "Ouvrez ou confirmez la procédure d'administration de la succession si des actifs nécessitent une homologation ou un représentant personnel. L'exécuteur testamentaire pourrait devoir déposer des documents au tribunal et tenir un registre de tous les actifs et dettes.",
+            "priority": "do-soon",
+            "why": "L'administration de la succession peut protéger la famille et établir clairement qui agit en vertu de la loi.",
+            "legalRef": "Procédures provinciales d'administration de la succession et d'homologation"
+          },
+          "5": {
+            "action": "Tenez un registre de ce qui a été payé, de ce qui reste dû et des documents requis pour chaque compte et chaque actif. C'est particulièrement important pour les actifs mixtes et les biens familiaux.",
+            "priority": "do-soon",
+            "why": "Un dossier bien tenu évite la confusion et facilite les discussions fiscales ou familiales ultérieures.",
+            "legalRef": "Pratique de tenue de dossiers de la succession"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Formulaires de demande de prestations d'assurance et de pension",
+          "1": "Certificat de décès et dossiers des bénéficiaires",
+          "2": "Renseignements sur les comptes bancaires, REER, CELI et de courtage",
+          "3": "Titres de propriété des véhicules et actes de propriété immobilière",
+          "4": "Dossiers des prêts, de l'hypothèque et des cartes de crédit",
+          "5": "Testament, documents de fiducie et documents d'homologation",
+          "6": "Dossiers fiscaux et de revenus",
+          "7": "Liste des actifs et des passifs de la succession"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Administrateur de pension ou du RPC",
+            "name": "Administrateur de pension ou du RPC",
+            "use": "Prestations de survivant et de retraite du RPC"
+          },
+          "1": {
+            "entity": "Banque ou institution financière",
+            "name": "Banque ou institution financière",
+            "use": "Accès aux comptes, transferts et formalités administratives"
+          },
+          "2": {
+            "entity": "Tribunal provincial des successions ou de l'homologation",
+            "name": "Tribunal provincial des successions ou de l'homologation",
+            "use": "Administration de la succession et dépôts au tribunal"
+          },
+          "3": {
+            "entity": "Bureau des véhicules ou bureau foncier",
+            "name": "Bureau des véhicules ou bureau foncier",
+            "use": "Transfert de titre de propriété d'un véhicule ou d'un bien"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Omettre de demander toutes les prestations avant que la famille ne ressente la pression financière.",
+          "1": "Présumer que tous les biens seront transférés automatiquement ou sans démarches relatives au titre de propriété.",
+          "2": "Ne pas vérifier si la banque ou l'institution financière exige une désignation de bénéficiaire ou un dépôt par un représentant personnel.",
+          "3": "Laisser un problème d'homologation ou de transfert en suspens pendant que la famille tente de vendre ou d'assurer un bien.",
+          "4": "Ignorer les désignations de bénéficiaires des régimes de pension, du REER et du CELI.",
+          "5": "Payer les dettes de la famille ou de la succession sans vérifier la couverture d'assurance ou de prestations disponible."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Demandes de prestations",
+            "deadline": "Présenter la demande rapidement dès que les documents sont disponibles",
+            "consequence": "Un dépôt tardif peut causer du stress, des retards et des échéances manquées pour l'aide financière.",
+            "type": "target"
+          },
+          "1": {
+            "item": "Administration de la succession",
+            "deadline": "Aucun délai universel, mais agissez rapidement lorsqu'une intervention du tribunal est nécessaire",
+            "consequence": "Les retards peuvent accroître les coûts juridiques et l'incertitude.",
+            "type": "recommended"
+          },
+          "2": {
+            "item": "Obligations fiscales et de déclaration",
+            "deadline": "Respecter les échéances fédérales et provinciales applicables à la personne décédée et à la succession",
+            "consequence": "Le défaut de produire les déclarations fiscales peut entraîner des pénalités et des intérêts.",
+            "type": "legal"
+          }
+        }
+      },
+      "2": {
+        "title": "Règlement juridique et financier",
+        "timeframe": "Du mois 3 au mois 6",
+        "priority": "do-soon",
+        "focus": "Mener à terme l'administration de la succession, les impôts, le transfert des biens et le traitement des dettes.",
+        "keyActions": {
+          "0": {
+            "action": "Si une homologation ou une administration de la succession est nécessaire, conservez un dossier complet des actifs, des passifs, des dates et des communications. C'est le registre de la succession sur lequel la famille s'appuiera.",
+            "priority": "do-first",
+            "why": "De bons dossiers réduisent les différends et simplifient la production de rapports ultérieurs.",
+            "legalRef": "Dossiers des droits successoraux et de l'homologation"
+          },
+          "1": {
+            "action": "Produisez la déclaration de revenus finale de la personne décédée et passez en revue toutes les déclarations nécessaires de la succession. Demandez si un représentant personnel ou un exécuteur testamentaire a des obligations de production.",
+            "priority": "do-first",
+            "why": "Les obligations fiscales peuvent se poursuivre après le décès et toucher la succession si de l'argent ou des biens sont encore gérés.",
+            "legalRef": "Droit fiscal fédéral et provincial"
+          },
+          "2": {
+            "action": "Passez en revue les hypothèques, marges de crédit, prêts automobiles, cartes de crédit et autres dettes. Confirmez si une police ou une prestation paie un solde ou protège la famille d'un fardeau de dettes.",
+            "priority": "do-first",
+            "why": "Certaines dettes sont personnelles, d'autres sont des dettes de la succession et d'autres encore sont couvertes par une assurance ou des prestations.",
+            "legalRef": "Droit des dettes et des créanciers"
+          },
+          "3": {
+            "action": "Effectuez les transferts de biens, les changements de services publics, la mise à jour des véhicules et la vérification des privilèges et des titres avant de vendre ou de transférer un bien immobilier.",
+            "priority": "do-soon",
+            "why": "Les problèmes de titre et les privilèges peuvent bloquer une vente ou créer des conflits familiaux s'ils ne sont pas corrigés rapidement.",
+            "legalRef": "Règles provinciales relatives aux biens-fonds et aux titres de propriété"
+          },
+          "4": {
+            "action": "Passez en revue le testament, la fiducie, les directives en matière de soins de santé et toute procuration. Demandez si la famille doit modifier les pouvoirs sur les comptes ou nommer un nouveau représentant.",
+            "priority": "do-soon",
+            "why": "Les changements de pouvoirs sont souvent aussi importants que les transferts d'actifs.",
+            "legalRef": "Règles en matière de succession et de fiducie"
+          },
+          "5": {
+            "action": "Dressez l'inventaire des comptes importants de courriel, d'infonuagique, financiers, de réseaux sociaux et d'abonnements. Utilisez la procédure officielle de legs numérique ou de deuil de chaque fournisseur et conservez les identifiants dans un gestionnaire de mots de passe distinct.",
+            "priority": "do-soon",
+            "why": "L'accès numérique est souvent négligé et peut dissimuler de l'argent, des dossiers de communication ou des documents importants.",
+            "legalRef": "Conditions des fournisseurs, règles de confidentialité et pouvoirs liés à la succession"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Inventaire de la succession et registre des dettes",
+          "1": "Documents d'homologation ou d'administration",
+          "2": "Déclaration de revenus finale et dossiers de production de la succession",
+          "3": "Documents d'hypothèque, d'acte de propriété, de privilège et de titre",
+          "4": "Fiducie et directives en matière de soins de santé",
+          "5": "Formulaires de transfert de véhicules et de biens",
+          "6": "Inventaire des comptes numériques et emplacement autorisé du plan de récupération; n'incluez pas de mots de passe ni de codes de récupération"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Avocat en droit successoral ou notaire",
+            "name": "Avocat en droit successoral ou notaire",
+            "use": "Homologation, fiducie et procédure provinciale"
+          },
+          "1": {
+            "entity": "CPA ou professionnel de la fiscalité",
+            "name": "CPA ou professionnel de la fiscalité",
+            "use": "Déclaration de revenus finale et production des déclarations de la succession"
+          },
+          "2": {
+            "entity": "Prêteur hypothécaire ou autre prêteur",
+            "name": "Prêteur hypothécaire ou autre prêteur",
+            "use": "État des dettes et vérifications de remboursement ou de réclamation"
+          },
+          "3": {
+            "entity": "Bureau foncier ou bureau des titres de véhicules",
+            "name": "Bureau foncier ou bureau des titres de véhicules",
+            "use": "Mise à jour et transfert de biens ou de véhicules"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Confondre la procédure successorale avec le transfert à un bénéficiaire. Les étapes diffèrent selon l'actif.",
+          "1": "Omettre de produire la déclaration de revenus finale ou de tenir une liste des passifs impayés.",
+          "2": "Vendre ou transférer un bien avant que les vérifications du titre, de l'hypothèque et des privilèges ne soient terminées.",
+          "3": "Ignorer une fiducie ou une directive parce que la famille croit qu'un testament suffit.",
+          "4": "Laisser les comptes numériques sans gestion après un décès.",
+          "5": "Payer des dettes sans vérifier si une assurance ou des prestations les couvrent."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Production des déclarations de revenus",
+            "deadline": "Respecter les échéances fédérales et provinciales applicables à la personne décédée et à la succession",
+            "consequence": "Un dépôt tardif peut entraîner des pénalités et un stress inutile.",
+            "type": "legal"
+          },
+          "1": {
+            "item": "Homologation ou administration de la succession",
+            "deadline": "Dès que possible lorsque des procédures judiciaires sont nécessaires",
+            "consequence": "Tout retard peut augmenter les coûts et les conflits familiaux.",
+            "type": "recommended"
+          },
+          "2": {
+            "item": "Transfert de propriété ou de titre",
+            "deadline": "À terminer avant la vente ou le refinancement si le bien est transféré",
+            "consequence": "Un problème de titre peut bloquer une vente ou donner lieu à un litige.",
+            "type": "recommended"
+          }
+        }
+      },
+      "3": {
+        "title": "Se reconstruire et protéger la famille",
+        "timeframe": "Du mois 6 au mois 12",
+        "priority": "do-soon",
+        "focus": "Mettez à jour les plans, les bénéficiaires et les dossiers d'urgence afin que la famille ne soit plus exposée aux mêmes risques.",
+        "keyActions": {
+          "0": {
+            "action": "Passez en revue et mettez à jour les désignations de bénéficiaires de tous les comptes bancaires, de retraite, d'assurance vie et de placement. Conservez une copie de la confirmation pour chaque compte.",
+            "priority": "do-first",
+            "why": "C'est l'un des moyens les plus efficaces de réduire les retards et la confusion à l'avenir.",
+            "legalRef": "Règles relatives aux bénéficiaires des comptes financiers et des assurances"
+          },
+          "1": {
+            "action": "Passez en revue le testament, la fiducie, les procurations et les directives en matière de soins de santé. Mettez-les à jour après tout événement de vie important, comme un mariage, un divorce, la naissance d'un enfant ou un déménagement.",
+            "priority": "do-first",
+            "why": "Un plan familial doit refléter la situation actuelle, et non seulement la dernière version rédigée plusieurs années auparavant.",
+            "legalRef": "Planification successorale et droit fiduciaire"
+          },
+          "2": {
+            "action": "Comparez la réserve de liquidités accessible du ménage à ses dépenses essentielles, à la stabilité de ses revenus, à ses assurances et au soutien disponible.",
+            "priority": "do-first",
+            "why": "Une réserve appropriée dépend des besoins du ménage, de ses obligations et des prestations disponibles; évitez de viser une cible unique pour tous.",
+            "legalRef": "Conseils généraux de planification financière"
+          },
+          "3": {
+            "action": "Passez en revue vos protections d'assurance vie, maladie, invalidité et hypothécaire. Confirmez que les membres survivants de la famille disposent toujours d'un remplacement de revenu et d'une protection en matière de soins de santé adéquats.",
+            "priority": "do-first",
+            "why": "Des lacunes de couverture peuvent apparaître après une perte importante ou un changement d'emploi et peuvent coûter cher à corriger par la suite.",
+            "legalRef": "Règles relatives aux produits d'assurance et au renouvellement"
+          },
+          "4": {
+            "action": "Créez un registre des biens de la famille indiquant le nom des fournisseurs, les références utiles des comptes, l'emplacement des documents et les personnes-ressources en cas d'urgence. Conservez les mots de passe et les codes de récupération dans un gestionnaire de mots de passe doté d'une fonction d'accès d'urgence appropriée.",
+            "priority": "do-soon",
+            "why": "Vous obtenez ainsi une carte pratique qui peut faire gagner du temps et réduire la confusion si la famille traverse de nouveau une crise.",
+            "legalRef": "Bonnes pratiques de tenue de dossiers et de planification successorale"
+          },
+          "5": {
+            "action": "Passez en revue tous les rôles fiduciaires clés, y compris ceux d'exécuteur testamentaire, de fiduciaire, de mandataire en vertu d'une procuration et de mandataire en soins de santé. Assurez-vous que la personne désignée est toujours le bon choix.",
+            "priority": "do-soon",
+            "why": "La famille ne devrait pas découvrir après une crise que le rôle juridique approprié est désuet ou imprécis.",
+            "legalRef": "Droit fiduciaire et droit du mandat"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Testament et documents de fiducie à jour",
+          "1": "Dossiers de bénéficiaires à jour",
+          "2": "Fonds d'urgence et plan de trésorerie",
+          "3": "Documents de révision des assurances",
+          "4": "Directives en matière de soins de santé et procurations",
+          "5": "Registre des biens de la famille",
+          "6": "Renseignements sur l'exécuteur testamentaire ou le fiduciaire"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Planificateur financier ou conseiller financier",
+            "name": "Planificateur financier ou conseiller financier",
+            "use": "Planification des liquidités, révision des assurances et mise à jour des bénéficiaires"
+          },
+          "1": {
+            "entity": "Avocat spécialisé en planification successorale ou notaire",
+            "name": "Avocat spécialisé en planification successorale ou notaire",
+            "use": "Testaments, fiducies, procurations et mises à jour familiales"
+          },
+          "2": {
+            "entity": "Courtier ou conseiller en assurance",
+            "name": "Courtier ou conseiller en assurance",
+            "use": "Révision des protections d'assurance vie, maladie, invalidité et hypothécaire"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Ne pas mettre à jour les bénéficiaires après un changement familial important.",
+          "1": "Laisser les rôles d'exécuteur testamentaire et de fiduciaire non définis ou désuets.",
+          "2": "Ne pas réviser les assurances et la couverture de soins de santé après un décès.",
+          "3": "Conserver tous les dossiers successoraux au même endroit sans personne de confiance pour en détenir une copie.",
+          "4": "Ne pas constituer de réserve de liquidités avant qu'une urgence ne survienne.",
+          "5": "Présumer que les documents juridiques n'ont jamais besoin d'être revus."
+        },
+        "legalDeadlines": {
+          "0": {
+            "item": "Révision des bénéficiaires",
+            "deadline": "Au moins une fois par année et après tout événement de vie important",
+            "consequence": "Des désignations désuètes peuvent causer des conflits familiaux et des retards juridiques.",
+            "type": "recommended"
+          },
+          "1": {
+            "item": "Révision des assurances et des protections",
+            "deadline": "Avant chaque renouvellement ou échéance de police",
+            "consequence": "Des lacunes de couverture peuvent entraîner un stress financier important.",
+            "type": "recommended"
+          },
+          "2": {
+            "item": "Révision du testament et de la fiducie",
+            "deadline": "Après un mariage, un divorce, la naissance d'enfants ou tout changement important de biens",
+            "consequence": "Un plan périmé peut ne plus refléter les besoins ni les volontés de la famille.",
+            "type": "recommended"
+          }
+        }
+      }
+    },
+    "quickReference": {
+      "deathCertificate": {
+        "issuedBy": "Bureau provincial ou territorial de l'état civil",
+        "availability": "Délivré selon les processus provinciaux ou territoriaux d'état civil; les délais, les frais et les types de documents acceptés varient.",
+        "usedFor": {
+          "0": "Réclamations d'assurance",
+          "1": "Accès aux comptes bancaires",
+          "2": "Démarches successorales",
+          "3": "Demandes de prestations de retraite",
+          "4": "Transferts de biens et de titres de propriété"
+        },
+        "notSuitableFor": "Un substitut à un testament, à une fiducie ou à un plan successoral"
+      },
+      "beneficiaryChecklist": {
+        "primaryFocus": "Passez en revue l'assurance vie, les régimes enregistrés, les régimes de retraite et les dossiers de propriété des comptes",
+        "warning": "Des noms de bénéficiaires désuets peuvent causer des retards juridiques et des différends familiaux supplémentaires",
+        "action": "Mettez à jour les désignations par écrit et conservez une copie de chaque confirmation"
+      },
+      "probate": {
+        "issuedBy": "Le tribunal ou l'autorité responsable dans la province ou le territoire",
+        "mandatory": "Les exigences dépendent du territoire de compétence, de la succession, du bien et de l'institution",
+        "usedFor": "Peut établir le pouvoir d'administrer une succession; la terminologie et le processus varient selon le territoire de compétence"
+      },
+      "estateAdminChecklist": {
+        "mustTrack": {
+          "0": "Biens et dettes",
+          "1": "Obligations de l'exécuteur testamentaire ou du représentant successoral",
+          "2": "Désignations de bénéficiaires",
+          "3": "Déclarations fiscales",
+          "4": "Étapes du transfert de biens et de titres de propriété"
+        }
+      },
+      "emergencyFund": {
+        "target": "Constituez une réserve en fonction des dépenses essentielles, de la stabilité du revenu, des obligations et du soutien disponible",
+        "preferredLocation": "Un compte accessible et adéquatement protégé",
+        "whyItMatters": "Les besoins en liquidités diffèrent d'un ménage à l'autre et devraient être examinés en fonction du plan financier global de la famille."
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "Exécuteur testamentaire",
+        "definition": "La personne désignée pour exécuter les dispositions du testament et mener le processus de règlement de la succession."
+      },
+      "1": {
+        "term": "Représentant successoral",
+        "definition": "La personne nommée pour administrer la succession en vertu de la loi provinciale."
+      },
+      "2": {
+        "term": "Bénéficiaire",
+        "definition": "La personne ou l'entité désignée pour recevoir un bien ou une prestation au décès."
+      },
+      "3": {
+        "term": "Homologation",
+        "definition": "Processus judiciaire ou administratif pouvant conférer le pouvoir d'administrer une succession; le nom et les exigences varient selon la province ou le territoire."
+      },
+      "4": {
+        "term": "Fiducie",
+        "definition": "Arrangement juridique par lequel des biens sont détenus au profit d'une ou de plusieurs personnes."
+      },
+      "5": {
+        "term": "Procuration",
+        "definition": "Document autorisant une autre personne à agir en votre nom pour des questions juridiques ou financières."
+      },
+      "6": {
+        "term": "Directive en matière de soins de santé",
+        "definition": "Document précisant vos préférences en matière de soins de santé et qui peut prendre des décisions si vous en êtes incapable."
+      },
+      "7": {
+        "term": "Compte conjoint",
+        "definition": "Compte détenu par au moins deux titulaires, qui peut passer au titulaire survivant selon le type de compte et la province."
+      },
+      "8": {
+        "term": "Désignation de bénéficiaire",
+        "definition": "Désignation enregistrée auprès de certains assureurs ou fournisseurs de régimes de retraite ou de régimes enregistrés. Son effet dépend du bien, du contrat et de la loi provinciale ou territoriale applicable."
+      },
+      "9": {
+        "term": "Sûreté",
+        "definition": "Droit juridique sur un bien garantissant une dette ou une obligation."
+      }
+    }
+  }
+}
