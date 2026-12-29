@@ -25,7 +25,7 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
   const languageOptions = countryLanguages
     .map(({ code, name, nativeName, shortName }) => ({
       value: code,
-      label: name === nativeName ? name : `${name} — ${nativeName}`,
+      label: name === nativeName ? name : `${nativeName}`,
       shortName,
     }));
   const selectedLanguage = languageOptions.find(({ value: code }) => code === value);
