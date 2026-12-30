@@ -1,1 +1,1170 @@
-{}
+{
+  "countryName": "Wielka Brytania",
+  "forms": {
+    "personalDetails": {
+      "description": "Dane identyfikacyjne i kontaktowe potrzebne w sytuacjach awaryjnych oraz w sprawach rodzinnych, prawnych i finansowych.",
+      "fields": {
+        "full_name": {
+          "placeholder": "Imię i nazwisko zgodnie z oficjalnymi dokumentami"
+        },
+        "national_insurance_number": {
+          "label": "Numer National Insurance (NI number)",
+          "placeholder": "Na przykład AB 12 34 56 C",
+          "errors": {
+            "pattern": "Wprowadź numer National Insurance w zwykłym formacie lub pozostaw pole puste"
+          }
+        },
+        "nhs_number": {
+          "label": "Numer NHS (jeśli znany)",
+          "placeholder": "10 cyfr, na przykład 485 777 3456",
+          "errors": {
+            "pattern": "Numer NHS powinien składać się z 10 cyfr"
+          }
+        },
+        "passport_no": {
+          "label": "Numer paszportu (jeśli dotyczy)",
+          "placeholder": "Numer paszportu",
+          "errors": {
+            "pattern": "Sprawdź format numeru paszportu"
+          }
+        },
+        "drivers_license_no": {
+          "label": "Numer prawa jazdy (jeśli dotyczy)",
+          "placeholder": "Numer prawa jazdy"
+        },
+        "phone": {
+          "placeholder": "+44 7xxx xxx xxx lub 01xxx xxxxxx"
+        },
+        "email": {
+          "placeholder": "name@example.co.uk",
+          "errors": {
+            "pattern": "Wprowadź prawidłowy adres e-mail"
+          }
+        },
+        "residential_address": {
+          "label": "Adres zamieszkania i kod pocztowy",
+          "placeholder": "Numer domu, ulica, miejscowość, kod pocztowy"
+        },
+        "gb_nation": {
+          "label": "Kraj w obrębie Wielkiej Brytanii"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "Osoby, z którymi należy się skontaktować w nagłej sytuacji. Uwzględnij osobę zaufaną, która wie, gdzie przechowywany jest ten dokument.",
+      "columns": {
+        "relationship": {
+          "label": "Pokrewieństwo",
+          "placeholder": "Na przykład partner, krewny, przyjaciel"
+        },
+        "name": {
+          "placeholder": "Imię i nazwisko",
+          "errors": {
+            "required": "Imię i nazwisko jest wymagane",
+            "minLength": "Imię i nazwisko jest wymagane",
+            "maxLength": "Imię i nazwisko jest wymagane"
+          }
+        },
+        "phone": {
+          "label": "Numer telefonu",
+          "placeholder": "Numer z prefiksem +44 lub brytyjski",
+          "errors": {
+            "required": "Numer telefonu jest wymagany"
+          }
+        },
+        "contact_details": {
+          "label": "E-mail lub adres"
+        },
+        "role": {
+          "label": "Rola lub instrukcje",
+          "placeholder": "Najbliższy krewny, wykonawca testamentu, pełnomocnik lub inna rola"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "Informacje, które mogą pomóc rodzinie i pracownikom ochrony zdrowia. Grupę krwi wpisz tylko wtedy, gdy potwierdza ją wiarygodna dokumentacja medyczna.",
+      "fields": {
+        "gp_practice": {
+          "label": "Przychodnia GP",
+          "placeholder": "Nazwa przychodni i numer kontaktowy"
+        },
+        "medical_conditions": {
+          "placeholder": "Uwzględnij istotne rozpoznania i potrzeby w zakresie opieki"
+        },
+        "allergies": {
+          "placeholder": "Wymień alergie, reakcje alergiczne lub wpisz: brak znanych"
+        },
+        "medications": {
+          "placeholder": "Nazwa leku, dawka oraz miejsce przechowywania aktualnej listy"
+        },
+        "care_needs": {
+          "label": "Istotne potrzeby w zakresie opieki lub komunikacji",
+          "placeholder": "Dostępność, tłumacz lub inne ważne potrzeby"
+        },
+        "advance_care_location": {
+          "label": "Miejsce przechowywania decyzji z wyprzedzeniem / planu opieki",
+          "placeholder": "Gdzie przechowywany jest dokument; ta notatka nie zastępuje dokumentu"
+        }
+      }
+    },
+    "insurancePolicies": {
+      "title": "Polisy ubezpieczeniowe",
+      "description": "Ubezpieczenia prywatne oraz oferowane przez pracodawcę. Dostęp do NHS nie jest prywatną polisą ubezpieczenia zdrowotnego.",
+      "columns": {
+        "insured_name": {
+          "label": "Ubezpieczający",
+          "placeholder": "Imię i nazwisko na polisie",
+          "errors": {
+            "required": "Ubezpieczający jest wymagany"
+          }
+        },
+        "insurance_type": {
+          "label": "Rodzaj ochrony",
+          "errors": {
+            "required": "Wybierz rodzaj ubezpieczenia"
+          }
+        },
+        "provider": {
+          "label": "Ubezpieczyciel / dostawca",
+          "placeholder": "Ubezpieczyciel",
+          "errors": {
+            "required": "Dostawca jest wymagany"
+          }
+        },
+        "policy_no": {
+          "label": "Numer polisy",
+          "placeholder": "Numer polisy",
+          "errors": {
+            "required": "Numer polisy jest wymagany"
+          }
+        },
+        "beneficiary": {
+          "label": "Osoby objęte ubezpieczeniem / uposażony",
+          "placeholder": "Zgodnie z danymi ubezpieczyciela"
+        },
+        "claims_contact": {
+          "label": "Kontakt w sprawie roszczeń",
+          "placeholder": "Telefon, e-mail lub adres URL do zgłaszania roszczeń"
+        },
+        "premium_amount": {
+          "label": "Składka i częstotliwość płatności",
+          "placeholder": "Kwota i częstotliwość płatności (miesięcznie / rocznie)"
+        },
+        "renewal_date": {
+          "label": "Data odnowienia / przeglądu"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania dokumentu polisy",
+          "placeholder": "Bezpieczne miejsce przechowywania"
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "Rachunki bankowe",
+      "description": "Rachunki bieżące, oszczędnościowe i gotówkowe. Brytyjskie sort code mają zwykle sześć cyfr, a numery rachunków zwykle osiem cyfr; akceptowane dane należy potwierdzić u dostawcy.",
+      "columns": {
+        "holder_name": {
+          "label": "Posiadacz/posiadacze rachunku",
+          "placeholder": "Imię i nazwisko (imiona i nazwiska) na rachunku",
+          "errors": {
+            "required": "Posiadacz rachunku jest wymagany"
+          }
+        },
+        "bank_name": {
+          "label": "Bank / Building Society (towarzystwo budowlane)",
+          "placeholder": "Nazwa instytucji",
+          "errors": {
+            "required": "Nazwa instytucji jest wymagana"
+          }
+        },
+        "account_type": {
+          "label": "Rodzaj rachunku"
+        },
+        "account_no": {
+          "label": "Numer rachunku",
+          "placeholder": "Numer rachunku"
+        },
+        "sort_code": {
+          "label": "Sort code",
+          "placeholder": "12-34-56"
+        },
+        "iban_bic": {
+          "label": "IBAN / BIC (jeśli dotyczy)",
+          "placeholder": "Dla płatności międzynarodowych"
+        },
+        "joint_details": {
+          "label": "Współposiadacz / uwagi o upoważnieniach",
+          "placeholder": "Imiona i nazwiska oraz istotne ustalenia dotyczące rachunku"
+        },
+        "provider_contact": {
+          "label": "Kontakt do instytucji",
+          "placeholder": "Dane kontaktowe działu ds. osób po stracie bliskich lub obsługi klienta"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania wyciągów / dokumentów"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "Oszczędności i inwestycje",
+      "description": "Inwestycje, produkty oszczędnościowe i inne aktywa finansowe. Wartości są opcjonalne i w przypadku ich podania należy uwzględnić datę, na którą są aktualne.",
+      "columns": {
+        "asset_type": {
+          "label": "Rodzaj aktywów"
+        },
+        "provider": {
+          "label": "Dostawca / instytucja",
+          "placeholder": "Dostawca lub instytucja"
+        },
+        "account_reference": {
+          "label": "Rachunek lub numer referencyjny",
+          "placeholder": "Numer rachunku lub polisy"
+        },
+        "owner": {
+          "label": "Właściciel(e)",
+          "placeholder": "Wyłączna, wspólna lub inna forma własności"
+        },
+        "beneficiary": {
+          "label": "Uposażony / wskazanie",
+          "placeholder": "Zgodnie z danymi dostawcy"
+        },
+        "value": {
+          "label": "Wartość przybliżona",
+          "placeholder": "Opcjonalne oszacowanie w GBP",
+          "errors": {
+            "min": "Wprowadź wartość nieujemną"
+          }
+        },
+        "contact_location": {
+          "label": "Kontakt do dostawcy / dokumenty",
+          "placeholder": "Dane kontaktowe lub miejsce przechowywania zabezpieczonej dokumentacji"
+        }
+      }
+    },
+    "pensions": {
+      "title": "Emerytury",
+      "description": "Emerytury państwowe, pracownicze, indywidualne i ze zdefiniowanym świadczeniem. Zapisz dane kontaktowe funduszy oraz wskazanych beneficjentów; o uprawnieniach decydują zasady dostawcy.",
+      "columns": {
+        "pension_type": {
+          "label": "Rodzaj emerytury",
+          "errors": {
+            "required": "Wybierz rodzaj emerytury"
+          }
+        },
+        "provider": {
+          "label": "Fundusz / dostawca",
+          "placeholder": "Fundusz emerytalny lub dostawca",
+          "errors": {
+            "required": "Fundusz lub dostawca jest wymagany"
+          }
+        },
+        "employer": {
+          "label": "Pracodawca (w przypadku emerytury pracowniczej)",
+          "placeholder": "Obecny lub były pracodawca"
+        },
+        "member_reference": {
+          "label": "Numer uczestnika / polisy",
+          "placeholder": "Numer referencyjny"
+        },
+        "contact": {
+          "label": "Kontakt do funduszu",
+          "placeholder": "Telefon, adres e-mail lub strona internetowa"
+        },
+        "beneficiary": {
+          "label": "Beneficjent / wyrażenie woli",
+          "placeholder": "Gdzie zapisano dane dotyczące wskazania beneficjenta"
+        },
+        "value": {
+          "label": "Przybliżona wartość / świadczenie",
+          "placeholder": "Szacunkowa wartość i data wyceny (opcjonalnie)"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania zestawienia",
+          "placeholder": "Bezpieczne miejsce przechowywania"
+        }
+      }
+    },
+    "property": {
+      "title": "Nieruchomość",
+      "description": "Nieruchomości mieszkalne, na wynajem i inne. Zasady własności i tytułu prawnego są różne; miej pod ręką oficjalne dokumenty tytułu własności i kredytu hipotecznego.",
+      "columns": {
+        "address": {
+          "label": "Adres nieruchomości i kod pocztowy",
+          "placeholder": "Pełny adres",
+          "errors": {
+            "required": "Adres nieruchomości jest wymagany"
+          }
+        },
+        "ownership_type": {
+          "label": "Forma własności / posiadania"
+        },
+        "owners": {
+          "label": "Właściciele i uwagi dotyczące własności",
+          "placeholder": "Imiona i nazwiska oraz zapisane udziały, jeśli są znane"
+        },
+        "title_number": {
+          "label": "Numer tytułu własności w Land Registry",
+          "placeholder": "Jeśli jest znany"
+        },
+        "mortgage_details": {
+          "label": "Kredytodawca / numer kredytu hipotecznego",
+          "placeholder": "Kredytodawca i numer rachunku; nie podawaj haseł"
+        },
+        "insurer": {
+          "label": "Ubezpieczyciel budynku / zawartości",
+          "placeholder": "Dostawca i numer polisy"
+        },
+        "value": {
+          "label": "Przybliżona wartość i data",
+          "placeholder": "Opcjonalna wycena i data"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania dokumentów tytułu własności / kredytu hipotecznego",
+          "placeholder": "Bezpieczne miejsce przechowywania"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "Pożyczki i zobowiązania",
+      "description": "Kredyty hipoteczne, kredyty, pożyczki studenckie, zobowiązania podatkowe i inne długi. Zapisz współkredytobiorców lub poręczycieli i skontaktuj się z kredytodawcą przed podjęciem działań.",
+      "columns": {
+        "creditor": {
+          "placeholder": "Instytucja"
+        },
+        "account_reference": {
+          "placeholder": "Numer referencyjny"
+        },
+        "borrowers": {
+          "label": "Kredytobiorca(y) / Poręczyciel",
+          "placeholder": "Imiona i nazwiska oraz wspólna odpowiedzialność, jeśli dotyczy"
+        },
+        "balance": {
+          "label": "Przybliżone saldo",
+          "placeholder": "Opcjonalne saldo w GBP",
+          "errors": {
+            "min": "Wprowadź wartość nieujemną"
+          }
+        },
+        "payment_details": {
+          "label": "Szczegóły płatności / odnowienia",
+          "placeholder": "Kwota, częstotliwość lub data następnego przeglądu"
+        },
+        "contact_location": {
+          "placeholder": "Dane kontaktowe lub miejsce przechowywania zabezpieczonej dokumentacji"
+        }
+      }
+    },
+    "employmentIncomeAndBenefits": {
+      "title": "Zatrudnienie, dochody i świadczenia",
+      "description": "Zatrudnienie, działalność gospodarcza, regularne dochody i kontakty w sprawie świadczeń, które mogą mieć znaczenie dla gospodarstwa domowego lub spadku.",
+      "columns": {
+        "income_type": {
+          "label": "Rodzaj dochodu / świadczenia",
+          "errors": {
+            "required": "Wybierz rodzaj dochodu lub świadczenia"
+          }
+        },
+        "organisation": {
+          "label": "Pracodawca / organizacja wypłacająca",
+          "placeholder": "Instytucja lub dział"
+        },
+        "contact_reference": {
+          "label": "Kontakt / numer w systemie płacowym",
+          "placeholder": "Numer referencyjny działu kadr, płac, doradcy lub wniosku"
+        },
+        "amount_frequency": {
+          "label": "Przybliżona kwota i częstotliwość",
+          "placeholder": "Opcjonalnie, na przykład miesięczny dochód netto"
+        },
+        "survivor_details": {
+          "label": "Osoby na utrzymaniu / świadczenie dla osoby pozostałej przy życiu",
+          "placeholder": "Gdzie zapisano warunki funduszu lub świadczenia"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania dokumentów",
+          "placeholder": "Miejsce przechowywania paska wypłaty, P60, pisma o przyznaniu świadczenia lub umowy"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "Rejestry podatkowe i urzędowe",
+      "description": "Wyłącznie dane referencyjne. Nigdy nie przechowuj tutaj haseł do Government Gateway, kodów uwierzytelniających ani danych zabezpieczających kart bankowych.",
+      "columns": {
+        "authority": {
+          "placeholder": "HMRC, rada lokalna, Student Loans Company lub inna instytucja"
+        },
+        "reference": {
+          "placeholder": "Numer konta lub numer referencyjny; opcjonalnie"
+        },
+        "authority_period": {
+          "label": "Władze lokalne / rok podatkowy",
+          "placeholder": "Jeśli dotyczy"
+        },
+        "adviser": {
+          "label": "Księgowy / doradca"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania ostatniego zeznania / korespondencji"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "Planowanie prawne i spadkowe",
+      "description": "Zapisz istnienie, jurysdykcję, kluczowe osoby, datę przeglądu i bezpieczne miejsce przechowywania dokumentów prawnych. Lista kontaktów nie zastępuje ważnego dokumentu.",
+      "columns": {
+        "jurisdiction": {
+          "label": "Jurysdykcja"
+        },
+        "review_date": {
+          "label": "Data sporządzenia / ostatniego przeglądu"
+        },
+        "appointed_person": {
+          "label": "Wykonawca testamentu / pełnomocnik / powiernik",
+          "placeholder": "Imię i nazwisko oraz dane kontaktowe, jeśli to stosowne"
+        },
+        "professional_contact": {
+          "label": "Solicitor (radca prawny) / kontakt zawodowy",
+          "placeholder": "Kancelaria lub firma, doradca i dane kontaktowe"
+        },
+        "document_location": {
+          "placeholder": "Bezpieczne miejsce przechowywania; zaznacz, jeśli zarejestrowano w OPG"
+        },
+        "instructions": {
+          "label": "Ważne instrukcje",
+          "placeholder": "Gdzie znaleźć formalne instrukcje; unikaj powielania poufnych treści"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "Wskaż, gdzie przechowywane są oryginały i kopie, a nie same dokumenty.",
+      "columns": {
+        "location": {
+          "placeholder": "Fizyczne lub bezpieczne cyfrowe miejsce przechowywania",
+          "errors": {
+            "required": "Miejsce przechowywania dokumentu jest wymagane"
+          }
+        },
+        "contact": {
+          "placeholder": "Osoba zaufana, solicitor lub instytucja"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "Konta i urządzenia cyfrowe",
+      "description": "Sporządź wykaz ważnych kont, urządzeń i sposobów odzyskiwania dostępu. Nie wpisuj haseł, kodów PIN, odpowiedzi na pytania zabezpieczające, kodów jednorazowych ani kluczy odzyskiwania. Jeśli to możliwe, skorzystaj z funkcji dostępu awaryjnego w menedżerze haseł.",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "Nazwa użytkownika lub adres e-mail konta, jeśli bezpiecznie jest je zapisać"
+        },
+        "recovery_method": {
+          "label": "Metoda odzyskiwania / uwierzytelniania dwuskładnikowego",
+          "placeholder": "Opisz metodę, a nie kody ani tajne wartości"
+        },
+        "legacy_contact": {
+          "placeholder": "Osoba i sposób skontaktowania się z nią"
+        },
+        "instructions_location": {
+          "label": "Instrukcje / bezpieczne miejsce przechowywania",
+          "placeholder": "Dostęp awaryjny w menedżerze haseł lub bezpieczne miejsce przechowywania instrukcji"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "Inne praktyczne informacje dla zaufanych członków rodziny lub przedstawicieli.",
+      "fields": {
+        "notes": {
+          "placeholder": "Dodaj informacje niepoufne lub wskaż bezpieczne miejsce ich przechowywania"
+        }
+      }
+    }
+  },
+  "options": {
+    "gb_nation": {
+      "england": "Anglia",
+      "scotland": "Szkocja",
+      "wales": "Walia"
+    },
+    "insurance_type": {
+      "private_medical": "Prywatna opieka medyczna",
+      "pet": "Zwierzę domowe"
+    },
+    "account_type": {
+      "cash_isa": "Cash ISA",
+      "mobile_phone_provider": "Dostawca usług telefonii komórkowej / telefonicznych"
+    },
+    "asset_type": {
+      "stocks_and_shares_isa": "Stocks and Shares ISA",
+      "premium_bonds_ns_i": "Premium Bonds / NS&I",
+      "funds": "Fundusze",
+      "cash_savings": "Oszczędności gotówkowe"
+    },
+    "pension_type": {
+      "state_pension": "Emerytura państwowa",
+      "workplace_defined_contribution": "Pracownicza ze zdefiniowaną składką",
+      "workplace_defined_benefit": "Pracownicza ze zdefiniowanym świadczeniem",
+      "personal_pension": "Emerytura indywidualna",
+      "sipp": "SIPP",
+      "annuity": "Renta annuitetowa",
+      "public_service_pension": "Emerytura w służbie publicznej",
+      "other": "Inne"
+    },
+    "ownership_type": {
+      "sole_owner": "Wyłączny właściciel",
+      "joint_tenants": "Współwłaściciele (joint tenants)",
+      "tenants_in_common": "Współwłaściciele w częściach ułamkowych (tenants in common)",
+      "leaseholder": "Dzierżawca (leaseholder)",
+      "rented": "Wynajmowana",
+      "other": "Inne"
+    },
+    "liability_type": {
+      "business_loan": "Pożyczka firmowa"
+    },
+    "income_type": {
+      "self_employment": "Samozatrudnienie",
+      "company_directorship": "Stanowisko dyrektora spółki",
+      "workplace_pension": "Emerytura pracownicza",
+      "universal_credit": "Universal Credit",
+      "other_dwp_benefit": "Inne świadczenie DWP",
+      "social_security_scotland_benefit": "Świadczenie Social Security Scotland"
+    },
+    "record_type": {
+      "hmrc_self_assessment": "HMRC Self Assessment (samodzielne rozliczenie podatkowe)",
+      "unique_taxpayer_reference_utr": "Unikalny numer podatnika (UTR)",
+      "vat": "VAT",
+      "corporation_tax": "Podatek od osób prawnych (Corporation Tax)",
+      "council_tax": "Council Tax",
+      "dvla_vehicle": "DVLA / pojazd"
+    },
+    "document_type": {
+      "executor_appointment": "Powołanie wykonawcy testamentu",
+      "lasting_power_attorney_property": "Trwałe pełnomocnictwo (LPA) - mienie i sprawy finansowe",
+      "lasting_power_attorney_health": "Trwałe pełnomocnictwo (LPA) - zdrowie i opieka",
+      "continuing_power_attorney": "Trwałe pełnomocnictwo (Continuing Power of Attorney) - Szkocja",
+      "welfare_power_attorney_scotland": "Pełnomocnictwo w sprawach opieki (Welfare Power of Attorney) - Szkocja",
+      "advance_decision_advance": "Zawczasu wyrażona odmowa leczenia / dyrektywa zawczasowa",
+      "guardianship_childcare_plan": "Opieka prawna / plan opieki nad dziećmi",
+      "birth_adoption_certificate": "Akt urodzenia / adopcji",
+      "driving_licence": "Prawo jazdy",
+      "national_insurance_record": "Dokumentacja National Insurance",
+      "nhs_gp_records": "Dokumentacja NHS / lekarza rodzinnego (GP)",
+      "marriage_civil_partnership": "Akt małżeństwa / zawarcia związku partnerskiego",
+      "will_power_of_attorney": "Testament / pełnomocnictwo",
+      "pension_records": "Dokumentacja emerytalna",
+      "tax_returns_p60": "Zeznania podatkowe / P60",
+      "vehicle_v5_c": "Dowód rejestracyjny pojazdu V5C",
+      "education_professional_records": "Dokumentacja edukacyjna / zawodowa"
+    },
+    "jurisdiction": {
+      "england": "Anglia",
+      "wales": "Walia",
+      "scotland": "Szkocja"
+    },
+    "account_preference": {
+      "transfer_memorialise": "Przeniesienie / konto pamięci"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_27": "Jeśli ktoś znajduje się w bezpośrednim niebezpieczeństwie lub zagrożeniu życia, zadzwoń pod numer 999 lub 112. Podaj operatorowi dokładną lokalizację i kod pocztowy.",
+      "item_25": "W sprawie pilnej porady medycznej, gdy nie ma zagrożenia życia, skorzystaj z NHS 111 lub odpowiedniej usługi NHS w danym kraju; zasady korzystania z usług różnią się w poszczególnych częściach Wielkiej Brytanii.",
+      "item_47": "Znajdź wyeksportowany plik ZIP i wypakuj go do prywatnego, bezpiecznego folderu. Zachowaj nietkniętą kopię oryginalnego eksportu.",
+      "item_64": "Zacznij od kontaktów awaryjnych, informacji o zdrowiu, miejsc przechowywania dokumentów prawnych, ubezpieczeń, rachunków bankowych, emerytur i podstawowych rachunków.",
+      "item_03": "Nie korzystaj z kart bankowych, bankowości internetowej, haseł ani urządzeń innej osoby bez odpowiedniego upoważnienia. Skontaktuj się z właściwym dostawcą i postępuj zgodnie z jego procedurą dotyczącą żałoby.",
+      "item_63": "Udostępniaj pakiet wyłącznie zaufanym osobom, które go potrzebują. Nie umieszczaj w eksportowanych plikach haseł, kodów PIN, kodów jednorazowych ani kluczy odzyskiwania."
+    },
+    "legalNotes": {
+      "item_123": "Niniejszy przewodnik zawiera ogólne informacje i nie stanowi porady prawnej, podatkowej, ubezpieczeniowej ani finansowej. Zasady zależą od okoliczności sprawy i właściwej jurysdykcji w Wielkiej Brytanii.",
+      "item_28": "Wielka Brytania oznacza Anglię, Szkocję i Walię; Irlandia Północna nie jest objęta tą konfiguracją dla Wielkiej Brytanii i obowiązują w niej odrębne procedury.",
+      "item_103": "Poświadczenie spadkowe (probate) w Anglii i Walii oraz confirmation w Szkocji nie są wymienne. Szkocja ma odrębne zasady dotyczące dziedziczenia, spadku i pełnomocnictw; uzyskaj poradę dotyczącą właściwej jurysdykcji.",
+      "item_37": "W Anglii, Szkocji i Walii, według GOV.UK, usługa Tell Us Once może być dostępna po rejestracji zgonu lub po stosownym poświadczeniu przez koronera. Wyłączone są Irlandia Północna oraz osoby na stałe mieszkające za granicą; sprawdź aktualne warunki uprawnień i wykorzystaj numer referencyjny w podanym okresie ważności.",
+      "item_115": "Tell Us Once nie powiadamia każdej prywatnej organizacji. Banki, kredytodawcy hipoteczni, ubezpieczyciele, pracodawcy oraz wiele indywidualnych lub pracowniczych funduszy emerytalnych mogą nadal wymagać bezpośredniego kontaktu.",
+      "item_17": "Nie dziel spadku, nie zakładaj, że dany rachunek przechodzi automatycznie, i nie spłacaj cudzych długów bez potwierdzenia uprawnień, własności i obowiązujących przepisów.",
+      "item_76": "Oficjalne wskazówki: Co zrobić, gdy ktoś umrze: https://www.gov.uk/when-someone-dies",
+      "item_74": "Oficjalne wskazówki: Tell Us Once: https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once",
+      "item_64": "Oficjalne wskazówki: Ubieganie się o poświadczenie spadkowe (probate) w Anglii i Walii: https://www.gov.uk/applying-for-probate",
+      "item_72": "Oficjalne wskazówki: Spadki po zmarłych w Szkocji: https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/",
+      "item_69": "Oficjalne wskazówki: Numer National Insurance: https://www.gov.uk/find-national-insurance-number",
+      "item_70": "Oficjalne wskazówki: Numer NHS: https://www.nhs.uk/nhs-services/find-nhs-number/",
+      "item_71": "Oficjalne wskazówki: Pension Tracing Service: https://www.gov.uk/find-pension-contact-details",
+      "item_67": "Oficjalne wskazówki: Sporządzanie testamentu: https://www.gov.uk/make-will",
+      "item_68": "Oficjalne wskazówki: Zarządzanie trwałym pełnomocnictwem: https://www.gov.uk/manage-lasting-power-attorney"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "Dane identyfikacyjne i kontaktowe służące do dopasowania rejestrów oraz wsparcia procesów rodzinnych, medycznych, finansowych i urzędowych.",
+        "usefulFor": {
+          "item_11": "Kontakty awaryjne",
+          "item_31": "Usługi NHS i lekarza rodzinnego (GP)",
+          "item_18": "HMRC i inne instytucje publiczne"
+        },
+        "firstActions": {
+          "item_08": "Sprawdź pisownię i datę urodzenia w oficjalnych dokumentach",
+          "item_22": "Przechowuj numer National Insurance i numer NHS w bezpiecznym miejscu",
+          "item_05": "Sprawdź, czy adres, e-mail i numer telefonu są aktualne"
+        },
+        "criticalFields": {
+          "item_12": "Numer National Insurance (NI number)",
+          "item_14": "Numer NHS"
+        }
+      },
+      "emergencyContacts": {
+        "description": "Zaufane osoby, z którymi należy się skontaktować, oraz role, jakie mogą pełnić. Samo umieszczenie na liście nie daje uprawnień prawnych.",
+        "usefulFor": {
+          "item_14": "Pracownicy medyczni"
+        },
+        "firstActions": {
+          "item_05": "Skontaktuj się z osobą wskazaną na daną sytuację",
+          "item_01": "Sprawdź, czy dane kontaktowe są aktualne",
+          "item_03": "Upewnij się, że wskazani pełnomocnicy lub wykonawcy testamentu mają kopie formalnych dokumentów"
+        },
+        "criticalFields": {
+          "item_09": "Rola lub instrukcje"
+        }
+      },
+      "healthAndCareInformation": {
+        "description": "Informacje o zdrowiu, dane lekarza rodzinnego (GP), alergie, przyjmowane leki i miejsca przechowywania dokumentów dotyczących opieki.",
+        "usefulFor": {
+          "item_07": "Rodzina i wyznaczone osoby podejmujące decyzje w sprawach opieki"
+        },
+        "firstActions": {
+          "item_08": "Zadzwoń pod numer 999 w przypadku zagrożenia życia",
+          "item_19": "Przekaż lekarzom znane alergie i aktualnie przyjmowane leki",
+          "item_13": "Odszukaj wszelkie formalne zawczasu wyrażone decyzje, plany opieki lub pełnomocnictwa"
+        },
+        "criticalFields": {
+          "item_06": "Przychodnia GP"
+        }
+      },
+      "insurancePolicies": {
+        "description": "Prywatne, pracownicze, domowe, komunikacyjne i inne ubezpieczenia oraz informacje potrzebne do znalezienia warunków polis.",
+        "usefulFor": {
+          "item_03": "Ubezpieczeni i beneficjenci",
+          "item_01": "Przedstawiciele rodziny",
+          "item_02": "Ubezpieczyciele i zespoły ds. roszczeń"
+        },
+        "firstActions": {
+          "item_03": "Odszukaj aktualny wykaz polisy i kontakt w sprawie roszczeń",
+          "item_01": "Sprawdź u ubezpieczyciela status polisy, beneficjentów, wyłączenia i wymagania dotyczące roszczeń",
+          "item_02": "Nie zakładaj, że ochrona NHS jest taka sama jak prywatne ubezpieczenie"
+        },
+        "criticalFields": {
+          "item_02": "Rodzaj ochrony",
+          "item_03": "Ubezpieczyciel / dostawca",
+          "item_04": "Numer polisy",
+          "item_01": "Kontakt w sprawie roszczeń"
+        }
+      },
+      "bankAccounts": {
+        "description": "Odniesienia do rachunków bieżących i oszczędnościowych, które pomagają zidentyfikować dostawców i ustalenia dotyczące własności.",
+        "usefulFor": {
+          "item_01": "Posiadacze rachunków",
+          "item_06": "Wykonawcy testamentu lub zarządcy spadku",
+          "item_03": "Banki i towarzystwa budowlane (building societies)"
+        },
+        "firstActions": {
+          "item_06": "Potwierdź z bankiem własność rachunku oraz wszelkie ustalenia dotyczące współwłaścicieli",
+          "item_01": "Zapytaj bank o procedurę dotyczącą żałoby, zanim podejmiesz jakiekolwiek zmiany",
+          "item_12": "Miej pod ręką ostatnie wyciągi i numery referencyjne rachunków"
+        },
+        "criticalFields": {
+          "item_04": "Bank / Building Society (towarzystwo budowlane)",
+          "item_15": "Sort code",
+          "item_13": "Współposiadacz / uwagi o upoważnieniach"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "Konta ISA, produkty NS&I, inwestycje i inne aktywa przechowywane u dostawców usług finansowych.",
+        "usefulFor": {
+          "item_04": "Wykonawcy testamentu lub zarządcy spadku",
+          "item_06": "Doradcy finansowi",
+          "item_09": "Dostawcy usług inwestycyjnych"
+        },
+        "firstActions": {
+          "item_03": "Sprawdź dokumenty dotyczące własności oraz wskazania beneficjenta lub osoby uprawnionej",
+          "item_17": "Poproś dostawców o aktualne wyceny",
+          "item_10": "Nie sprzedawaj ani nie przenoś aktywów, dopóki upoważniony przedstawiciel nie sprawdzi obowiązujących zasad"
+        },
+        "criticalFields": {
+          "item_03": "Rachunek lub numer referencyjny",
+          "item_13": "Uposażony / wskazanie"
+        }
+      },
+      "pensions": {
+        "description": "Dokumenty dotyczące emerytury państwowej, zakładowej, indywidualnej i w służbie publicznej oraz dane kontaktowe dostawców.",
+        "usefulFor": {
+          "item_03": "Administratorzy programów emerytalnych",
+          "item_02": "Wykonawcy testamentu lub zarządcy spadku",
+          "item_01": "Osoby na utrzymaniu i spadkobiercy"
+        },
+        "firstActions": {
+          "item_02": "Skontaktuj się z każdym programem emerytalnym, aby potwierdzić świadczenia, opcje i etapy składania wniosku",
+          "item_01": "Sprawdź w programie emerytalnym wszelkie wyrażone życzenia (expression of wish) lub wskazanie beneficjenta",
+          "item_03": "Jeśli dostawca jest nieznany, skorzystaj z serwisu Pension Tracing Service na GOV.UK; wskazuje on dane kontaktowe, a nie wysokość emerytury"
+        },
+        "criticalFields": {
+          "item_03": "Rodzaj emerytury",
+          "item_04": "Fundusz / dostawca",
+          "item_02": "Numer uczestnika / polisy",
+          "item_01": "Beneficjent / wyrażenie woli"
+        }
+      },
+      "property": {
+        "description": "Adresy nieruchomości, własność, kredyt hipoteczny, tytuł prawny i dokumenty ubezpieczeniowe.",
+        "usefulFor": {
+          "item_02": "Wykonawcy testamentu lub zarządcy spadku",
+          "item_03": "Kredytodawcy hipoteczni",
+          "item_01": "Prawnicy ds. przeniesienia własności (conveyancers) i specjaliści ds. nieruchomości"
+        },
+        "firstActions": {
+          "item_03": "Odszukaj dokumenty dotyczące tytułu prawnego i kredytu hipotecznego",
+          "item_01": "Potwierdź w odpowiednich instytucjach zarejestrowanego właściciela i ewentualny kredyt hipoteczny",
+          "item_02": "Uzyskaj poradę właściwą dla danej jurysdykcji przed przeniesieniem lub sprzedażą nieruchomości"
+        },
+        "criticalFields": {
+          "item_04": "Adres nieruchomości i kod pocztowy",
+          "item_03": "Forma własności / posiadania",
+          "item_01": "Numer tytułu własności w Land Registry",
+          "item_02": "Kredytodawca / numer kredytu hipotecznego"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "Długi i cykliczne zobowiązania, w tym obowiązki współkredytobiorcy lub poręczyciela.",
+        "usefulFor": {
+          "item_06": "Wykonawcy testamentu lub zarządcy spadku",
+          "item_07": "Planowanie budżetu domowego"
+        },
+        "firstActions": {
+          "item_12": "Skontaktuj się z wierzycielami, korzystając z ich procedury dotyczącej żałoby lub obsługi rachunku",
+          "item_07": "Sprawdź, kto ponosi odpowiedzialność wynikającą z umowy, zanim dokonasz jakichkolwiek płatności",
+          "item_13": "Prowadź rejestr sald, korespondencji i podjętych decyzji"
+        },
+        "criticalFields": {
+          "item_01": "Przybliżone saldo"
+        }
+      },
+      "employmentIncomeAndBenefits": {
+        "description": "Dane dotyczące pracodawcy, dochodów i świadczeń, które mogą pomóc w ustaleniu bieżącego wsparcia dla gospodarstwa domowego lub świadczeń rodzinnych po zmarłym.",
+        "usefulFor": {
+          "item_02": "Dział kadr i płac pracodawcy",
+          "item_01": "DWP lub Social Security Scotland",
+          "item_04": "Administratorzy emerytur",
+          "item_03": "Przedstawiciele rodziny"
+        },
+        "firstActions": {
+          "item_02": "Skontaktuj się z pracodawcą lub administratorem świadczeń, aby potwierdzić uprawnienia i dalsze kroki",
+          "item_01": "Sprawdź, czy jakieś świadczenie lub emeryturę trzeba zgłosić oddzielnie",
+          "item_03": "Przechowuj ostatnie odcinki wypłat, dokumenty P60 i pisma o przyznaniu świadczeń"
+        },
+        "criticalFields": {
+          "item_03": "Rodzaj dochodu / świadczenia",
+          "item_02": "Pracodawca / organizacja wypłacająca",
+          "item_01": "Kontakt / numer w systemie płacowym"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "Numery referencyjne HMRC, urzędu gminy (council), pożyczki studenckiej i kont rządowych; w tym miejscu nigdy nie wolno przechowywać danych uwierzytelniających.",
+        "usefulFor": {
+          "item_07": "HMRC",
+          "item_27": "Student Loans Company",
+          "item_28": "Doradcy podatkowi"
+        },
+        "firstActions": {
+          "item_18": "Korzystaj z oficjalnych usług GOV.UK i sprawdzaj aktualne wymogi",
+          "item_02": "Przechowuj dokumenty podatkowe i korespondencję dla upoważnionego przedstawiciela",
+          "item_09": "Nigdy nie udostępniaj haseł do Government Gateway ani kodów jednorazowych"
+        },
+        "criticalFields": {
+          "item_02": "Miejsce przechowywania ostatniego zeznania / korespondencji"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "Testamenty, pełnomocnictwa, wcześniejsze decyzje dotyczące leczenia (advance decisions) i wyznaczeni przedstawiciele. Zasady i nazwy dokumentów różnią się w poszczególnych częściach Wielkiej Brytanii.",
+        "usefulFor": {
+          "item_07": "Wykonawcy testamentu i zarządcy spadku",
+          "item_04": "Pełnomocnicy i powiernicy (trustees)",
+          "item_18": "Solicitorzy (radcy prawni) i sądy"
+        },
+        "firstActions": {
+          "item_08": "Odszukaj oryginał lub zarejestrowany dokument i potwierdź jego jurysdykcję",
+          "item_09": "W przypadku Anglii i Walii sprawdź, czy trwałe pełnomocnictwo (LPA) jest zarejestrowane, zanim pełnomocnik zacznie działać",
+          "item_10": "W przypadku Szkocji stosuj szkockie procedury dotyczące pełnomocnictw i spadków; uzyskaj lokalną poradę prawną"
+        },
+        "criticalFields": {
+          "item_08": "Jurysdykcja",
+          "item_04": "Wykonawca testamentu / pełnomocnik / powiernik"
+        }
+      },
+      "importantDocuments": {
+        "description": "Wykaz miejsc, w których przechowywane są dokumenty urzędowe i oryginały dokumentów.",
+        "usefulFor": {
+          "item_07": "Członkowie rodziny",
+          "item_04": "Wykonawcy testamentu lub zarządcy spadku",
+          "item_12": "Solicitorzy (radcy prawni) i instytucje finansowe"
+        },
+        "firstActions": {
+          "item_07": "Zabezpiecz oryginały i poinformuj odpowiedniego przedstawiciela, gdzie się znajdują",
+          "item_01": "Sprawdź, czy zapisano aktualną wersję każdego dokumentu",
+          "item_03": "Nie umieszczaj oryginałów dokumentów tożsamości ani dokumentów finansowych w niezabezpieczonym, współdzielonym miejscu"
+        }
+      },
+      "digitalAccountsAndDevices": {
+        "description": "Spis i plan odzyskiwania usług cyfrowych oraz urządzeń. Ta sekcja celowo nie obejmuje haseł ani danych uwierzytelniających.",
+        "usefulFor": {
+          "item_06": "Zaufana osoba odpowiedzialna za dziedzictwo cyfrowe",
+          "item_03": "Wykonawcy testamentu lub zarządcy spadku"
+        },
+        "firstActions": {
+          "item_10": "Skorzystaj z oficjalnej procedury dostawcy dotyczącej kont po śmierci użytkownika lub żałoby",
+          "item_09": "Skorzystaj z dostępu awaryjnego w menedżerze haseł zamiast umieszczać dane logowania w tym eksporcie",
+          "item_03": "Zabezpiecz urządzenia i metody odzyskiwania dostępu; nie omijaj mechanizmów kontroli dostępu"
+        },
+        "criticalFields": {
+          "item_05": "Metoda odzyskiwania / uwierzytelniania dwuskładnikowego"
+        }
+      },
+      "additionalDetails": {
+        "description": "Inne praktyczne uwagi, które nie pasują do żadnej innej sekcji. Nie umieszczaj tutaj haseł ani kodów dostępu.",
+        "usefulFor": {
+          "item_11": "Zaufani członkowie rodziny",
+          "item_05": "Wykonawcy testamentu lub zarządcy spadku"
+        },
+        "firstActions": {
+          "item_01": "Sprawdź, czy notatka odsyła do formalnego dokumentu lub kontaktu z profesjonalistą",
+          "item_05": "Dbaj o aktualność informacji i ogranicz dostęp do zaufanych osób"
+        }
+      }
+    },
+    "generalGuidance": {
+      "fileStructure": {
+        "item_10": "Eksport jest spakowany jako plik ZIP zawierający dostępny arkusz kalkulacyjny, plik PDF oraz niniejszy przewodnik dostępu.",
+        "item_14": "Traktuj te pliki jako wysoce poufne: mogą zawierać odniesienia do dokumentów tożsamości, kont, danych zdrowotnych i dokumentów prawnych.",
+        "item_06": "Zachowaj nienaruszoną kopię zapasową i zanotuj, kiedy informacje były ostatnio sprawdzane."
+      },
+      "dataAccess": {
+        "item_22": "Windows: kliknij plik ZIP prawym przyciskiem myszy i wybierz opcję Extract All (Wyodrębnij wszystko). W systemie macOS kliknij plik ZIP dwukrotnie.",
+        "item_16": "Przechowuj wyodrębnione pliki w zaszyfrowanym miejscu z kontrolą dostępu i udostępniaj je wyłącznie zaufanym przedstawicielom.",
+        "item_17": "Do przechowywania danych logowania użyj funkcji dostępu awaryjnego lub dziedziczenia w sprawdzonym menedżerze haseł; nie dodawaj haseł ani kodów odzyskiwania do tego eksportu.",
+        "item_05": "Jeśli ktoś zmarł, skontaktuj się z każdym dostawcą usług finansowych i innych oraz postępuj zgodnie z jego procedurą dotyczącą żałoby. Samo pokrewieństwo nie daje prawa dostępu do rachunku."
+      },
+      "securityTips": {
+        "item_18": "Nigdy nie przechowuj haseł, kodów PIN, kodów zabezpieczających kart, kodów jednorazowych ani kluczy odzyskiwania kont w tym pliku ani w jego eksporcie.",
+        "item_29": "Podczas udostępniania poufnych dokumentów korzystaj z szyfrowanego miejsca przechowywania i oddzielnego, bezpiecznego kanału.",
+        "item_05": "Włącz uwierzytelnianie wieloskładnikowe i dbaj o aktualność metod odzyskiwania dostępu.",
+        "item_09": "Upewnij się, że zaufana osoba wie, gdzie przechowywany jest zaszyfrowany zapis i jak skorzystać z jego upoważnionej metody dostępu.",
+        "item_21": "Przeglądaj zapis po ważnych wydarzeniach życiowych i co najmniej raz w roku; bezpiecznie usuwaj nieaktualne kopie."
+      }
+    },
+    "emergencyServices": {
+      "medical": "999 lub 112 w przypadku zagrożenia życia",
+      "police": "999 lub 112 w nagłych wypadkach; 101 w sprawach niewymagających pilnej interwencji policji w Anglii, Walii i Szkocji",
+      "fire": "999 lub 112",
+      "urgent_health_advice": "111; skorzystaj z odpowiedniej usługi NHS 111 / NHS 24 w swoim kraju"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "Ogólna lista kontrolna dla przedstawicieli rodziny po śmierci bliskiej osoby. Właściwa procedura prawna i podatkowa zależy od tego, czy odpowiednią jurysdykcją jest Anglia, Walia czy Szkocja.",
+    "meta": {
+      "title": "Plan działania dla rodziny - Wielka Brytania",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "Oficjalne wytyczne zostały sprawdzone; nie zastępują porady prawnej ani podatkowej",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "Przyjmij nasze kondolencje. Ta lista kontrolna ma pomóc w uporządkowaniu pierwszych praktycznych kroków.",
+      "howToUse": "Najpierw potwierdź jurysdykcję i swoje uprawnienia. Następnie zabezpiecz dokumenty, powiadom właściwe instytucje i w razie potrzeby skorzystaj z porady specjalisty."
+    },
+    "startHere": {
+      "0": "W przypadku bezpośredniego zagrożenia bezpieczeństwa lub nagłego wypadku medycznego zadzwoń pod numer 999 lub 112.",
+      "1": "Zarejestruj zgon i postępuj zgodnie z instrukcjami urzędnika stanu cywilnego (registrar) lub koronera (coroner); terminy i procedury różnią się między Szkocją a Anglią lub Walią.",
+      "2": "Zapytaj urzędnika stanu cywilnego, czy dostępna jest usługa Tell Us Once, i w stosownych przypadkach uzyskaj jej numer referencyjny. Usługa ta nie powiadamia wszystkich prywatnych dostawców.",
+      "3": "Odszukaj testament, ustal, kto jest wykonawcą testamentu lub właściwym przedstawicielem, i przed podjęciem działań potwierdź właściwą jurysdykcję.",
+      "4": "Zabezpiecz dokumenty dotyczące tożsamości, nieruchomości, rachunków bankowych, ubezpieczeń, emerytur, długów i podatków. Prowadź rejestr wszystkich instytucji, z którymi nawiązano kontakt.",
+      "5": "Nie uzyskuj dostępu do rachunków, nie rozdzielaj aktywów ani nie spłacaj długów, dopóki nie zostaną sprawdzone uprawnienia i wymogi dostawców."
+    },
+    "legalFramework": {
+      "0": "Anglia i Walia: procedury poświadczenia spadkowego (probate) i zarządu spadkiem; zob. GOV.UK - ubieganie się o probate.",
+      "1": "Szkocja: procedura potwierdzenia (confirmation) i szkockie procedury zarządu spadkiem; zob. Scottish Courts and Tribunals Service.",
+      "2": "Przepisy dotyczące testamentów, dziedziczenia, pełnomocnictw, podatków, świadczeń i nieruchomości mogą się różnić w zależności od jurysdykcji i indywidualnej sytuacji.",
+      "3": "Tell Us Once może powiadomić wskazane departamenty rządowe w Anglii, Szkocji i Walii, jeśli spełnione są wymogi kwalifikowalności; organizacje prywatne mogą wymagać oddzielnego powiadomienia.",
+      "4": "Oficjalne wytyczne mogą ulec zmianie. Wszystkie formularze, kryteria kwalifikowalności, opłaty i terminy potwierdź we właściwym urzędzie lub u wykwalifikowanego doradcy."
+    },
+    "phases": {
+      "0": {
+        "title": "Pierwsze czynności i dokumenty",
+        "timeframe": "Pierwsze dni",
+        "priority": "do-first",
+        "focus": "Postępuj zgodnie z oficjalnymi wytycznymi dotyczącymi rejestracji, ustal osobę odpowiedzialną i chroń ważne dokumenty.",
+        "keyActions": {
+          "0": {
+            "action": "Postępuj zgodnie z instrukcjami urzędnika stanu cywilnego, lekarza orzekającego (medical examiner) lub koronera dotyczącymi rejestracji i aktów zgonu.",
+            "priority": "do-first",
+            "why": "Procedury rejestracji i wydawania aktów zgonu zależą od jurysdykcji i są potrzebne do dalszego zarządu spadkiem.",
+            "legalRef": "https://www.gov.uk/after-a-death"
+          },
+          "1": {
+            "action": "Odszukaj testament i ustal wskazanego wykonawcę testamentu lub inną osobę uprawnioną do zajmowania się spadkiem.",
+            "priority": "do-first",
+            "why": "Tylko osoba upoważniona powinna podejmować decyzje dotyczące spadku lub kontaktować się z dostawcami jako przedstawiciel.",
+            "legalRef": "https://www.gov.uk/applying-for-probate"
+          },
+          "2": {
+            "action": "Zabezpiecz dom, dokumenty tożsamości, testament, dokumenty finansowe, urządzenia oraz wszelkie leki lub informacje dotyczące opieki, które wymagają pilnej uwagi.",
+            "priority": "do-first",
+            "why": "Chroni to majątek i pomaga przedstawicielom znaleźć informacje potrzebne w kolejnych krokach.",
+            "legalRef": "Ogólne prowadzenie dokumentacji; w pilnych kwestiach prawnych zasięgnij porady"
+          },
+          "3": {
+            "action": "Zapytaj urzędnika stanu cywilnego o kwalifikowalność do usługi Tell Us Once i zachowaj numer referencyjny oraz ewentualny podany termin.",
+            "priority": "do-soon",
+            "why": "Usługa może powiadomić wskazane instytucje publiczne, ale nie zastępuje kontaktu ze wszystkimi organizacjami prywatnymi.",
+            "legalRef": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Informacje o rejestracji zgonu i akcie zgonu",
+          "1": "Testament i ewentualne kodycyle (codicils)",
+          "2": "Dane wykonawcy testamentu lub przedstawiciela",
+          "3": "Dokumenty dotyczące National Insurance i numeru NHS",
+          "4": "Aktualne dane kontaktowe banku, ubezpieczyciela, instytucji emerytalnej i kredytodawcy hipotecznego"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Urząd stanu cywilnego / władze lokalne",
+            "name": "Właściwy urząd stanu cywilnego (register office)",
+            "use": "Procedura rejestracji i numer referencyjny Tell Us Once",
+            "url": "https://www.gov.uk/register-offices"
+          },
+          "1": {
+            "entity": "Solicitor (radca prawny)",
+            "name": "Dotychczasowy solicitor lub solicitor właściwy dla danej jurysdykcji",
+            "use": "Testament, uprawnienia, spadek i pilne kwestie prawne"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Założenie, że krewny może dysponować rachunkami bez upoważnienia",
+          "1": "Założenie, że angielska i walijska procedura probate obowiązuje również w Szkocji",
+          "2": "Udostępnianie haseł lub korzystanie z bankowości internetowej innej osoby",
+          "3": "Założenie, że Tell Us Once kontaktuje się z każdą organizacją"
+        }
+      },
+      "1": {
+        "title": "Powiadomienie dostawców i ochrona finansów",
+        "timeframe": "Pierwsze tygodnie",
+        "priority": "do-first",
+        "focus": "Powiadom instytucje publiczne i prywatnych dostawców, zapoznaj się z bieżącymi rachunkami i zachowaj dokumentację dotyczącą spadku.",
+        "keyActions": {
+          "0": {
+            "action": "Skorzystaj z Tell Us Once, jeśli spełniasz wymogi; w przeciwnym razie postępuj zgodnie z odpowiednią oficjalną procedurą powiadamiania departamentów rządowych.",
+            "priority": "do-first",
+            "why": "Może być konieczna aktualizacja danych dotyczących świadczeń, podatków, pojazdów i innych rejestrów publicznych, a usługa ma określone kryteria kwalifikowalności.",
+            "legalRef": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+          },
+          "1": {
+            "action": "Skontaktuj się z bankami, kredytodawcami hipotecznymi, ubezpieczycielami, pracodawcami, dostawcami mediów i prywatnymi programami emerytalnymi za pośrednictwem ich oficjalnych kanałów dla osób w żałobie.",
+            "priority": "do-first",
+            "why": "Tell Us Once nie powiadamia wszystkich instytucji prywatnych ani indywidualnych programów emerytalnych.",
+            "legalRef": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+          },
+          "2": {
+            "action": "Zapisz aktywa, długi, regularne płatności, własność i odpowiedzi dostawców; przed wstrzymaniem płatności lub przeniesieniem środków zasięgnij informacji.",
+            "priority": "do-soon",
+            "why": "Współwłasność, umowy i obowiązki związane ze spadkiem są różne; błędne założenia mogą powodować problemy finansowe lub prawne.",
+            "legalRef": "Warunki dostawcy oraz zasady dotyczące spadku właściwe dla danej jurysdykcji"
+          },
+          "3": {
+            "action": "Skontaktuj się z dostawcami emerytur lub skorzystaj z Pension Tracing Service, jeśli kontakt do programu emerytalnego jest nieznany.",
+            "priority": "do-soon",
+            "why": "Serwis wyszukiwania podaje dane kontaktowe, a nie potwierdzenie istnienia emerytury ani jej wysokości.",
+            "legalRef": "https://www.gov.uk/find-pension-contact-details"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Numery referencyjne rachunków i wyciągi od dostawców",
+          "1": "Zestawienia polis ubezpieczeniowych i kontakty do zgłaszania roszczeń",
+          "2": "Dane programu emerytalnego",
+          "3": "Dokumenty dotyczące kredytu hipotecznego i nieruchomości",
+          "4": "Wykaz dochodów, świadczeń, regularnych płatności i długów"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Bank lub towarzystwo budowlane (building society)",
+            "name": "Każdy właściwy dostawca",
+            "use": "Zgłoszenie żałoby i procedura dotycząca rachunku"
+          },
+          "1": {
+            "entity": "Program emerytalny",
+            "name": "Dostawcy zakładowi i indywidualni",
+            "use": "Świadczenia, wskazania beneficjentów i wymogi dotyczące wniosków",
+            "url": "https://www.gov.uk/find-pension-contact-details"
+          },
+          "2": {
+            "entity": "Ubezpieczyciel",
+            "name": "Każdy właściwy dostawca",
+            "use": "Status polisy i procedura zgłaszania roszczeń"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Założenie, że rachunki lub aktywa wspólne przechodzą w każdym przypadku w ten sam sposób",
+          "1": "Spłacanie długów z własnych środków bez sprawdzenia, kto za nie odpowiada",
+          "2": "Pominięcie prywatnej emerytury lub świadczeń od pracodawcy",
+          "3": "Traktowanie numeru referencyjnego dostawcy jako upoważnienia do dysponowania rachunkiem"
+        }
+      },
+      "2": {
+        "title": "Zarząd spadkiem, podatki i nieruchomości",
+        "timeframe": "Kolejne tygodnie i miesiące",
+        "priority": "do-soon",
+        "focus": "Potwierdź wymagane upoważnienie, wyceń spadek i dopełnij odpowiednich procedur podatkowych oraz dotyczących nieruchomości.",
+        "keyActions": {
+          "0": {
+            "action": "Zapytaj właściwe instytucje, czy potrzebne jest postanowienie (grant), i uzyskaj poradę właściwą dla jurysdykcji dotyczącą probate w Anglii lub Walii bądź confirmation w Szkocji.",
+            "priority": "do-first",
+            "why": "Wymagana procedura zależy od jurysdykcji, aktywów, własności i wymogów dostawców.",
+            "legalRef": "https://www.gov.uk/applying-for-probate"
+          },
+          "1": {
+            "action": "Ustal i wyceń aktywa i zobowiązania spadku; sprawdź wytyczne HMRC dotyczące podatku spadkowego i ewentualnych obowiązków sprawozdawczych.",
+            "priority": "do-first",
+            "why": "Wymogi dotyczące zgłaszania i opłacania podatków zależą od okoliczności spadku i aktualnych przepisów.",
+            "legalRef": "https://www.gov.uk/inheritance-tax"
+          },
+          "2": {
+            "action": "Prowadź pełną dokumentację decyzji, wycen, wydatków, korespondencji z dostawcami i podziału majątku.",
+            "priority": "do-soon",
+            "why": "Przedstawiciele mogą być zobowiązani do rozliczenia się przed spadkobiercami, wierzycielami, HMRC lub sądem.",
+            "legalRef": "Ogólne prowadzenie dokumentacji spadku"
+          },
+          "3": {
+            "action": "Sprawdź tytuł prawny, kredyt hipoteczny, ubezpieczenie i ustalenia dotyczące zamieszkiwania przed sprzedażą, przeniesieniem lub zmianą nieruchomości.",
+            "priority": "do-soon",
+            "why": "Tytuł prawny, współwłasność, kredytodawca i przepisy danej jurysdykcji mogą wpływać na to, co i kiedy można zrobić.",
+            "legalRef": "https://www.gov.uk/update-property-records-someone-dies"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Wykaz aktywów i długów z datami wycen",
+          "1": "Postanowienie o stwierdzeniu praw (grant of probate) lub szkockie confirmation, jeśli jest wymagane",
+          "2": "Korespondencja z HMRC i dokumenty podatkowe",
+          "3": "Dokumenty dotyczące tytułu prawnego do nieruchomości, kredytu hipotecznego i ubezpieczenia",
+          "4": "Dokumenty dotyczące spadkobierców i podziału majątku"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "HMRC",
+            "name": "Wytyczne HMRC dotyczące podatku spadkowego i żałoby",
+            "use": "Zgłaszanie podatków i obowiązki związane ze spadkiem",
+            "url": "https://www.gov.uk/when-someone-dies"
+          },
+          "1": {
+            "entity": "Sąd / organ właściwy w sprawach probate",
+            "name": "Organ właściwy dla danej jurysdykcji",
+            "use": "Procedura uzyskania postanowienia (grant) lub confirmation",
+            "url": "https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/"
+          },
+          "2": {
+            "entity": "Solicitor (radca prawny) lub doradca podatkowy",
+            "name": "Wykwalifikowany specjalista",
+            "use": "Porada w złożonych sprawach dotyczących spadku, podatków, nieruchomości lub spraw transgranicznych"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Zastosowanie procedury niewłaściwego kraju",
+          "1": "Rozdzielenie aktywów przed sprawdzeniem upoważnienia, podatków i wymogów wierzycieli",
+          "2": "Założenie, że postanowienie (grant) jest zawsze wymagane albo nigdy nie jest wymagane",
+          "3": "Poleganie na nieaktualnych progach podatkowych lub terminach"
+        }
+      },
+      "3": {
+        "title": "Zamknięcie spraw i przegląd planów rodzinnych",
+        "timeframe": "Po zakończeniu pilnych czynności",
+        "priority": "when-ready",
+        "focus": "Zakończ sprawy z dostawcami i przejrzyj dokumenty oraz ustalenia dotyczące pozostałych członków gospodarstwa domowego.",
+        "keyActions": {
+          "0": {
+            "action": "Potwierdź z każdą organizacją roszczenia, ostateczne rachunki, zamknięcie kont, decyzje dotyczące emerytury i dokumentację dotyczącą nieruchomości.",
+            "priority": "do-soon",
+            "why": "Każdy dostawca może mieć odrębne wymagania dotyczące dokumentacji, terminów i potwierdzeń.",
+            "legalRef": "Warunki dostawcy i oficjalne wytyczne"
+          },
+          "1": {
+            "action": "W razie potrzeby przejrzyj z wykwalifikowanymi doradcami testament, pełnomocnictwa, beneficjentów, ubezpieczenia i kontakty awaryjne pozostałych członków gospodarstwa domowego.",
+            "priority": "when-ready",
+            "why": "Sytuacja rodzinna i wyznaczone role mogły ulec zmianie.",
+            "legalRef": "https://www.gov.uk/make-will"
+          },
+          "2": {
+            "action": "Zaktualizuj wykaz majątku rodziny i kont cyfrowych, przechowując dane dostępowe w odpowiednim menedżerze haseł, a nie w tym eksporcie.",
+            "priority": "when-ready",
+            "why": "Aktualny, bezpiecznie przechowywany spis może ograniczyć zamieszanie w razie przyszłej sytuacji awaryjnej.",
+            "legalRef": "Wytyczne dostawcy dotyczące spuścizny cyfrowej"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Potwierdzenia zamknięcia i roszczeń od dostawców",
+          "1": "Aktualne dane dotyczące testamentu i pełnomocnictwa",
+          "2": "Zaktualizowane wskazania beneficjentów w ubezpieczeniach i emeryturach",
+          "3": "Zaktualizowany spis dokumentów rodzinnych i kont cyfrowych"
+        },
+        "keyContacts": {
+          "0": {
+            "entity": "Doradca finansowy",
+            "name": "Wykwalifikowany doradca",
+            "use": "Przegląd finansów gospodarstwa domowego i potrzeb w zakresie ochrony"
+          },
+          "1": {
+            "entity": "Solicitor (radca prawny)",
+            "name": "Wykwalifikowany doradca właściwy dla danej jurysdykcji",
+            "use": "Przegląd testamentów, pełnomocnictw i planowania spadkowego"
+          }
+        },
+        "criticalMistakes": {
+          "0": "Pozostawienie nieaktualnych beneficjentów lub przedstawicieli",
+          "1": "Przechowywanie danych dostępowych w niezabezpieczonym arkuszu kalkulacyjnym lub pliku PDF",
+          "2": "Niezachowanie kopii ostatecznej korespondencji z dostawcami"
+        }
+      }
+    },
+    "quickReference": {
+      "deathRegistration": {
+        "action": "Postępuj zgodnie z instrukcjami urzędnika stanu cywilnego (registrar) lub koronera (coroner). Opublikowane terminy rejestracji różnią się w Szkocji oraz w Anglii i Walii i mogą zależeć od okoliczności.",
+        "officialGuide": "https://www.gov.uk/after-a-death"
+      },
+      "tellUsOnce": {
+        "scope": "Może być wykorzystana w przypadku zgonu kwalifikujących się osób mieszkających w Anglii, Szkocji lub Walii; nie dotyczy osoby mieszkającej w Irlandii Północnej ani na stałe za granicą.",
+        "importantNote": "Usługa powiadamia wskazane instytucje publiczne, a nie każdą organizację prywatną.",
+        "officialGuide": "https://www.gov.uk/after-a-death/organisations-you-need-to-contact-and-tell-us-once"
+      },
+      "estateAuthority": {
+        "englandAndWales": "Sprawdź, czy wymagane jest postanowienie o stwierdzeniu praw (grant of probate) lub upoważnienie do zarządu spadkiem (letters of administration).",
+        "scotland": "Sprawdź szkockie potwierdzenie (confirmation) i proces zarządzania spadkiem.",
+        "officialGuide": "https://www.gov.uk/applying-for-probate"
+      },
+      "pensionTracing": {
+        "service": "Pension Tracing Service może znaleźć dane kontaktowe programu emerytalnego; nie potwierdzi jednak, czy emerytura istnieje, ani jaka jest jej wartość.",
+        "officialGuide": "https://www.gov.uk/find-pension-contact-details"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "Wykonawca testamentu (Executor)",
+        "definition": "Osoba wskazana w testamencie, która może złożyć wniosek o zarządzanie spadkiem, z zastrzeżeniem obowiązującej jurysdykcji i procedury prawnej."
+      },
+      "1": {
+        "term": "Postanowienie o stwierdzeniu praw (grant of probate)",
+        "definition": "Dokument prawny w Anglii i Walii, który może upoważnić wykonawcę testamentu do zarządzania spadkiem; jego wymóg zależy od okoliczności i zaangażowanych instytucji."
+      },
+      "2": {
+        "term": "Potwierdzenie (Confirmation)",
+        "definition": "Szkockie upoważnienie sądowe, z którego wykonawca testamentu korzysta przy zarządzaniu spadkiem zmarłego, jeśli jest wymagane."
+      },
+      "3": {
+        "term": "Trwałe pełnomocnictwo (Lasting Power of Attorney)",
+        "definition": "Rozwiązanie prawne obowiązujące w Anglii i Walii. W Szkocji obowiązują odrębne pełnomocnictwa: w sprawach majątkowych (continuing) i w sprawach opieki (welfare)."
+      },
+      "4": {
+        "term": "Tell Us Once",
+        "definition": "Usługa dla kwalifikujących się osób mieszkających w Anglii, Szkocji lub Walii, umożliwiająca zgłoszenie zgonu wskazanym organizacjom rządowym."
+      }
+    }
+  }
+}

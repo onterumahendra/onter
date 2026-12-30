@@ -1,1 +1,875 @@
-{}
+{
+  "countryName": "Irlandia",
+  "forms": {
+    "personalDetails": {
+      "description": "Dane identyfikacyjne i kontaktowe potrzebne rodzinie oraz w sprawach zdrowotnych, finansowych i administracji publicznej. Numer PPS i dane karty zdrowotnej są wrażliwe i opcjonalne.",
+      "fields": {
+        "full_name": {
+          "placeholder": "Imię i nazwisko zgodnie z oficjalnymi dokumentami"
+        },
+        "pps_number": {
+          "label": "Numer PPS (Personal Public Service)",
+          "placeholder": "7 cyfr, po których następuje 1 lub 2 litery; przechowuj w bezpieczny sposób",
+          "errors": {
+            "pattern": "Numer PPS powinien składać się z 7 cyfr, po których następuje 1 lub 2 litery, albo pozostać pusty"
+          }
+        },
+        "medical_card_number": {
+          "label": "Numer karty medycznej (jeśli dotyczy)",
+          "placeholder": "Tylko jeśli posiadasz kartę medyczną HSE"
+        },
+        "gp_visit_card_number": {
+          "label": "Numer karty GP Visit Card (jeśli dotyczy)",
+          "placeholder": "Tylko jeśli posiadasz kartę GP Visit Card HSE"
+        },
+        "passport_no": {
+          "label": "Numer paszportu (jeśli dotyczy)",
+          "placeholder": "Numer paszportu"
+        },
+        "drivers_license_no": {
+          "label": "Numer prawa jazdy (jeśli dotyczy)",
+          "placeholder": "Numer prawa jazdy"
+        },
+        "phone": {
+          "placeholder": "+353 lub numer lokalny",
+          "errors": {
+            "required": "Główny numer telefonu jest wymagany"
+          }
+        },
+        "email": {
+          "placeholder": "name@example.ie",
+          "errors": {
+            "pattern": "Wpisz prawidłowy adres e-mail lub pozostaw pole puste"
+          }
+        },
+        "residential_address": {
+          "label": "Adres zamieszkania",
+          "placeholder": "Ulica, miejscowość, hrabstwo, Eircode"
+        },
+        "city_town": {
+          "label": "Miasto (jeśli dotyczy)",
+          "placeholder": "Wybierz miasto; pozostaw puste, jeśli adres jest poza Irlandią"
+        },
+        "eircode": {
+          "label": "Eircode (jeśli dotyczy)",
+          "placeholder": "Opcjonalny Eircode; format może się różnić w przypadku starszych adresów lub adresów niemieszkalnych"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "description": "Osoby zaufane, z którymi należy się skontaktować. Samo umieszczenie na liście nie daje prawa do podejmowania decyzji ani dostępu do kont.",
+      "columns": {
+        "relationship": {
+          "label": "Pokrewieństwo",
+          "placeholder": "Partner, członek rodziny, przyjaciel lub inna osoba"
+        },
+        "name": {
+          "placeholder": "Imię i nazwisko",
+          "errors": {
+            "required": "Imię i nazwisko jest wymagane",
+            "minLength": "Imię i nazwisko jest wymagane"
+          }
+        },
+        "phone": {
+          "label": "Numer telefonu",
+          "placeholder": "+353 lub numer lokalny",
+          "errors": {
+            "required": "Numer telefonu jest wymagany"
+          }
+        },
+        "contact_details": {
+          "label": "E-mail / adres"
+        },
+        "role": {
+          "label": "Rola / instrukcje",
+          "placeholder": "Najbliższy krewny, wykonawca testamentu, pełnomocnik lub inna rola"
+        }
+      }
+    },
+    "healthAndCareInformation": {
+      "description": "Opcjonalne informacje o zdrowiu i opiece. Karty medyczne i karty GP Visit Card podlegają odrębnym zasadom kwalifikowalności HSE; żadna z nich nie jest uniwersalnym identyfikatorem zdrowotnym.",
+      "fields": {
+        "medical_practice": {
+          "label": "Lekarz rodzinny (GP) / praktyka lekarska",
+          "placeholder": "Nazwa przychodni i dane kontaktowe"
+        },
+        "medical_conditions": {
+          "placeholder": "Istotne rozpoznania lub potrzeby w zakresie opieki"
+        },
+        "allergies": {
+          "placeholder": "Znane alergie, reakcje lub brak znanych alergii"
+        },
+        "medications": {
+          "placeholder": "Lek, dawka oraz miejsce przechowywania aktualnej listy"
+        },
+        "care_needs": {
+          "label": "Potrzeby w zakresie opieki / dostępności",
+          "placeholder": "Istotne potrzeby w zakresie komunikacji, dostępności lub opieki"
+        },
+        "advance_directive_location": {
+          "label": "Miejsce przechowywania zaawansowanej dyrektywy dotyczącej opieki zdrowotnej",
+          "placeholder": "Bezpieczne miejsce przechowywania aktualnej formalnej dyrektywy"
+        }
+      }
+    },
+    "insuranceDetails": {
+      "description": "Ubezpieczenia prywatne, pracownicze, majątkowe i inne. Karty medyczne HSE i usługi publiczne nie są prywatnymi polisami ubezpieczeniowymi.",
+      "columns": {
+        "insured_name": {
+          "label": "Ubezpieczający",
+          "placeholder": "Imię i nazwisko na polisie",
+          "errors": {
+            "required": "Ubezpieczający jest wymagany"
+          }
+        },
+        "insurance_type": {
+          "label": "Rodzaj ochrony",
+          "errors": {
+            "required": "Wybierz rodzaj ubezpieczenia"
+          }
+        },
+        "provider": {
+          "label": "Ubezpieczyciel / dostawca",
+          "placeholder": "Ubezpieczyciel lub dostawca",
+          "errors": {
+            "required": "Dostawca jest wymagany"
+          }
+        },
+        "policy_no": {
+          "label": "Numer polisy / członkowski",
+          "placeholder": "Numer polisy lub numer członkowski",
+          "errors": {
+            "required": "Numer referencyjny jest wymagany"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "title": "Rachunki bankowe",
+      "description": "Irlandzkie rachunki bankowe, rachunki w spółdzielniach kredytowych (credit union) i rachunki oszczędnościowe. Użyj pełnego numeru IBAN i kodu BIC, jeśli zostały podane; dane rachunku i zasady dostępu do rachunku zależą od dostawcy.",
+      "columns": {
+        "holder_name": {
+          "label": "Posiadacz/posiadacze rachunku",
+          "placeholder": "Imię i nazwisko (imiona i nazwiska) na rachunku",
+          "errors": {
+            "required": "Posiadacz rachunku jest wymagany"
+          }
+        },
+        "bank_name": {
+          "label": "Bank / unia kredytowa",
+          "placeholder": "Nazwa instytucji",
+          "errors": {
+            "required": "Nazwa instytucji jest wymagana"
+          }
+        },
+        "account_type": {
+          "label": "Rodzaj rachunku"
+        },
+        "iban": {
+          "label": "IBAN",
+          "placeholder": "Zgodnie z informacją podaną przez Twoją instytucję finansową"
+        },
+        "bic_swift": {
+          "label": "BIC / SWIFT (jeśli dotyczy)",
+          "placeholder": "Zgodnie z informacją podaną przez Twoją instytucję finansową"
+        },
+        "ownership_notes": {
+          "placeholder": "Dane współwłaściciela lub upoważnionego sygnatariusza"
+        },
+        "provider_contact": {
+          "label": "Kontakt w banku",
+          "placeholder": "Kontakt ds. żałoby lub obsługi klienta"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania zestawienia"
+        }
+      }
+    },
+    "savingsAndInvestments": {
+      "title": "Oszczędności i inwestycje",
+      "description": "Aktywa oszczędnościowe i inwestycyjne. Wpisz opcjonalne szacunki wraz z datą ich ustalenia oraz potwierdź własność i zasady opodatkowania u dostawcy lub wykwalifikowanego doradcy.",
+      "columns": {
+        "asset_type": {
+          "label": "Rodzaj aktywów"
+        },
+        "provider": {
+          "label": "Dostawca / instytucja",
+          "placeholder": "Bank, broker, rejestr lub dostawca"
+        },
+        "account_reference": {
+          "label": "Numer rachunku / pozycji",
+          "placeholder": "Numer referencyjny, jeśli przydatny"
+        },
+        "owners": {
+          "placeholder": "Własność jednego właściciela, wspólna, powiernicza lub spółki"
+        },
+        "beneficiary": {
+          "label": "Uposażony / wskazanie",
+          "placeholder": "Gdzie zapisano aktualne wskazanie beneficjenta"
+        },
+        "value": {
+          "label": "Przybliżona wartość (EUR)",
+          "placeholder": "Szacunkowa kwota (opcjonalnie)",
+          "errors": {
+            "min": "Wprowadź wartość nieujemną"
+          }
+        },
+        "contact_location": {
+          "label": "Miejsce kontaktu / dokumentów",
+          "placeholder": "Kontakt do dostawcy lub bezpieczne miejsce przechowywania dokumentacji"
+        }
+      }
+    },
+    "pensionsAndSocialWelfare": {
+      "title": "Emerytury i świadczenia socjalne",
+      "description": "Emerytura państwowa (składkowa lub niezależna od składek), pracownicze programy emerytalne, PRSA oraz świadczenia socjalne. Uprawnienia, świadczenia dla osób pozostałych przy życiu i opodatkowanie zależą od indywidualnej sytuacji.",
+      "columns": {
+        "plan_type": {
+          "label": "Rodzaj planu / świadczenia",
+          "errors": {
+            "required": "Wybierz rodzaj planu lub świadczenia"
+          }
+        },
+        "provider": {
+          "label": "Program / Administrator",
+          "placeholder": "Dostawca emerytury lub instytucja publiczna",
+          "errors": {
+            "required": "Zarządca jest wymagany"
+          }
+        },
+        "employer": {
+          "label": "Pracodawca (jeśli dotyczy)",
+          "placeholder": "Obecny lub były pracodawca"
+        },
+        "member_reference": {
+          "label": "Numer uczestnika / wniosku",
+          "placeholder": "Numer referencyjny, jeśli jest znany"
+        },
+        "beneficiary": {
+          "label": "Beneficjent / uwagi dotyczące osoby pozostałej przy życiu",
+          "placeholder": "Gdzie zapisano aktualne dane programu lub wskazania beneficjenta"
+        },
+        "contact": {
+          "label": "Kontakt do funduszu",
+          "placeholder": "Telefon, e-mail lub oficjalna strona internetowa"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania zestawienia / decyzji",
+          "placeholder": "Bezpieczne miejsce przechowywania"
+        }
+      }
+    },
+    "propertyAndVehicles": {
+      "description": "Nieruchomości, najem, pojazdy i rejestracje. Własność, poświadczenie spadkowe (probate) i etapy przeniesienia zależą od rodzaju składnika majątku i okoliczności.",
+      "columns": {
+        "address_description": {
+          "placeholder": "Pełny adres, Eircode lub opis składnika majątku"
+        },
+        "owners": {
+          "label": "Właściciel(e) / Własność"
+        },
+        "title_reference": {
+          "label": "Tytuł prawny / Numer rejestracyjny",
+          "placeholder": "Tytuł własności, numer rejestracyjny pojazdu lub inny numer referencyjny"
+        },
+        "mortgage_lien": {
+          "placeholder": "Kredytodawca i numer referencyjny; bez danych logowania"
+        },
+        "document_location": {
+          "label": "Miejsce przechowywania dokumentów własności / najmu / rejestracji"
+        }
+      }
+    },
+    "loansAndLiabilities": {
+      "title": "Pożyczki i zobowiązania",
+      "description": "Kredyty hipoteczne, kredyty, numery referencyjne Revenue i lokalnego podatku od nieruchomości oraz inne zobowiązania. Przed dokonaniem płatności lub zmianą rachunków potwierdź odpowiedzialność prawną.",
+      "columns": {
+        "creditor": {
+          "placeholder": "Instytucja lub organizacja"
+        },
+        "account_reference": {
+          "placeholder": "Numer referencyjny, jeśli przydatny"
+        },
+        "borrowers": {
+          "label": "Kredytobiorca(y) / Poręczyciel",
+          "placeholder": "Imiona i nazwiska oraz wspólna odpowiedzialność"
+        },
+        "balance": {
+          "label": "Przybliżone saldo (EUR)",
+          "placeholder": "Szacunkowa kwota (opcjonalnie)",
+          "errors": {
+            "min": "Wprowadź wartość nieujemną"
+          }
+        },
+        "payment_details": {
+          "label": "Szczegóły płatności / przeglądu",
+          "placeholder": "Opcjonalna kwota i częstotliwość"
+        },
+        "contact_location": {
+          "placeholder": "Kontakt lub bezpieczne miejsce przechowywania dokumentacji"
+        }
+      }
+    },
+    "employmentAndIncome": {
+      "description": "Źródła zatrudnienia, działalności gospodarczej, regularnych dochodów, emerytury i świadczeń socjalnych.",
+      "columns": {
+        "organisation": {
+          "placeholder": "Pracodawca lub program"
+        },
+        "survivor_benefit": {
+          "placeholder": "Gdzie zapisano warunki programu lub planu"
+        },
+        "document_location": {
+          "placeholder": "Odcinki wypłat, Employment Detail Summary lub listy z przyznaniem świadczenia"
+        }
+      }
+    },
+    "taxAndGovernmentRecords": {
+      "title": "Dokumenty podatkowe i rządowe",
+      "description": "Dane referencyjne dla Revenue, Department of Social Protection, HSE i władz lokalnych. Nigdy nie zapisuj danych logowania do myGovID, Revenue Online Service ani do bankowości.",
+      "columns": {
+        "authority": {
+          "placeholder": "Revenue, Department of Social Protection, HSE lub władze lokalne"
+        },
+        "reference": {
+          "placeholder": "Opcjonalny numer konta lub numer referencyjny"
+        },
+        "period_location": {
+          "label": "Rok podatkowy / hrabstwo"
+        },
+        "adviser": {
+          "label": "Doradca podatkowy / kontakt"
+        },
+        "document_location": {
+          "label": "Lokalizacja zeznań / korespondencji"
+        }
+      }
+    },
+    "legalAndEstatePlanning": {
+      "title": "Sprawy prawne i planowanie spadkowe",
+      "description": "Wpisz do spisu testamenty, dokumenty dotyczące poświadczenia spadkowego (probate), trwałe pełnomocnictwa i zaawansowane dyrektywy dotyczące opieki zdrowotnej. Aktualne wymagania znajdziesz w wytycznych Decision Support Service i Courts Service.",
+      "columns": {
+        "jurisdiction": {
+          "label": "Prawo właściwe / uwagi",
+          "placeholder": "Irlandia lub inne właściwe prawo transgraniczne"
+        },
+        "review_date": {
+          "label": "Data sporządzenia / ostatniego przeglądu"
+        },
+        "appointed_person": {
+          "label": "Wykonawca testamentu / Pełnomocnik / Przedstawiciel",
+          "placeholder": "Imię i nazwisko oraz dane kontaktowe, jeśli to stosowne"
+        },
+        "professional_contact": {
+          "label": "Solicitor / Doradca",
+          "placeholder": "Nazwa kancelarii lub firmy i dane kontaktowe"
+        },
+        "document_location": {
+          "placeholder": "Bezpieczne miejsce przechowywania i ewentualne dane rejestracji w DSS"
+        },
+        "instructions": {
+          "label": "Instrukcje / uwagi",
+          "placeholder": "Wskaż formalne instrukcje; nie powielaj treści wrażliwych"
+        }
+      }
+    },
+    "importantDocuments": {
+      "description": "Spis miejsc przechowywania oryginałów i aktualnych kopii, a nie same dokumenty.",
+      "columns": {
+        "location": {
+          "placeholder": "Fizyczne lub bezpieczne cyfrowe miejsce przechowywania",
+          "errors": {
+            "required": "Lokalizacja jest wymagana"
+          }
+        },
+        "contact": {
+          "placeholder": "Osoba zaufana, solicitor lub instytucja"
+        }
+      }
+    },
+    "digitalAccountsAndDevices": {
+      "title": "Konta i urządzenia cyfrowe",
+      "description": "Sporządź wykaz ważnych usług i urządzeń. Nigdy nie wpisuj haseł, kodów PIN, danych logowania do Revenue Online Service ani MyGovID, kodów jednorazowych, odpowiedzi na pytania zabezpieczające ani kluczy odzyskiwania.",
+      "columns": {
+        "account_identifier": {
+          "placeholder": "Nazwa użytkownika lub adres e-mail, jeśli można je bezpiecznie zapisać"
+        },
+        "recovery_method": {
+          "label": "Metoda odzyskiwania / uwierzytelniania wieloskładnikowego",
+          "placeholder": "Tylko metoda; bez kodów i tajnych wartości"
+        },
+        "legacy_contact": {
+          "placeholder": "Imię i nazwisko oraz dane kontaktowe osoby"
+        },
+        "instructions_location": {
+          "label": "Bezpieczne miejsce przechowywania instrukcji",
+          "placeholder": "Awaryjny dostęp w menedżerze haseł lub bezpieczne miejsce przechowywania"
+        }
+      }
+    },
+    "additionalDetails": {
+      "description": "Inne praktyczne uwagi dla zaufanych członków rodziny lub przedstawicieli. Nie umieszczaj tutaj sekretów dotyczących kont.",
+      "fields": {
+        "notes": {
+          "placeholder": "Uwagi niezawierające poufnych danych lub wskazówki do bezpiecznych zapisów"
+        }
+      }
+    }
+  },
+  "options": {
+    "city_town": {
+      "carlow": "Carlow",
+      "cavan": "Cavan",
+      "clare": "Clare",
+      "cork": "Cork",
+      "donegal": "Donegal",
+      "dublin": "Dublin",
+      "galway": "Galway",
+      "kerry": "Kerry",
+      "kildare": "Kildare",
+      "kilkenny": "Kilkenny",
+      "laois": "Laois",
+      "leitrim": "Leitrim",
+      "limerick": "Limerick",
+      "longford": "Longford",
+      "louth": "Louth",
+      "mayo": "Mayo",
+      "meath": "Meath",
+      "monaghan": "Monaghan",
+      "offaly": "Offaly",
+      "roscommon": "Roscommon",
+      "sligo": "Sligo",
+      "tipperary": "Tipperary",
+      "waterford": "Waterford",
+      "westmeath": "Westmeath",
+      "wexford": "Wexford",
+      "wicklow": "Wicklow"
+    },
+    "insurance_type": {
+      "serious_illness": "Poważna choroba"
+    },
+    "account_type": {
+      "deposit_savings": "Lokata / oszczędności",
+      "credit_union": "Spółdzielnia kredytowa (Credit Union)",
+      "state_savings": "Oszczędności państwowe (State Savings)",
+      "my_gov_id_revenue_online_service": "MyGovID / Revenue Online Service (tylko numer referencyjny)"
+    },
+    "asset_type": {
+      "deposit_account": "Rachunek lokacyjny",
+      "state_savings": "Oszczędności państwowe (State Savings)"
+    },
+    "plan_type": {
+      "state_pension_contributory": "Emerytura państwowa (składkowa)",
+      "state_pension_non_contributory": "Emerytura państwowa (niezależna od składek)",
+      "occupational_pension": "Emerytura pracownicza",
+      "personal_retirement_savings": "Osobiste konto oszczędności emerytalnych (PRSA)",
+      "retirement_annuity_contract_rac": "Umowa renty emerytalnej (RAC)",
+      "additional_voluntary": "Dodatkowe dobrowolne składki (AVC)",
+      "survivor_widows_widowers_benefit": "Świadczenie dla osoby pozostałej przy życiu / wdów / wdowców",
+      "other_social_welfare_payment": "Inne świadczenie socjalne"
+    },
+    "liability_type": {
+      "revenue_income_tax": "Revenue / podatek dochodowy",
+      "local_property_tax": "Lokalny podatek od nieruchomości (Local Property Tax)"
+    },
+    "income_type": {
+      "self_employment": "Samozatrudnienie",
+      "occupational_personal_pension": "Emerytura pracownicza / osobista",
+      "social_welfare_payment": "Świadczenie z pomocy społecznej (Social Welfare)"
+    },
+    "record_type": {
+      "revenue_income_tax": "Revenue / podatek dochodowy",
+      "capital_acquisitions_tax_cat": "Podatek od nabycia kapitału (Capital Acquisitions Tax, CAT)",
+      "vat_business": "VAT / działalność gospodarcza",
+      "local_property_tax": "Lokalny podatek od nieruchomości (Local Property Tax)",
+      "prsi_social_welfare": "PRSI / pomoc społeczna (Social Welfare)",
+      "hse_medical_card_gp_visit_card": "Karta medyczna HSE / karta wizyt u lekarza rodzinnego"
+    },
+    "document_type": {
+      "grant_of_probate": "Postanowienie o stwierdzeniu praw (grant of probate)",
+      "grant_of_administration": "Upoważnienie do zarządu spadkiem (grant of administration)",
+      "enduring_power_of_attorney_dss": "Trwałe pełnomocnictwo (EPA, DSS)",
+      "advance_healthcare_directive": "Zawczasu sporządzona dyrektywa dotycząca opieki zdrowotnej",
+      "decision_support_arrangement": "Ustalenia w zakresie wspieranego podejmowania decyzji",
+      "guardianship_care_plan": "Opieka prawna / plan opieki",
+      "pps_number_record": "Dokument z numerem PPS",
+      "medical_gp_visit_card": "Karta medyczna / karta wizyt u lekarza rodzinnego",
+      "will_grant_epa_directive": "Testament / postanowienie sądowe / EPA / dyrektywa",
+      "pension_prsa_records": "Dokumentacja emerytalna / PRSA",
+      "tax_returns_employment_detail": "Zeznania podatkowe / podsumowanie danych o zatrudnieniu"
+    }
+  },
+  "accessGuide": {
+    "quickStart": {
+      "item_09": "W przypadku bezpośredniego zagrożenia w Irlandii należy zadzwonić pod numer 112 lub 999.",
+      "item_19": "Porady dla ogółu w sprawie zatruć można uzyskać w National Poisons Information Centre pod numerem 01 809 2166 w godzinach 8:00–22:00. W nagłym przypadku należy zadzwonić pod numer 112 lub 999.",
+      "item_20": "Jeśli potrzebna jest rozmowa z drugim człowiekiem, można bezpłatnie zadzwonić do Samaritans pod numer 116 123, w dzień lub w nocy.",
+      "item_58": "Przejrzyj kontakty awaryjne, informacje zdrowotne, miejsca przechowywania dokumentów prawnych, ubezpieczenia, rachunki bankowe, emerytury i najważniejsze zobowiązania.",
+      "item_32": "Jeśli ktoś zmarł, ustal, kto jest wykonawcą testamentu lub upoważnionym przedstawicielem, i stosuj aktualne procedury Courts Service, Revenue, HSE oraz poszczególnych instytucji.",
+      "item_42": "Eksport powinien być zaszyfrowany. Nigdy nie umieszczaj w nim haseł, kodów PIN, danych logowania do MyGovID ani Revenue Online Service, kodów uwierzytelniających ani kluczy odzyskiwania."
+    },
+    "legalNotes": {
+      "item_42": "Irlandia oznacza Republikę Irlandii; Irlandia Północna jest częścią Zjednoczonego Królestwa i podlega innym systemom oraz przepisom prawa.",
+      "item_102": "Numery PPS to wrażliwe dane osobowe. Według Department of Social Protection numer PPS składa się z 7 cyfr, po których następuje jedna lub dwie litery; należy udostępniać go wyłącznie upoważnionym podmiotom i tylko wtedy, gdy jest to potrzebne.",
+      "item_49": "Karty medyczne i karty wizyt u lekarza rodzinnego podlegają odrębnym kryteriom uprawnień HSE; nie należy zakładać, że każdy rezydent ma prawo do karty lub do identycznego zakresu publicznej opieki.",
+      "item_118": "Courts Service wyjaśnia, że może być wymagane poświadczenie spadkowe (probate) lub upoważnienie do zarządu spadkiem. Formularze Revenue i kroki podatkowe zależą od daty zgonu oraz okoliczności dotyczących spadku.",
+      "item_41": "W Irlandii obowiązuje podatek od nabycia kapitału (Capital Acquisitions Tax, CAT) od darowizn i spadków; progi podatkowe, ulgi, składanie zeznań i płatności zależą od okoliczności sprawy oraz aktualnych przepisów Revenue.",
+      "item_05": "Trwałe pełnomocnictwo (enduring power of attorney) i zawczasu sporządzona dyrektywa dotycząca opieki zdrowotnej to odrębne ustalenia w ramach Decision Support Service. Przed oparciem się na dokumencie należy potwierdzić jego rejestrację, aktywację i zakres uprawnień.",
+      "item_93": "Źródło oficjalne: numer PPS: https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/",
+      "item_104": "Wskazówki instytucji publicznych: formalności praktyczne po śmierci: https://www.citizensinformation.ie/en/death/practical-arrangements-after-a-death/",
+      "item_10": "Courts Service: poświadczenie spadkowe (probate): https://www.courts.ie/hubs/probate",
+      "item_107": "Revenue: darowizny i spadki / CAT: https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx",
+      "item_16": "Decision Support Service: trwałe pełnomocnictwo (EPA): https://www.decisionsupportservice.ie/services/enduring-power-attorney-epa",
+      "item_15": "Decision Support Service: zawczasu sporządzone dyrektywy dotyczące opieki zdrowotnej: https://www.decisionsupportservice.ie/services/advance-healthcare-directives",
+      "item_35": "HSE: karty medyczne: https://www2.hse.ie/services/schemes-allowances/medical-cards/",
+      "item_52": "National Poisons Information Centre: https://poisons.ie/public/",
+      "item_109": "Samaritans Ireland: https://www.samaritans.org/ireland/how-we-can-help/contact-samaritan/"
+    },
+    "sectionGuidance": {
+      "personalDetails": {
+        "description": "Dane identyfikacyjne i kontaktowe potrzebne w procedurach urzędowych, zdrowotnych, finansowych i prawnych. Numer PPS jest danymi wrażliwymi i należy go zapisywać tylko wtedy, gdy jest to konieczne.",
+        "usefulFor": {
+          "item_09": "Department of Social Protection",
+          "item_32": "Revenue",
+          "item_20": "HSE i placówki opieki zdrowotnej"
+        },
+        "firstActions": {
+          "item_06": "Sprawdź numer PPS w oficjalnych dokumentach",
+          "item_18": "Zachowaj poufność numeru PPS i danych kart oraz udostępniaj je tylko wtedy, gdy wymaga tego dana usługa",
+          "item_32": "Aktualizuj adres i dane kontaktowe, gdy zmienią się okoliczności"
+        },
+        "criticalFields": {
+          "item_17": "Numer PPS (Personal Public Service)"
+        }
+      },
+      "emergencyContacts": {
+        "description": "Osoby zaufane i ich możliwe role; umieszczenie kogoś na liście nie daje mu uprawnień prawnych ani finansowych."
+      },
+      "healthAndCareInformation": {
+        "description": "Opcjonalne informacje o zdrowiu i opiece oraz miejsca przechowywania formalnych dyrektyw.",
+        "usefulFor": {
+          "item_09": "Rodzina i wyznaczeni przedstawiciele w sprawach opieki zdrowotnej"
+        },
+        "firstActions": {
+          "item_03": "W bezpośrednim zagrożeniu zadzwoń pod numer 112 lub 999",
+          "item_17": "Znajdź aktualną zawczasu sporządzoną dyrektywę dotyczącą opieki zdrowotnej oraz dane przedstawiciela"
+        }
+      },
+      "insuranceDetails": {
+        "description": "Prywatne, pracownicze, majątkowe i inne polisy ubezpieczeniowe; publiczne programy kart HSE są odrębne.",
+        "firstActions": {
+          "item_13": "Potwierdź z ubezpieczycielem osoby uposażone i warunki polisy",
+          "item_03": "Zapytaj o wymagane dowody i terminy zgłaszania roszczeń"
+        }
+      },
+      "bankAccounts": {
+        "description": "Irlandzkie rachunki bankowe, w kasach kredytowych (credit union) i w State Savings wraz z identyfikatorami płatności podanymi przez dostawcę.",
+        "firstActions": {
+          "item_03": "Potwierdź z dostawcą posiadaczy rachunku i uprawnienia do dysponowania rachunkiem",
+          "item_13": "Przechowuj wyciągi i dane IBAN w bezpiecznym miejscu"
+        },
+        "criticalFields": {
+          "item_12": "IBAN",
+          "item_08": "BIC / SWIFT (jeśli dotyczy)"
+        }
+      },
+      "savingsAndInvestments": {
+        "description": "Lokaty, papiery wartościowe, fundusze, udziały w nieruchomościach i inne inwestycje.",
+        "usefulFor": {
+          "item_11": "Revenue i doradcy finansowi"
+        },
+        "firstActions": {
+          "item_02": "Sprawdź skutki w zakresie CAT, podatku dochodowego i podatku od zysków kapitałowych przed przekazaniem majątku lub darowizną",
+          "item_15": "Zapisz daty wycen i zachowaj wyciągi"
+        },
+        "criticalFields": {
+          "item_06": "Przybliżona wartość (EUR)"
+        }
+      },
+      "pensionsAndSocialWelfare": {
+        "description": "Emerytury państwowe, programy emerytalne pracodawców, PRSA i świadczenia z pomocy społecznej; uprawnienia i świadczenia dla osób pozostałych przy życiu są różne.",
+        "usefulFor": {
+          "item_01": "Department of Social Protection",
+          "item_02": "Administratorzy i powiernicy funduszy emerytalnych",
+          "item_03": "Osoby pozostałe przy życiu i osoby na utrzymaniu"
+        },
+        "firstActions": {
+          "item_02": "Skontaktuj się z każdym programem emerytalnym i Department of Social Protection, aby potwierdzić kroki niezbędne do złożenia wniosku",
+          "item_01": "Sprawdź u każdego dostawcy dokumentację PRSA, programu emerytalnego pracodawcy i świadczeń dla osób pozostałych przy życiu",
+          "item_03": "Skorzystaj z Pensions Authority, aby uzyskać ogólne informacje o emeryturach i narzędzia do wyszukiwania świadczeń"
+        },
+        "criticalFields": {
+          "item_03": "Rodzaj planu / świadczenia",
+          "item_04": "Program / Administrator",
+          "item_02": "Numer uczestnika / wniosku",
+          "item_01": "Beneficjent / uwagi dotyczące osoby pozostałej przy życiu"
+        }
+      },
+      "propertyAndVehicles": {
+        "description": "Nieruchomości, najem, pojazdy, tytuły prawne, kredyty i powiązana dokumentacja ubezpieczeniowa.",
+        "usefulFor": {
+          "item_11": "Solicitorzy (radcowie prawni) i specjaliści ds. nieruchomości"
+        },
+        "firstActions": {
+          "item_07": "Potwierdź prawo własności i wymogi dotyczące przeniesienia z właściwym specjalistą lub organem"
+        }
+      },
+      "loansAndLiabilities": {
+        "description": "Długi i stałe zobowiązania, w tym wspólni kredytobiorcy i poręczenia.",
+        "usefulFor": {
+          "item_03": "Banki, Revenue i wierzyciele"
+        },
+        "firstActions": {
+          "item_01": "Zapytaj o ubezpieczenie i udokumentuj wszystkie ustalenia"
+        },
+        "criticalFields": {
+          "item_04": "Przybliżone saldo (EUR)"
+        }
+      },
+      "employmentAndIncome": {
+        "description": "Dochody z zatrudnienia, działalności gospodarczej, emerytury i pomocy społecznej.",
+        "usefulFor": {
+          "item_03": "Department of Social Protection",
+          "item_12": "Administratorzy emerytur"
+        },
+        "firstActions": {
+          "item_06": "Sprawdź w odpowiedniej instytucji, czy wypłaty będą kontynuowane lub czy przysługują świadczenia dla osób pozostałych przy życiu",
+          "item_11": "Przechowuj dokumenty dotyczące zatrudnienia i świadczeń"
+        }
+      },
+      "taxAndGovernmentRecords": {
+        "description": "Numery referencyjne dla Revenue, Department of Social Protection, HSE i władz lokalnych; nigdy nie zapisuj danych logowania do usług online.",
+        "usefulFor": {
+          "item_24": "Revenue",
+          "item_06": "Department of Social Protection",
+          "item_09": "HSE",
+          "item_15": "Władze lokalne i doradcy podatkowi"
+        },
+        "firstActions": {
+          "item_01": "Bezpiecznie przechowuj dokumenty podatkowe i dotyczące pomocy społecznej",
+          "item_14": "Nigdy nie udostępniaj bez potrzeby danych PPS ani danych logowania do kont online"
+        }
+      },
+      "legalAndEstatePlanning": {
+        "description": "Testamenty, postanowienia sądowe o zarządzie spadkiem (grants of representation), trwałe pełnomocnictwa DSS i zawczasu sporządzone dyrektywy dotyczące opieki zdrowotnej.",
+        "usefulFor": {
+          "item_06": "Osoby wspierające w podejmowaniu decyzji i przedstawiciele w sprawach opieki zdrowotnej",
+          "item_19": "Solicitorzy (radcowie prawni) i Courts Service"
+        },
+        "firstActions": {
+          "item_17": "Znajdź podpisany testament oraz wszelkie postanowienia sądowe (grant) lub dane rejestracji w DSS",
+          "item_03": "Sprawdź, czy odpowiednie EPA zostało zarejestrowane i aktywowane, zanim zostanie wykorzystane",
+          "item_22": "Skorzystaj z porady prawnej w sprawach dotyczących spadku, aktywów za granicą lub sporów"
+        }
+      },
+      "importantDocuments": {
+        "description": "Indeks dokumentów tożsamości, finansowych, zdrowotnych i prawnych.",
+        "usefulFor": {
+          "item_05": "Rodzina"
+        }
+      },
+      "digitalAccountsAndDevices": {
+        "description": "Bezpieczny wykaz kont online, urządzeń i wskazówek odzyskiwania dostępu, bez haseł.",
+        "firstActions": {
+          "item_05": "Skorzystaj z funkcji dostępu awaryjnego w menedżerze haseł zamiast umieszczać poufne dane w tym eksporcie"
+        }
+      },
+      "additionalDetails": {
+        "description": "Inne praktyczne uwagi, które nie pasują do żadnej innej sekcji. Nie umieszczaj tutaj danych logowania ani kodów dostępu."
+      }
+    },
+    "generalGuidance": {
+      "securityTips": {
+        "item_13": "Nigdy nie umieszczaj w eksporcie haseł, kodów PIN, danych logowania do portalu PPS, kodów uwierzytelniających ani kluczy odzyskiwania."
+      }
+    },
+    "emergencyServices": {
+      "medical": "112 lub 999",
+      "police": "112 lub 999 w nagłych przypadkach; w sprawach niepilnych należy korzystać z oficjalnych kanałów kontaktu An Garda Síochána",
+      "fire": "112 lub 999",
+      "poison_control": "Publiczna infolinia National Poisons Information Centre: 01 809 2166, 8:00–22:00",
+      "suicide_prevention": "Samaritans Ireland: 116 123"
+    }
+  },
+  "recoveryRoadmap": {
+    "description": "Ogólna lista kontrolna po śmierci bliskiej osoby w Irlandii. Przed podjęciem działań potwierdź uprawnienia przedstawiciela oraz aktualne wymogi prawne, podatkowe i wymogi instytucji.",
+    "meta": {
+      "title": "Plan działań dla rodziny – Irlandia",
+      "lastReviewed": "2026-10-17",
+      "reviewedBy": "Przejrzano źródła rządowe i publiczne; w indywidualnych sprawach może być potrzebna porada prawna i podatkowa",
+      "generatedOn": "2026-10-17"
+    },
+    "intro": {
+      "condolence": "Przykro nam z powodu Państwa straty. Ta lista kontrolna ma ułatwić zrozumienie pierwszych praktycznych kroków.",
+      "howToUse": "Zarejestruj zgon, ustal wykonawcę testamentu lub zarządcę spadku, powiadom właściwe instytucje i dostawców oraz prowadź zapis każdego działania."
+    },
+    "startHere": {
+      "0": "Zarejestruj zgon i uzyskaj dokumenty wymagane przez odpowiednie organizacje.",
+      "1": "Znajdź testament i ustal wykonawcę testamentu; potwierdź, czy wymagane jest postanowienie sądowe o zarządzie spadkiem (grant of representation).",
+      "2": "W razie potrzeby skontaktuj się z Revenue, Department of Social Protection, bankami, ubezpieczycielami, pracodawcami, dostawcami emerytur i dostawcami mediów.",
+      "3": "Sporządź listę aktywów, długów, stałych płatności i roszczeń; przed zmianą płatności lub podziałem majątku potwierdź, kto za nie odpowiada.",
+      "4": "Prowadź rejestr kontaktów, formularzy i przekazanych dokumentów. Nie korzystaj z danych logowania ani kont online zmarłej osoby bez uprawnień."
+    },
+    "legalFramework": {
+      "0": "Procedury Courts Service dotyczące poświadczenia spadkowego (probate) i postanowienia o zarządzie spadkiem (grant of representation).",
+      "1": "Podatek dochodowy Revenue, CAT, formularze związane z poświadczeniem spadkowym (probate) i obowiązki dotyczące spadku.",
+      "2": "Trwałe pełnomocnictwa i zawczasu sporządzone dyrektywy dotyczące opieki zdrowotnej w ramach Decision Support Service.",
+      "3": "Emerytury państwowe, zasady pracowniczych programów emerytalnych, umowy ubezpieczeniowe i wskazania osób uposażonych."
+    },
+    "phases": {
+      "0": {
+        "title": "Rejestracja i potwierdzenie uprawnień",
+        "timeframe": "Pierwsze dni",
+        "priority": "do-first",
+        "focus": "Postępuj zgodnie z oficjalnymi wytycznymi dotyczącymi rejestracji, znajdź testament i ustal, kto może działać.",
+        "keyActions": {
+          "0": {
+            "action": "Zarejestruj zgon i uzyskaj akt zgonu lub dokumenty wymagane przez instytucje.",
+            "priority": "do-first",
+            "why": "Rejestracja i akt zgonu są potrzebne w dalszym zarządzie spadkiem.",
+            "legalRef": "https://www.citizensinformation.ie/en/death/practical-arrangements-after-a-death/"
+          },
+          "1": {
+            "action": "Znajdź testament i potwierdź, kto jest wykonawcą testamentu; skontaktuj się z solicitorem (radcą prawnym), jeśli nie ma testamentu, występuje spór lub sytuacja majątkowa jest złożona.",
+            "priority": "do-first",
+            "why": "Wykonawca testamentu lub zarządca spadku musi wykazać swoje uprawnienia i może potrzebować postanowienia sądowego (grant), zanim zacznie dysponować aktywami.",
+            "legalRef": "https://www.courts.ie/hubs/probate"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Dane dotyczące rejestracji zgonu i aktu zgonu",
+          "1": "Testament i kodycylle",
+          "2": "Dane wykonawcy testamentu lub zarządcy spadku",
+          "3": "Miejsca przechowywania dokumentów PPS i karty zdrowotnej",
+          "4": "Numery referencyjne rachunków bankowych, emerytur, ubezpieczeń, nieruchomości i zobowiązań"
+        },
+        "criticalMistakes": {
+          "0": "Założenie, że najbliższy krewny automatycznie ma uprawnienia",
+          "1": "Założenie, że poświadczenie spadkowe (probate) nigdy nie jest wymagane",
+          "2": "Umieszczanie haseł lub kodów uwierzytelniających w eksportowanym dokumencie"
+        }
+      },
+      "1": {
+        "title": "Powiadomienia i ustalenie roszczeń",
+        "timeframe": "Pierwsze tygodnie",
+        "priority": "do-first",
+        "focus": "Powiadom instytucje publiczne i dostawców oraz prowadź dokładny wykaz aktywów i zobowiązań.",
+        "keyActions": {
+          "0": {
+            "action": "Powiadom Revenue i Department of Social Protection, stosując aktualne procedury, i ustal, kto jest upoważniony do kontaktu z nimi.",
+            "priority": "do-first",
+            "why": "Dokumenty podatkowe, emerytalne i dotyczące pomocy społecznej mogą wymagać aktualizacji; zakres informacji, których może udzielić instytucja, zależy od posiadanych uprawnień.",
+            "legalRef": "https://www.revenue.ie/en/life-events-and-personal-circumstances/index.aspx"
+          },
+          "1": {
+            "action": "Skontaktuj się osobno z bankami, ubezpieczycielami, pracodawcami, dostawcami emerytur, kredytodawcami i dostawcami mediów.",
+            "priority": "do-first",
+            "why": "Żadne pojedyncze powiadomienie instytucji rządowej nie załatwia wszystkich procedur dotyczących prywatnych rachunków i świadczeń.",
+            "legalRef": "https://www.citizensinformation.ie/en/death/practical-arrangements-after-a-death/"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Wyciągi od dostawców",
+          "1": "Dokumentacja emerytalna i ubezpieczeniowa",
+          "2": "Dane o zatrudnieniu i pomocy społecznej",
+          "3": "Wykaz stałych rachunków i zobowiązań"
+        },
+        "criticalMistakes": {
+          "0": "Automatyczne wstrzymywanie niezbędnych płatności",
+          "1": "Założenie, że składnik majątku nie wchodzi w skład spadku",
+          "2": "Spłacanie zobowiązań bez potwierdzenia odpowiedzialności"
+        }
+      },
+      "2": {
+        "title": "Zarząd spadkiem i zakończenie spraw",
+        "timeframe": "Kolejne tygodnie i miesiące",
+        "priority": "do-soon",
+        "focus": "Przed ostatecznym podziałem majątku wykonaj wymagane kroki dotyczące sądu, Revenue, nieruchomości i dostawców.",
+        "keyActions": {
+          "0": {
+            "action": "Potwierdź, czy potrzebne jest postanowienie o stwierdzeniu praw (grant of probate) lub upoważnienie do zarządu spadkiem (grant of administration), i w razie potrzeby postępuj zgodnie z procedurą Courts Service.",
+            "priority": "do-first",
+            "why": "Wymogi zależą od testamentu, spadku, aktywów i zaangażowanych instytucji.",
+            "legalRef": "https://www.courts.ie/guides/how-to-apply-for-probate"
+          },
+          "1": {
+            "action": "Sprawdź z Revenue lub wykwalifikowanym doradcą podatkowym zobowiązania podatkowe zmarłego oraz ewentualne zgłoszenia dotyczące CAT lub spadku.",
+            "priority": "do-first",
+            "why": "Wymagane formularze i sposób opodatkowania zależą od daty zgonu, odbiorców, aktywów i obowiązującego prawa.",
+            "legalRef": "https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Postanowienie sądowe o zarządzie spadkiem (grant of representation), jeśli jest wymagane",
+          "1": "Wykaz aktywów i zobowiązań",
+          "2": "Korespondencja i zeznania podatkowe Revenue",
+          "3": "Dokumentacja dotycząca nieruchomości i emerytur"
+        },
+        "criticalMistakes": {
+          "0": "Podział majątku przed potwierdzeniem uprawnień prawnych i obowiązków podatkowych",
+          "1": "Założenie, że nie obowiązują żadne kroki związane z CAT ani podatkiem dochodowym",
+          "2": "Korzystanie z cyfrowych danych logowania zmarłego"
+        }
+      },
+      "3": {
+        "title": "Przegląd ustaleń rodzinnych",
+        "timeframe": "Po zakończeniu najpilniejszych spraw",
+        "priority": "when-ready",
+        "focus": "Przejrzyj ustalenia dotyczące spadku, emerytur, ubezpieczeń i bezpiecznego przechowywania informacji w gospodarstwie domowym osób pozostałych przy życiu.",
+        "keyActions": {
+          "0": {
+            "action": "Przejrzyj z odpowiednimi specjalistami testamenty, ustalenia DSS, wskazania osób uposażonych w programach emerytalnych, ubezpieczenia i kontakty awaryjne.",
+            "priority": "when-ready",
+            "why": "Poważne zmiany w życiu mogą sprawić, że obecne wyznaczenia lub wskazania przestaną być odpowiednie.",
+            "legalRef": "https://www.decisionsupportservice.ie/"
+          },
+          "1": {
+            "action": "Prowadź wykaz aktywów i kont cyfrowych; dane logowania przechowuj wyłącznie w odpowiednim menedżerze haseł.",
+            "priority": "when-ready",
+            "why": "Bezpieczny wykaz pomaga upoważnionym osobom znaleźć dokumenty bez ujawniania poufnych danych.",
+            "legalRef": "Warunki dostawców i wytyczne dotyczące bezpieczeństwa"
+          }
+        },
+        "mustHaveDocuments": {
+          "0": "Zaktualizowany testament i dokumenty dotyczące wspieranego podejmowania decyzji",
+          "1": "Aktualna dokumentacja emerytalna i ubezpieczeniowa",
+          "2": "Bezpieczny rodzinny wykaz dokumentów"
+        },
+        "criticalMistakes": {
+          "0": "Pozostawienie nieaktualnych przedstawicieli lub osób uposażonych",
+          "1": "Przechowywanie danych logowania w arkuszu kalkulacyjnym lub pliku PDF",
+          "2": "Niezachowanie potwierdzeń od dostawców"
+        }
+      }
+    },
+    "quickReference": {
+      "emergency": {
+        "number": "112 lub 999",
+        "poisonLine": "01 809 2166, infolinia publiczna 8:00–22:00",
+        "emotionalSupport": "Samaritans 116 123"
+      },
+      "probate": {
+        "note": "Może być potrzebne postanowienie sądowe o zarządzie spadkiem (grant of representation); sprawdź wymogi Courts Service i aktualne wymogi Revenue.",
+        "url": "https://www.courts.ie/hubs/probate"
+      },
+      "cat": {
+        "note": "Revenue podaje aktualne zasady CAT, progi, formularze i ulgi. Nie należy opierać się na stałej kwocie podanej w tym przewodniku.",
+        "url": "https://www.revenue.ie/en/gains-gifts-and-inheritance/index.aspx"
+      }
+    },
+    "glossary": {
+      "0": {
+        "term": "Grant of representation (postanowienie sądowe o zarządzie spadkiem)",
+        "definition": "Postanowienie sądu upoważniające wykonawcę testamentu lub zarządcę spadku do dysponowania spadkiem; rodzaj postanowienia i to, czy jest wymagane, zależą od sprawy."
+      },
+      "1": {
+        "term": "Podatek od nabycia kapitału (Capital Acquisitions Tax, CAT)",
+        "definition": "Irlandzki podatek, który może dotyczyć darowizn lub spadków. Obowiązek podatkowy, progi, ulgi i obowiązki składania zeznań zależą od okoliczności oraz aktualnych zasad Revenue."
+      },
+      "2": {
+        "term": "Trwałe pełnomocnictwo (EPA)",
+        "definition": "Ustalenie w ramach Decision Support Service, które może upoważnić osobę zaufaną do podejmowania określonych decyzji, jeśli mocodawca utraci zdolność do czynności prawnych, z zastrzeżeniem rejestracji i wymogów prawnych."
+      }
+    }
+  }
+}
