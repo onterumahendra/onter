@@ -53,6 +53,7 @@ export const LANGUAGES = {
     en: languageDefinitions.en,
     hi: languageDefinitions.hi,
     bn: languageDefinitions.bn,
+    ar: languageDefinitions.ar,
     'zh-CN': languageDefinitions['zh-CN'],
   },
   IE: {
